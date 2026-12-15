@@ -136,8 +136,10 @@ class CardNumberPickerAdapter implements Disposable {
 
         SortedMap<Integer, Integer> squadValues = new TreeMap<>();
         for (int squad = 1; squad <= Math.max(1, abilityFilter.getSquadCount()); squad++) {
+            //TODO: add squadCount + 1 values
             squadValues.put(squad, squad);
         }
+        // TODO: discern ValuePicker (which only has a subject, used for squadPicker) and StringValuePicker (basically, what valuePicker is doing atm)
         squadPicker = new ValuePicker<>(pickerGroup.findViewById(R.id.popup_add_card_binding_picker),
                 squadValues, 1) {
             @Override
@@ -188,6 +190,7 @@ class CardNumberPickerAdapter implements Disposable {
     @NonNull
     private static AbilityFilter getAbilityFilter(@NonNull RowType row, @NonNull ViewGroup pickerGroup) {
         SharedPreferences preferences = PreferenceManager.getDefaultSharedPreferences(pickerGroup.getContext());
+        // TODO: add setting for unconstrained adding of units
         int faction = preferences.getInt(FactionSwitchListener.THEME_PREFERENCE_KEY,
                 FactionSwitchListener.THEME_SCOIATAEL);
         return AbilityFilter.create(faction, row);
