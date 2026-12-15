@@ -9,6 +9,7 @@ var functions_dup =
     [ "g", "functions_g.xhtml", null ],
     [ "h", "functions_h.xhtml", null ],
     [ "i", "functions_i.xhtml", null ],
+    [ "k", "functions_k.xhtml", null ],
     [ "l", "functions_l.xhtml", null ],
     [ "m", "functions_m.xhtml", null ],
     [ "n", "functions_n.xhtml", null ],

@@ -6,6 +6,7 @@ var annotated_dup =
           [ "data", null, [
             [ "Ability", "enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml", "enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability" ],
             [ "AppDatabase", "classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase" ],
+            [ "RowBuffState", "enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml", "enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState" ],
             [ "RowDao", "interfacecom_1_1peternaggschga_1_1gwent_1_1data_1_1RowDao.xhtml", "interfacecom_1_1peternaggschga_1_1gwent_1_1data_1_1RowDao" ],
             [ "RowEntity", "classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity" ],
             [ "RowType", "enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml", "enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType" ],
@@ -21,7 +22,8 @@ var annotated_dup =
               [ "ResetAlertDialogBuilderAdapter", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetAlertDialogBuilderAdapter.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetAlertDialogBuilderAdapter" ],
               [ "ResetDialogUseCase", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetDialogUseCase.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetDialogUseCase" ],
               [ "ResetRepositoryUseCase", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetRepositoryUseCase.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetRepositoryUseCase" ],
-              [ "RevengeAlertDialogBuilderAdapter", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1RevengeAlertDialogBuilderAdapter.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1RevengeAlertDialogBuilderAdapter" ]
+              [ "RevengeAlertDialogBuilderAdapter", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1RevengeAlertDialogBuilderAdapter.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1RevengeAlertDialogBuilderAdapter" ],
+              [ "TransformBerserkersUseCase", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase" ]
             ] ],
             [ "damage", null, [
               [ "BondDamageCalculatorDecorator", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1BondDamageCalculatorDecorator.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1BondDamageCalculatorDecorator" ],
@@ -30,6 +32,7 @@ var annotated_dup =
               [ "DamageCalculatorBuilder", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuilder.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuilder" ],
               [ "DamageCalculatorDecorator", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorDecorator.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorDecorator" ],
               [ "HornDamageCalculatorDecorator", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1HornDamageCalculatorDecorator.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1HornDamageCalculatorDecorator" ],
+              [ "KingBranDamageCalculator", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1KingBranDamageCalculator.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1KingBranDamageCalculator" ],
               [ "MoralDamageCalculatorDecorator", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1MoralDamageCalculatorDecorator.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1MoralDamageCalculatorDecorator" ],
               [ "WeatherDamageCalculator", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1WeatherDamageCalculator.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1WeatherDamageCalculator" ]
             ] ]
@@ -37,6 +40,16 @@ var annotated_dup =
           [ "ui", null, [
             [ "dialogs", null, [
               [ "addcard", null, [
+                [ "filter", null, [
+                  [ "AbilityFilter", "interfacecom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1AbilityFilter.xhtml", "interfacecom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1AbilityFilter" ],
+                  [ "FactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1FactionAbilityFilter.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1FactionAbilityFilter" ],
+                  [ "MonsterFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1MonsterFactionAbilityFilter.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1MonsterFactionAbilityFilter" ],
+                  [ "NeutralAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NeutralAbilityFilter.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NeutralAbilityFilter" ],
+                  [ "NilfgaardFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NilfgaardFactionAbilityFilter.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NilfgaardFactionAbilityFilter" ],
+                  [ "NorthernKingdomsFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NorthernKingdomsFactionAbilityFilter.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NorthernKingdomsFactionAbilityFilter" ],
+                  [ "ScoiataelFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1ScoiataelFactionAbilityFilter.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1ScoiataelFactionAbilityFilter" ],
+                  [ "SkelligeFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1SkelligeFactionAbilityFilter.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1SkelligeFactionAbilityFilter" ]
+                ] ],
                 [ "AddCardDialog", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1AddCardDialog.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1AddCardDialog" ],
                 [ "CardNumberPickerAdapter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter" ],
                 [ "DamageValuePicker", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1DamageValuePicker.xhtml", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1DamageValuePicker" ],

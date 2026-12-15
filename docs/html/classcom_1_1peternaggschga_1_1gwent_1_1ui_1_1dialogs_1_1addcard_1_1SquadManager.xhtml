@@ -27,7 +27,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="icon.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Gwent<span id="projectnumber">&#160;2.1.3</span>
+   <div id="projectname">Gwent<span id="projectnumber">&#160;2.2.0</span>
    </div>
    <div id="projectbrief">An app enabling you to play the Gwent card game from The Witcher 3 with analog cards.</div>
   </td>
@@ -94,7 +94,7 @@ $(function(){initNavTree('classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1
 </div><!--header-->
 <div class="contents">
 
-<p>A class used by the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml" title="A helper class responsible for initializing the NumberPicker views of an AddCardDialog (in ....">CardNumberPickerAdapter</a> to determine the first squad with members or set the default damage according to the squads base damage.  
+<p>Supplies squad membership information and base damage to the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml" title="A helper class responsible for initializing the NumberPicker views of an AddCardDialog using reactive...">CardNumberPickerAdapter</a>.  
  <a href="#details">More...</a></p>
 <div class="dynheader">
 Collaboration diagram for SquadManager:</div>
@@ -104,17 +104,26 @@ Collaboration diagram for SquadManager:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
-<tr class="memitem:ae4e8d9d32123fe26d145b6960a943ba1" id="r_ae4e8d9d32123fe26d145b6960a943ba1"><td class="memItemLeft" align="right" valign="top">static final int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a> = 3</td></tr>
+<tr class="memitem:ae4e8d9d32123fe26d145b6960a943ba1" id="r_ae4e8d9d32123fe26d145b6960a943ba1"><td class="memItemLeft" align="right" valign="top">static final int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a> = <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#ae809a8d44906fb0fb44898b02a85ff21">UnitEntity.BERSERKER_SQUAD</a> - 1</td></tr>
 <tr class="memdesc:ae4e8d9d32123fe26d145b6960a943ba1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Integer constant defining how many different squads there may be per row.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pac-methods" class="groupheader"><a id="pac-methods" name="pac-methods"></a>
 Package Functions</h2></td></tr>
 <tr class="memitem:a6022deae36caaf2a1827b7e78b28d961" id="r_a6022deae36caaf2a1827b7e78b28d961"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6022deae36caaf2a1827b7e78b28d961">SquadManager</a> (@NonNull List&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; units)</td></tr>
-<tr class="memdesc:a6022deae36caaf2a1827b7e78b28d961"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor of a new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadManager.xhtml" title="A class used by the CardNumberPickerAdapter to determine the first squad with members or set the defa...">SquadManager</a> storing information on the squads of the given units.  <br /></td></tr>
-<tr class="memitem:aca31a5cd01faaba4094a5997cf2f7f8c" id="r_aca31a5cd01faaba4094a5997cf2f7f8c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca31a5cd01faaba4094a5997cf2f7f8c">getFirstSquadWithMembers</a> ()</td></tr>
-<tr class="memdesc:aca31a5cd01faaba4094a5997cf2f7f8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the lowest squad number referring to a squad that has members.  <br /></td></tr>
-<tr class="memitem:a89aeed26f25719d05514afdc73a6ad66" id="r_a89aeed26f25719d05514afdc73a6ad66"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89aeed26f25719d05514afdc73a6ad66">onSquadChanged</a> (@IntRange(from=1, to=<a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>) int newVal, @NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1DamageValuePicker.xhtml">DamageValuePicker</a> picker)</td></tr>
-<tr class="memdesc:a89aeed26f25719d05514afdc73a6ad66"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows a Toast with information about the selected squad and sets the given picker to the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#a575d16400c6ac81dc9e6a2b90c019aed" title="Integer containing the base damage of members of this squad.">SquadState.memberBaseDamage</a> of said squad.  <br /></td></tr>
+<tr class="memdesc:a6022deae36caaf2a1827b7e78b28d961"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor of a new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadManager.xhtml" title="Supplies squad membership information and base damage to the CardNumberPickerAdapter.">SquadManager</a> storing information on the squads of the given units.  <br /></td></tr>
+<tr class="memitem:a6b6713bb52defddd76c2ce5d79087814" id="r_a6b6713bb52defddd76c2ce5d79087814"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b6713bb52defddd76c2ce5d79087814">getFirstSquadWithMembers</a> (@IntRange(from=1, to=<a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>) int squadCount)</td></tr>
+<tr class="memdesc:a6b6713bb52defddd76c2ce5d79087814"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the first occupied squad among the selectable squads, or 1 if all are empty.  <br /></td></tr>
+<tr class="memitem:a23dcccf3b16bd5be92bfd664399b2b09" id="r_a23dcccf3b16bd5be92bfd664399b2b09"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23dcccf3b16bd5be92bfd664399b2b09">hasNonEmptySquad</a> ()</td></tr>
+<tr class="memdesc:a23dcccf3b16bd5be92bfd664399b2b09"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks all tracked Tight Bond squads in the row, regardless of how many are selectable.  <br /></td></tr>
+<tr class="memitem:a9dd7a67308f944ca7e2438bbaefe3308" id="r_a9dd7a67308f944ca7e2438bbaefe3308"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9dd7a67308f944ca7e2438bbaefe3308">showSquadInfo</a> (@IntRange(from=1, to=<a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>) int squadNumber, @NonNull Context context)</td></tr>
+<tr class="memdesc:a9dd7a67308f944ca7e2438bbaefe3308"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows squad membership information without modifying a user's damage selection.  <br /></td></tr>
+<tr class="memitem:a5d1f7243f3b0c77566c432bebba5e6f4" id="r_a5d1f7243f3b0c77566c432bebba5e6f4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d1f7243f3b0c77566c432bebba5e6f4">setSquadDamage</a> (@IntRange(from=1, to=<a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>) int squadNumber, @NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1DamageValuePicker.xhtml">DamageValuePicker</a> picker)</td></tr>
+<tr class="memdesc:a5d1f7243f3b0c77566c432bebba5e6f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Immediately applies an occupied squad's base damage without showing a Toast.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:ad6c83aea7e399ed0fc9c792a2449afef" id="r_ad6c83aea7e399ed0fc9c792a2449afef"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml">SquadState</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6c83aea7e399ed0fc9c792a2449afef">getSquadState</a> (int squadNumber)</td></tr>
+<tr class="memdesc:ad6c83aea7e399ed0fc9c792a2449afef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Validates a squad number and returns its stored state.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -122,10 +131,10 @@ Private Attributes</h2></td></tr>
 <tr class="memdesc:ad7e59d67da77f3736e266b93edfe874f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Array of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml" title="A data class encapsulating information about the squad defined by .squadNumber, i....">SquadState</a> objects containing one <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml" title="A data class encapsulating information about the squad defined by .squadNumber, i....">SquadState</a> for each possible squad.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>A class used by the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml" title="A helper class responsible for initializing the NumberPicker views of an AddCardDialog (in ....">CardNumberPickerAdapter</a> to determine the first squad with members or set the default damage according to the squads base damage. </p>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml" title="A helper class responsible for initializing the NumberPicker views of an AddCardDialog (in ....">CardNumberPickerAdapter</a> </dd></dl>
+<div class="textblock"><p>Supplies squad membership information and base damage to the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml" title="A helper class responsible for initializing the NumberPicker views of an AddCardDialog using reactive...">CardNumberPickerAdapter</a>. </p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml" title="A helper class responsible for initializing the NumberPicker views of an AddCardDialog using reactive...">CardNumberPickerAdapter</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00024">24</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00022">22</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a6022deae36caaf2a1827b7e78b28d961" name="a6022deae36caaf2a1827b7e78b28d961"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6022deae36caaf2a1827b7e78b28d961">&#9670;&#160;</a></span>SquadManager()</h2>
@@ -150,7 +159,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Constructor of a new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadManager.xhtml" title="A class used by the CardNumberPickerAdapter to determine the first squad with members or set the defa...">SquadManager</a> storing information on the squads of the given units. </p>
+<p>Constructor of a new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadManager.xhtml" title="Supplies squad membership information and base damage to the CardNumberPickerAdapter.">SquadManager</a> storing information on the squads of the given units. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">units</td><td>List of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml" title="A class representing a card on the game board.">UnitEntity</a> objects that is used to fetch squad information. </td></tr>
@@ -158,15 +167,15 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00041">41</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00039">39</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
 
 <p class="reference">References <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d">Ability.BINDING</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#a153f5d007b319c56b1b562e60cdab81a">SquadState.getState()</a>, <a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>, and <a class="el" href="#ad7e59d67da77f3736e266b93edfe874f">states</a>.</p>
 
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="aca31a5cd01faaba4094a5997cf2f7f8c" name="aca31a5cd01faaba4094a5997cf2f7f8c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aca31a5cd01faaba4094a5997cf2f7f8c">&#9670;&#160;</a></span>getFirstSquadWithMembers()</h2>
+<a id="a6b6713bb52defddd76c2ce5d79087814" name="a6b6713bb52defddd76c2ce5d79087814"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b6713bb52defddd76c2ce5d79087814">&#9670;&#160;</a></span>getFirstSquadWithMembers()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -176,6 +185,96 @@ Private Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">int getFirstSquadWithMembers </td>
+          <td>(</td>
+          <td class="paramtype">@IntRange(from=1, to=<a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>) int</td>          <td class="paramname"><span class="paramname"><em>squadCount</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel package">package</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the first occupied squad among the selectable squads, or 1 if all are empty. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">squadCount</td><td>Number of squads selectable for the current faction and row. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>An occupied selectable squad number, or 1. </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">IllegalArgumentException</td><td>If squadCount is outside the selectable squad range. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00055">55</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
+
+<p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#aec569476e4a6757a23f0d699384ab28f">SquadState.getSquadNumber()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#ad07b5bd921d2379d79a63285306a148b">SquadState.hasMembers()</a>, <a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>, and <a class="el" href="#ad7e59d67da77f3736e266b93edfe874f">states</a>.</p>
+
+</div>
+</div>
+<a id="ad6c83aea7e399ed0fc9c792a2449afef" name="ad6c83aea7e399ed0fc9c792a2449afef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6c83aea7e399ed0fc9c792a2449afef">&#9670;&#160;</a></span>getSquadState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml">SquadState</a> getSquadState </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>squadNumber</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Validates a squad number and returns its stored state. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">squadNumber</td><td>Squad number to look up. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>State of the selected squad. </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">IllegalArgumentException</td><td>If squadNumber is outside the selectable squad range. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00115">115</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>, and <a class="el" href="#ad7e59d67da77f3736e266b93edfe874f">states</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a5d1f7243f3b0c77566c432bebba5e6f4">setSquadDamage()</a>, and <a class="el" href="#a9dd7a67308f944ca7e2438bbaefe3308">showSquadInfo()</a>.</p>
+
+</div>
+</div>
+<a id="a23dcccf3b16bd5be92bfd664399b2b09" name="a23dcccf3b16bd5be92bfd664399b2b09"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23dcccf3b16bd5be92bfd664399b2b09">&#9670;&#160;</a></span>hasNonEmptySquad()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean hasNonEmptySquad </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -188,17 +287,17 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Returns the lowest squad number referring to a squad that has members. </p>
-<p>If no squad has members, i.e., there are no units with the <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d" title="Represents a card that has the Tight Bond ability.">Ability.BINDING</a> ability, 1 is returned. </p><dl class="section return"><dt>Returns</dt><dd>An Integer referencing to the first squad with members. </dd></dl>
+<p>Checks all tracked Tight Bond squads in the row, regardless of how many are selectable. </p>
+<dl class="section return"><dt>Returns</dt><dd>True if at least one tracked squad has a member. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00055">55</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00072">72</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
 
-<p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#aec569476e4a6757a23f0d699384ab28f">SquadState.getSquadNumber()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#ad07b5bd921d2379d79a63285306a148b">SquadState.hasMembers()</a>, and <a class="el" href="#ad7e59d67da77f3736e266b93edfe874f">states</a>.</p>
+<p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#ad07b5bd921d2379d79a63285306a148b">SquadState.hasMembers()</a>, and <a class="el" href="#ad7e59d67da77f3736e266b93edfe874f">states</a>.</p>
 
 </div>
 </div>
-<a id="a89aeed26f25719d05514afdc73a6ad66" name="a89aeed26f25719d05514afdc73a6ad66"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a89aeed26f25719d05514afdc73a6ad66">&#9670;&#160;</a></span>onSquadChanged()</h2>
+<a id="a5d1f7243f3b0c77566c432bebba5e6f4" name="a5d1f7243f3b0c77566c432bebba5e6f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d1f7243f3b0c77566c432bebba5e6f4">&#9670;&#160;</a></span>setSquadDamage()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -207,9 +306,9 @@ Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void onSquadChanged </td>
+          <td class="memname">void setSquadDamage </td>
           <td>(</td>
-          <td class="paramtype">@IntRange(from=1, to=<a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>) int</td>          <td class="paramname"><span class="paramname"><em>newVal</em></span>, </td>
+          <td class="paramtype">@IntRange(from=1, to=<a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>) int</td>          <td class="paramname"><span class="paramname"><em>squadNumber</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -224,25 +323,73 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Shows a Toast with information about the selected squad and sets the given picker to the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#a575d16400c6ac81dc9e6a2b90c019aed" title="Integer containing the base damage of members of this squad.">SquadState.memberBaseDamage</a> of said squad. </p>
+<p>Immediately applies an occupied squad's base damage without showing a Toast. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">newVal</td><td>Integer representing the newly selected squad. </td></tr>
-    <tr><td class="paramname">picker</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1DamageValuePicker.xhtml" title="A ValuePicker used for selection of damage values for UnitEntity.damage.">DamageValuePicker</a> that is updated. </td></tr>
+    <tr><td class="paramname">squadNumber</td><td>Selected squad number. </td></tr>
+    <tr><td class="paramname">picker</td><td>Damage picker updated if the squad has members. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">IllegalArgumentException</td><td>When newVal is not between 1 and .MAX_NR_SQUADS. </td></tr>
+    <tr><td class="paramname">IllegalArgumentException</td><td>If squadNumber is outside the selectable squad range. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#a29ca37ed72dce39b9007c8e2f2d0c9a4" title="Returns the base damage of members in the represented squad.">SquadState.getMemberBaseDamage()</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00072">72</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00099">99</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
 
-<p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#a29ca37ed72dce39b9007c8e2f2d0c9a4">SquadState.getMemberBaseDamage()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#afa880afd36699669aacadfbfd97ccd9e">SquadState.getSquadMembers()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#aec569476e4a6757a23f0d699384ab28f">SquadState.getSquadNumber()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#ad07b5bd921d2379d79a63285306a148b">SquadState.hasMembers()</a>, <a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>, and <a class="el" href="#ad7e59d67da77f3736e266b93edfe874f">states</a>.</p>
+<p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#a29ca37ed72dce39b9007c8e2f2d0c9a4">SquadState.getMemberBaseDamage()</a>, <a class="el" href="#ad6c83aea7e399ed0fc9c792a2449afef">getSquadState()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#ad07b5bd921d2379d79a63285306a148b">SquadState.hasMembers()</a>, and <a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>.</p>
+
+</div>
+</div>
+<a id="a9dd7a67308f944ca7e2438bbaefe3308" name="a9dd7a67308f944ca7e2438bbaefe3308"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9dd7a67308f944ca7e2438bbaefe3308">&#9670;&#160;</a></span>showSquadInfo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void showSquadInfo </td>
+          <td>(</td>
+          <td class="paramtype">@IntRange(from=1, to=<a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>) int</td>          <td class="paramname"><span class="paramname"><em>squadNumber</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">@NonNull Context</td>          <td class="paramname"><span class="paramname"><em>context</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel package">package</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Shows squad membership information without modifying a user's damage selection. </p>
+<p>Can be debounced independently of immediate selection updates.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">squadNumber</td><td>Selected squad number. </td></tr>
+    <tr><td class="paramname">context</td><td>Context used to display the Toast. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">IllegalArgumentException</td><td>If squadNumber is outside the selectable squad range. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00084">84</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
+
+<p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#afa880afd36699669aacadfbfd97ccd9e">SquadState.getSquadMembers()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#aec569476e4a6757a23f0d699384ab28f">SquadState.getSquadNumber()</a>, <a class="el" href="#ad6c83aea7e399ed0fc9c792a2449afef">getSquadState()</a>, and <a class="el" href="#ae4e8d9d32123fe26d145b6960a943ba1">MAX_NR_SQUADS</a>.</p>
 
 </div>
 </div>
@@ -257,7 +404,7 @@ Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">final int MAX_NR_SQUADS = 3</td>
+          <td class="memname">final int MAX_NR_SQUADS = <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#ae809a8d44906fb0fb44898b02a85ff21">UnitEntity.BERSERKER_SQUAD</a> - 1</td>
         </tr>
       </table>
   </td>
@@ -269,9 +416,9 @@ Private Attributes</h2></td></tr>
 
 <p>Integer constant defining how many different squads there may be per row. </p>
 
-<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00028">28</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00026">26</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml#a187fd3fac2a32ac595bfd35cd17f597a">CardNumberPickerAdapter.CardNumberPickerAdapter()</a>, <a class="el" href="#a6022deae36caaf2a1827b7e78b28d961">SquadManager()</a>, and <a class="el" href="#a89aeed26f25719d05514afdc73a6ad66">onSquadChanged()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a6022deae36caaf2a1827b7e78b28d961">SquadManager()</a>, <a class="el" href="#a6b6713bb52defddd76c2ce5d79087814">getFirstSquadWithMembers()</a>, <a class="el" href="#ad6c83aea7e399ed0fc9c792a2449afef">getSquadState()</a>, <a class="el" href="#a5d1f7243f3b0c77566c432bebba5e6f4">setSquadDamage()</a>, and <a class="el" href="#a9dd7a67308f944ca7e2438bbaefe3308">showSquadInfo()</a>.</p>
 
 </div>
 </div>
@@ -297,9 +444,9 @@ Private Attributes</h2></td></tr>
 
 <p>Array of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml" title="A data class encapsulating information about the squad defined by .squadNumber, i....">SquadState</a> objects containing one <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml" title="A data class encapsulating information about the squad defined by .squadNumber, i....">SquadState</a> for each possible squad. </p>
 
-<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00034">34</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="SquadManager_8java_source.xhtml#l00032">32</a> of file <a class="el" href="SquadManager_8java_source.xhtml">SquadManager.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a6022deae36caaf2a1827b7e78b28d961">SquadManager()</a>, <a class="el" href="#aca31a5cd01faaba4094a5997cf2f7f8c">getFirstSquadWithMembers()</a>, and <a class="el" href="#a89aeed26f25719d05514afdc73a6ad66">onSquadChanged()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a6022deae36caaf2a1827b7e78b28d961">SquadManager()</a>, <a class="el" href="#a6b6713bb52defddd76c2ce5d79087814">getFirstSquadWithMembers()</a>, <a class="el" href="#ad6c83aea7e399ed0fc9c792a2449afef">getSquadState()</a>, and <a class="el" href="#a23dcccf3b16bd5be92bfd664399b2b09">hasNonEmptySquad()</a>.</p>
 
 </div>
 </div>

@@ -1,0 +1,6 @@
+var classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1ScoiataelFactionAbilityFilter =
+[
+    [ "ScoiataelFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1ScoiataelFactionAbilityFilter.xhtml#a40b83e96ad1223accf68da128db370f5", null ],
+    [ "getAbilities", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1ScoiataelFactionAbilityFilter.xhtml#a8e7862af825ca7856b435131d178e70b", null ],
+    [ "getHeroDamageValues", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1ScoiataelFactionAbilityFilter.xhtml#af7abd27d6c9032c1f3f78b72cfd73948", null ]
+];

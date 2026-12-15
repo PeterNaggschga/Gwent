@@ -47,7 +47,7 @@
   </g>
 </defs>
 <script type="application/ecmascript">
-var viewWidth = 560;
+var viewWidth = 674;
 var viewHeight = 142;
 var sectionId = 'dynsection-0';
 </script>
@@ -59,9 +59,9 @@ var sectionId = 'dynsection-0';
 <g id="Node000001" class="node">
 <title>Node1</title>
 <g id="a_Node000001"><a xlink:title="An interface for a class capable of calculating the (de&#45;)buffed damage of a unit for a given UnitEnti...">
-<polygon fill="#999999" stroke="none" points="404.12,-134.25 305.38,-134.25 305.38,-113.5 404.12,-113.5 404.12,-134.25"/>
-<text xml:space="preserve" text-anchor="start" x="309.38" y="-120.75" font-family="Helvetica,sans-Serif" font-size="10.00">DamageCalculator</text>
-<polygon fill="none" stroke="#666666" points="305.38,-113.5 305.38,-134.25 404.12,-134.25 404.12,-113.5 305.38,-113.5"/>
+<polygon fill="#999999" stroke="none" points="487.12,-134.25 388.38,-134.25 388.38,-113.5 487.12,-113.5 487.12,-134.25"/>
+<text xml:space="preserve" text-anchor="start" x="392.38" y="-120.75" font-family="Helvetica,sans-Serif" font-size="10.00">DamageCalculator</text>
+<polygon fill="none" stroke="#666666" points="388.38,-113.5 388.38,-134.25 487.12,-134.25 487.12,-113.5 388.38,-113.5"/>
 </a>
 </g>
 </g>
@@ -79,18 +79,18 @@ var sectionId = 'dynsection-0';
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node1&#45;&gt;Node2</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M331.7,-107.1C317.68,-97.5 300.25,-85.57 288.39,-77.46"/>
-<polygon fill="none" stroke="#63b8ff" points="329.7,-109.97 339.93,-112.73 333.65,-104.2 329.7,-109.97"/>
+<path fill="none" stroke="#63b8ff" d="M399.29,-109.96C369.57,-99.98 329.16,-86.4 302.54,-77.46"/>
+<polygon fill="none" stroke="#63b8ff" points="398.07,-113.24 408.66,-113.11 400.3,-106.6 398.07,-113.24"/>
 </a>
 </g>
 </g>
 <!-- Node6 -->
 <g id="Node000006" class="node">
 <title>Node6</title>
-<g id="a_Node000006"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1WeatherDamageCalculator.xhtml" target="_top" xlink:title="A DamageCalculator class responsible for calculating the weather debuff if necessary,...">
-<polygon fill="white" stroke="none" points="505.38,-77.5 366.12,-77.5 366.12,-56.75 505.38,-56.75 505.38,-77.5"/>
-<text xml:space="preserve" text-anchor="start" x="370.12" y="-64" font-family="Helvetica,sans-Serif" font-size="10.00">WeatherDamageCalculator</text>
-<polygon fill="none" stroke="#666666" points="366.12,-56.75 366.12,-77.5 505.38,-77.5 505.38,-56.75 366.12,-56.75"/>
+<g id="a_Node000006"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1KingBranDamageCalculator.xhtml" target="_top" xlink:title="Applies King Bran&#39;s weather penalty before the row&#39;s other strength modifiers.">
+<polygon fill="white" stroke="none" points="509.25,-77.5 366.25,-77.5 366.25,-56.75 509.25,-56.75 509.25,-77.5"/>
+<text xml:space="preserve" text-anchor="start" x="370.25" y="-64" font-family="Helvetica,sans-Serif" font-size="10.00">KingBranDamageCalculator</text>
+<polygon fill="none" stroke="#666666" points="366.25,-56.75 366.25,-77.5 509.25,-77.5 509.25,-56.75 366.25,-56.75"/>
 </a>
 </g>
 </g>
@@ -98,8 +98,27 @@ var sectionId = 'dynsection-0';
 <g id="edge5_Node000001_Node000006" class="edge">
 <title>Node1&#45;&gt;Node6</title>
 <g id="a_edge5_Node000001_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M377.68,-107.38C391.94,-97.74 409.82,-85.65 421.94,-77.46"/>
-<polygon fill="none" stroke="#63b8ff" points="376.07,-104.24 369.74,-112.74 379.99,-110.04 376.07,-104.24"/>
+<path fill="none" stroke="#63b8ff" d="M437.75,-102.36C437.75,-93.76 437.75,-84.19 437.75,-77.36"/>
+<polygon fill="none" stroke="#63b8ff" points="434.25,-102.32 437.75,-112.32 441.25,-102.32 434.25,-102.32"/>
+</a>
+</g>
+</g>
+<!-- Node7 -->
+<g id="Node000007" class="node">
+<title>Node7</title>
+<g id="a_Node000007"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1WeatherDamageCalculator.xhtml" target="_top" xlink:title="A DamageCalculator class responsible for calculating the weather debuff if necessary,...">
+<polygon fill="white" stroke="none" points="666.38,-77.5 527.12,-77.5 527.12,-56.75 666.38,-56.75 666.38,-77.5"/>
+<text xml:space="preserve" text-anchor="start" x="531.12" y="-64" font-family="Helvetica,sans-Serif" font-size="10.00">WeatherDamageCalculator</text>
+<polygon fill="none" stroke="#666666" points="527.12,-56.75 527.12,-77.5 666.38,-77.5 666.38,-56.75 527.12,-56.75"/>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node7 -->
+<g id="edge6_Node000001_Node000007" class="edge">
+<title>Node1&#45;&gt;Node7</title>
+<g id="a_edge6_Node000001_Node000007"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M475.27,-109.96C504.25,-99.98 543.67,-86.4 569.65,-77.46"/>
+<polygon fill="none" stroke="#63b8ff" points="474.47,-106.53 466.15,-113.09 476.75,-113.15 474.47,-106.53"/>
 </a>
 </g>
 </g>

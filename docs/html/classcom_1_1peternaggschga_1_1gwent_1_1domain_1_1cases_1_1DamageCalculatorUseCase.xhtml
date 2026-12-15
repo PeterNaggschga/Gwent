@@ -27,7 +27,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="icon.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Gwent<span id="projectnumber">&#160;2.1.3</span>
+   <div id="projectname">Gwent<span id="projectnumber">&#160;2.2.0</span>
    </div>
    <div id="projectbrief">An app enabling you to play the Gwent card game from The Witcher 3 with analog cards.</div>
   </td>
@@ -106,8 +106,8 @@ Collaboration diagram for DamageCalculatorUseCase:</div>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a184b6121fa7157e258aa9ee339c88d03" id="r_a184b6121fa7157e258aa9ee339c88d03"><td class="memItemLeft" align="right" valign="top">static Single&lt; <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml">DamageCalculator</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a184b6121fa7157e258aa9ee339c88d03">getDamageCalculator</a> (@NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml">UnitRepository</a> repository, @NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
 <tr class="memdesc:a184b6121fa7157e258aa9ee339c88d03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a Single emitting a <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml" title="An interface for a class capable of calculating the (de-)buffed damage of a unit for a given UnitEnti...">DamageCalculator</a> object for the given row with properties retrieved from the given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a>.  <br /></td></tr>
-<tr class="memitem:a0059d9dd08d03b8c62114896f71594b3" id="r_a0059d9dd08d03b8c62114896f71594b3"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml">DamageCalculator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0059d9dd08d03b8c62114896f71594b3">getDamageCalculator</a> (boolean weather, boolean horn, @NonNull Collection&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; units)</td></tr>
-<tr class="memdesc:a0059d9dd08d03b8c62114896f71594b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml" title="An interface for a class capable of calculating the (de-)buffed damage of a unit for a given UnitEnti...">DamageCalculator</a> for a row with the given weather status, horn status and units.  <br /></td></tr>
+<tr class="memitem:a3f3e5b41ee408d2bf2e6d8b76a313341" id="r_a3f3e5b41ee408d2bf2e6d8b76a313341"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml">DamageCalculator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f3e5b41ee408d2bf2e6d8b76a313341">getDamageCalculator</a> (boolean weather, boolean horn, boolean kingBran, @NonNull Collection&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; units)</td></tr>
+<tr class="memdesc:a3f3e5b41ee408d2bf2e6d8b76a313341"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds a calculator using explicit row and leader state.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A use case class responsible for creating <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml" title="An interface for a class capable of calculating the (de-)buffed damage of a unit for a given UnitEnti...">DamageCalculator</a> objects for rows using <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuildDirector.xhtml" title="A build director responsible for the creation of DamageCalculator instances from sets of units using ...">DamageCalculatorBuildDirector</a>. </p>
@@ -115,7 +115,7 @@ Static Public Member Functions</h2></td></tr>
 <dd>
 <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml" title="An interface for a class capable of calculating the (de-)buffed damage of a unit for a given UnitEnti...">DamageCalculator</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml#l00023">23</a> of file <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml">DamageCalculatorUseCase.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml#l00022">22</a> of file <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml">DamageCalculatorUseCase.java</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a184b6121fa7157e258aa9ee339c88d03" name="a184b6121fa7157e258aa9ee339c88d03"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a184b6121fa7157e258aa9ee339c88d03">&#9670;&#160;</a></span>getDamageCalculator() <span class="overload">[1/2]</span></h2>
@@ -154,7 +154,7 @@ Static Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Single emitting a <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml" title="An interface for a class capable of calculating the (de-)buffed damage of a unit for a given UnitEnti...">DamageCalculator</a> object for the given row. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml#l00032">32</a> of file <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml">DamageCalculatorUseCase.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml#l00031">31</a> of file <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml">DamageCalculatorUseCase.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a184b6121fa7157e258aa9ee339c88d03">getDamageCalculator()</a>.</p>
 
@@ -162,8 +162,8 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a0059d9dd08d03b8c62114896f71594b3" name="a0059d9dd08d03b8c62114896f71594b3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0059d9dd08d03b8c62114896f71594b3">&#9670;&#160;</a></span>getDamageCalculator() <span class="overload">[2/2]</span></h2>
+<a id="a3f3e5b41ee408d2bf2e6d8b76a313341" name="a3f3e5b41ee408d2bf2e6d8b76a313341"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f3e5b41ee408d2bf2e6d8b76a313341">&#9670;&#160;</a></span>getDamageCalculator() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -184,6 +184,11 @@ Static Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">boolean</td>          <td class="paramname"><span class="paramname"><em>kingBran</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">@NonNull Collection&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>units</em></span>&#160;)</td>
         </tr>
       </table>
@@ -194,22 +199,21 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Creates a <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml" title="An interface for a class capable of calculating the (de-)buffed damage of a unit for a given UnitEnti...">DamageCalculator</a> for a row with the given weather status, horn status and units. </p>
-<p>Basically calls <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuildDirector.xhtml#a96d56b6792cd17d6d6a320f44ae40bef" title="Creates a DamageCalculator for a row with the given weather status, horn status and units.">DamageCalculatorBuildDirector.getCalculator</a> with the given parameters.</p>
+<p>Builds a calculator using explicit row and leader state. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">weather</td><td>Boolean defining whether the calculation encompasses the weather debuff. </td></tr>
-    <tr><td class="paramname">horn</td><td>Boolean defining whether a commander's horn is in the row. </td></tr>
-    <tr><td class="paramname">units</td><td>Collection of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml" title="A class representing a card on the game board.">UnitEntity</a> objects that are in the row. </td></tr>
+    <tr><td class="paramname">weather</td><td>Whether weather is active. </td></tr>
+    <tr><td class="paramname">horn</td><td>Whether the row has a commander's horn. </td></tr>
+    <tr><td class="paramname">kingBran</td><td>Whether King Bran's weather effect is active. </td></tr>
+    <tr><td class="paramname">units</td><td>Units in the row. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml" title="An interface for a class capable of calculating the (de-)buffed damage of a unit for a given UnitEnti...">DamageCalculator</a> object capable of calculating damage for the given units. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd>DamageCalculatorBuildDirector.getCalculator(boolean, boolean, Collection) </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A calculator applying the selected weather effect before other modifiers. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml#l00050">50</a> of file <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml">DamageCalculatorUseCase.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml#l00048">48</a> of file <a class="el" href="DamageCalculatorUseCase_8java_source.xhtml">DamageCalculatorUseCase.java</a>.</p>
 
-<p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuildDirector.xhtml#a96d56b6792cd17d6d6a320f44ae40bef">DamageCalculatorBuildDirector.getCalculator()</a>.</p>
+<p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuildDirector.xhtml#a6193bbe318cc4494a8f2f07ef745b7ad">DamageCalculatorBuildDirector.getCalculator()</a>.</p>
 
 </div>
 </div>

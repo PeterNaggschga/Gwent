@@ -1,0 +1,10 @@
+<map id="NorthernKingdomsFactionAbilityFilter" name="NorthernKingdomsFactionAbilityFilter">
+<area shape="rect" id="Node000001" title="Adds Northern Kingdoms card options to the neutral baseline." alt="" coords="5,183,226,228"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1FactionAbilityFilter.xhtml" title="Base decorator forwarding requests to the wrapped filter." alt="" coords="50,106,182,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,146,118,184,113,182,114,150"/>
+<area shape="rect" id="Node000003" href="$interfacecom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1AbilityFilter.xhtml" title="Provides selectable abilities, hero damage values, and the number of distinct Tight Bond squads for a..." alt="" coords="41,5,126,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="84,45,93,81,108,106,102,107,88,83,83,51"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="89,30,109,90,104,90,87,35"/>
+<area shape="rect" id="Node000004" href="$enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows." alt="" coords="163,5,231,33"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="193,30,179,58,160,84,148,97,144,93,156,80,175,55,189,35"/>
+</map>

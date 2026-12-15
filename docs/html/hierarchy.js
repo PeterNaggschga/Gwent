@@ -1,6 +1,16 @@
 var hierarchy =
 [
     [ "Ability", "enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml", null ],
+    [ "AbilityFilter", "interfacecom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1AbilityFilter.xhtml", [
+      [ "FactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1FactionAbilityFilter.xhtml", [
+        [ "MonsterFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1MonsterFactionAbilityFilter.xhtml", null ],
+        [ "NilfgaardFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NilfgaardFactionAbilityFilter.xhtml", null ],
+        [ "NorthernKingdomsFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NorthernKingdomsFactionAbilityFilter.xhtml", null ],
+        [ "ScoiataelFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1ScoiataelFactionAbilityFilter.xhtml", null ],
+        [ "SkelligeFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1SkelligeFactionAbilityFilter.xhtml", null ]
+      ] ],
+      [ "NeutralAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NeutralAbilityFilter.xhtml", null ]
+    ] ],
     [ "AdapterDataObserver", null, [
       [ "ShowUnitsDialog.ScrollToEndObserver", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1ShowUnitsDialog_1_1ScrollToEndObserver.xhtml", null ]
     ] ],
@@ -19,7 +29,6 @@ var hierarchy =
     [ "BurnDialogUseCase", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1BurnDialogUseCase.xhtml", null ],
     [ "ResetAlertDialogBuilderAdapter.Callback", "interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetAlertDialogBuilderAdapter_1_1Callback.xhtml", null ],
     [ "ChangeFactionDialog.Callback", "interfacecom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1ChangeFactionDialog_1_1Callback.xhtml", null ],
-    [ "CardNumberPickerAdapter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml", null ],
     [ "CardUiState", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiState.xhtml", null ],
     [ "CardUiStateFactory", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiStateFactory.xhtml", null ],
     [ "DamageCalculator.Color", "enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml", null ],
@@ -33,6 +42,7 @@ var hierarchy =
         [ "HornDamageCalculatorDecorator", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1HornDamageCalculatorDecorator.xhtml", null ],
         [ "MoralDamageCalculatorDecorator", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1MoralDamageCalculatorDecorator.xhtml", null ]
       ] ],
+      [ "KingBranDamageCalculator", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1KingBranDamageCalculator.xhtml", null ],
       [ "WeatherDamageCalculator", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1WeatherDamageCalculator.xhtml", null ]
     ] ],
     [ "DamageCalculatorBuildDirector", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuildDirector.xhtml", null ],
@@ -47,6 +57,9 @@ var hierarchy =
       ] ]
     ] ],
     [ "ResetDialogUseCase.DialogType", "enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetDialogUseCase_1_1DialogType.xhtml", null ],
+    [ "Disposable", null, [
+      [ "CardNumberPickerAdapter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml", null ]
+    ] ],
     [ "Fragment", null, [
       [ "IntroductionFragment", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1introduction_1_1IntroductionFragment.xhtml", null ]
     ] ],
@@ -65,7 +78,6 @@ var hierarchy =
     [ "OnSharedPreferenceChangeListener", null, [
       [ "FactionSwitchListener", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1FactionSwitchListener.xhtml", null ]
     ] ],
-    [ "ValuePicker&lt; T extends Comparable &gt;.OnValueChangeListener&lt; T extends Comparable &gt;", "interfacecom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker_1_1OnValueChangeListener.xhtml", null ],
     [ "PreferenceFragmentCompat", null, [
       [ "SettingsHeaderFragment", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1settings_1_1SettingsHeaderFragment.xhtml", null ],
       [ "SettingsRuleFragment", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1settings_1_1SettingsRuleFragment.xhtml", null ],
@@ -79,6 +91,7 @@ var hierarchy =
     [ "RoomDatabase", null, [
       [ "AppDatabase", "classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml", null ]
     ] ],
+    [ "RowBuffState", "enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml", null ],
     [ "RowDao", "interfacecom_1_1peternaggschga_1_1gwent_1_1data_1_1RowDao.xhtml", null ],
     [ "RowEntity", "classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml", null ],
     [ "RowType", "enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml", null ],
@@ -88,6 +101,7 @@ var hierarchy =
     [ "SoundManager", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1sounds_1_1SoundManager.xhtml", null ],
     [ "SquadManager", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadManager.xhtml", null ],
     [ "SquadState", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml", null ],
+    [ "TransformBerserkersUseCase", "classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase.xhtml", null ],
     [ "ResetDialogUseCase.Trigger", "enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetDialogUseCase_1_1Trigger.xhtml", null ],
     [ "UnitDao", "interfacecom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitDao.xhtml", null ],
     [ "UnitEntity", "classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml", null ],

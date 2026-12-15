@@ -1,10 +1,8 @@
 var searchData=
 [
-  ['unitentity_0',['UnitEntity',['../classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a27cc4faaa592b3e81af338e4bee3c1e4',1,'com::peternaggschga::gwent::data::UnitEntity']]],
-  ['unitrepository_1',['UnitRepository',['../classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml#adb52eae5866dac96b541aa662366a64e',1,'com::peternaggschga::gwent::data::UnitRepository']]],
-  ['units_2',['units',['../classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml#a97d783be99d0a8320dcb57f2279981c6',1,'com::peternaggschga::gwent::data::AppDatabase']]],
-  ['updatebottombar_3',['updateBottomBar',['../classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1introduction_1_1IntroductionActivity.xhtml#a6308acb8fd10754b88c01631f99fac42',1,'com::peternaggschga::gwent::ui::introduction::IntroductionActivity']]],
-  ['updatehorn_4',['updateHorn',['../interfacecom_1_1peternaggschga_1_1gwent_1_1data_1_1RowDao.xhtml#a8275d12540d80e92ee0d416fe97427e3',1,'com::peternaggschga::gwent::data::RowDao']]],
-  ['updateindicators_5',['updateIndicators',['../classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1introduction_1_1IndicatorManager.xhtml#ad3ff0653df4c683b877cff4ff55a9456',1,'com::peternaggschga::gwent::ui::introduction::IndicatorManager']]],
-  ['updateweather_6',['updateWeather',['../interfacecom_1_1peternaggschga_1_1gwent_1_1data_1_1RowDao.xhtml#a2254d896dcb2af86a174303d5d7cf7cb',1,'com::peternaggschga::gwent::data::RowDao']]]
+  ['tostring_0',['toString',['../classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#ac81806a8e6b5fc4c387b0ccf9da10081',1,'com.peternaggschga.gwent.data.UnitEntity.toString(@NonNull Context context)'],['../classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#ae26245d96f2a75f996ef93bad77720a7',1,'com.peternaggschga.gwent.data.UnitEntity.toString(@NonNull Context context, int count)']]],
+  ['transform_1',['transform',['../classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase.xhtml#a6ea154d4a9f1562264f3990f85796376',1,'com::peternaggschga::gwent::domain::cases::TransformBerserkersUseCase']]],
+  ['transformaddedunits_2',['transformAddedUnits',['../classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase.xhtml#a9bf0bd88cbe2addded9fdae08620aaa1',1,'com::peternaggschga::gwent::domain::cases::TransformBerserkersUseCase']]],
+  ['transformberserkersusecase_3',['TransformBerserkersUseCase',['../classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase.xhtml#ac1a13eacd6b422be37a82f8d7114476e',1,'com::peternaggschga::gwent::domain::cases::TransformBerserkersUseCase']]],
+  ['transformrow_4',['transformRow',['../classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase.xhtml#aeccb6656dd3299a42645de023c6de6f4',1,'com::peternaggschga::gwent::domain::cases::TransformBerserkersUseCase']]]
 ];

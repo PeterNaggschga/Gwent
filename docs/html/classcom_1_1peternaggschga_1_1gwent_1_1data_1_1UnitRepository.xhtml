@@ -27,7 +27,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="icon.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Gwent<span id="projectnumber">&#160;2.1.3</span>
+   <div id="projectname">Gwent<span id="projectnumber">&#160;2.2.0</span>
    </div>
    <div id="projectbrief">An app enabling you to play the Gwent card game from The Witcher 3 with analog cards.</div>
   </td>
@@ -104,12 +104,20 @@ Collaboration diagram for UnitRepository:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aa5eab2f38d6d4069812ecf15e5465a7e" id="r_aa5eab2f38d6d4069812ecf15e5465a7e"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa5eab2f38d6d4069812ecf15e5465a7e">reset</a> ()</td></tr>
-<tr class="memdesc:aa5eab2f38d6d4069812ecf15e5465a7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resets the board by removing all units and resetting row status.  <br /></td></tr>
+<tr class="memitem:a9ef96233892d9b96b0c5f0801eca623f" id="r_a9ef96233892d9b96b0c5f0801eca623f"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ef96233892d9b96b0c5f0801eca623f">isKingBran</a> ()</td></tr>
+<tr class="memdesc:a9ef96233892d9b96b0c5f0801eca623f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the saved King Bran weather effect without involving UI context.  <br /></td></tr>
+<tr class="memitem:ac3ef8ce23a4d51acea43f1fdf2f518d7" id="r_ac3ef8ce23a4d51acea43f1fdf2f518d7"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac3ef8ce23a4d51acea43f1fdf2f518d7">setKingBran</a> (boolean enabled)</td></tr>
+<tr class="memdesc:ac3ef8ce23a4d51acea43f1fdf2f518d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Saves the leader effect independently of board resets.  <br /></td></tr>
+<tr class="memitem:a678f34fe5248d18ec81e0c1668c443dd" id="r_a678f34fe5248d18ec81e0c1668c443dd"><td class="memItemLeft" align="right" valign="top">Flowable&lt; Boolean &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a678f34fe5248d18ec81e0c1668c443dd">isKingBranFlowable</a> ()</td></tr>
+<tr class="memdesc:a678f34fe5248d18ec81e0c1668c443dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Observes the persisted leader effect, including its initial value.  <br /></td></tr>
 <tr class="memitem:a2c151a54800d430153c57bd1e4102df9" id="r_a2c151a54800d430153c57bd1e4102df9"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c151a54800d430153c57bd1e4102df9">reset</a> (@Nullable <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> keptUnit)</td></tr>
 <tr class="memdesc:a2c151a54800d430153c57bd1e4102df9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resets the board by removing all units but the given one and resetting row status.  <br /></td></tr>
 <tr class="memitem:a8d5365171551f6be75ee856956600b77" id="r_a8d5365171551f6be75ee856956600b77"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d5365171551f6be75ee856956600b77">insertUnit</a> (boolean epic, @IntRange(from=0, to=<a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a78cdfb96cd5805e91f3eaa5b5028a872">UnitEntity.NON_EPIC_DAMAGE_VALUES_UPPER_BOUND</a>) int damage, @NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml">Ability</a> ability, @IntRange(from=1) @Nullable Integer squad, @NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row, @IntRange(from=0) int number)</td></tr>
 <tr class="memdesc:a8d5365171551f6be75ee856956600b77"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a number of units with the given stats to the given row.  <br /></td></tr>
+<tr class="memitem:ab86ebeab77a9b27ac1409759ad9a0603" id="r_ab86ebeab77a9b27ac1409759ad9a0603"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab86ebeab77a9b27ac1409759ad9a0603">insertUnits</a> (@NonNull List&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; units)</td></tr>
+<tr class="memdesc:ab86ebeab77a9b27ac1409759ad9a0603"><td class="mdescLeft">&#160;</td><td class="mdescRight">Central insertion path for additions, copies, and retained units during reset.  <br /></td></tr>
+<tr class="memitem:a8e447add661b169518136c6b53bc3d1a" id="r_a8e447add661b169518136c6b53bc3d1a"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e447add661b169518136c6b53bc3d1a">updateUnits</a> (@NonNull List&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; units)</td></tr>
+<tr class="memdesc:a8e447add661b169518136c6b53bc3d1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates a list of units in one batch by their existing IDs; does not insert missing IDs.  <br /></td></tr>
 <tr class="memitem:a1dd315aea8a726f3ac9ce399afec2850" id="r_a1dd315aea8a726f3ac9ce399afec2850"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1dd315aea8a726f3ac9ce399afec2850">switchWeather</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
 <tr class="memdesc:a1dd315aea8a726f3ac9ce399afec2850"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flips <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> of the given attack row.  <br /></td></tr>
 <tr class="memitem:abf9e88f68fdc551b475d21ab0b663dbb" id="r_abf9e88f68fdc551b475d21ab0b663dbb"><td class="memItemLeft" align="right" valign="top">Single&lt; Boolean &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf9e88f68fdc551b475d21ab0b663dbb">isWeather</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
@@ -118,24 +126,28 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a4eaa5e3be67ac705b72418ffea572f8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a Flowable emitting the latest value of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> for the given attack row.  <br /></td></tr>
 <tr class="memitem:ad3b0979a49e1b461760312b35f741ea3" id="r_ad3b0979a49e1b461760312b35f741ea3"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3b0979a49e1b461760312b35f741ea3">clearWeather</a> ()</td></tr>
 <tr class="memdesc:ad3b0979a49e1b461760312b35f741ea3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> to <span class="tt">false</span> for all attack rows.  <br /></td></tr>
+<tr class="memitem:a47871413989d27d5441fd3bca92c9e65" id="r_a47871413989d27d5441fd3bca92c9e65"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47871413989d27d5441fd3bca92c9e65">clearMardroeme</a> ()</td></tr>
+<tr class="memdesc:a47871413989d27d5441fd3bca92c9e65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears Mardroeme from all attack rows without changing horn buffs or weather.  <br /></td></tr>
 <tr class="memitem:a82f154460366e5b8604c09a855522698" id="r_a82f154460366e5b8604c09a855522698"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82f154460366e5b8604c09a855522698">switchHorn</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
-<tr class="memdesc:a82f154460366e5b8604c09a855522698"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flips <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> of the given attack row.  <br /></td></tr>
+<tr class="memdesc:a82f154460366e5b8604c09a855522698"><td class="mdescLeft">&#160;</td><td class="mdescRight">Toggles <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> between <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a899caa602e4fff675b17cdbab33607ec" title="Represents a row with no active buff.">RowBuffState.NONE</a> and <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a2a563a2d065bd74186b075e192470035" title="Represents a row with the commander&#39;s horn buff active.">RowBuffState.HORN</a> for the given attack row.  <br /></td></tr>
+<tr class="memitem:a23cb0b1e27871b79025fb0aae51cfe18" id="r_a23cb0b1e27871b79025fb0aae51cfe18"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23cb0b1e27871b79025fb0aae51cfe18">switchMardroeme</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
+<tr class="memdesc:a23cb0b1e27871b79025fb0aae51cfe18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Toggles <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> between <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a899caa602e4fff675b17cdbab33607ec" title="Represents a row with no active buff.">RowBuffState.NONE</a> and <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a567c81425082ce2a0368fdd186edf74f" title="Represents a row with the Mardroeme effect active.">RowBuffState.MARDROEME</a>.  <br /></td></tr>
+<tr class="memitem:a2eab15eab0bbec0c9cad2c851289d77f" id="r_a2eab15eab0bbec0c9cad2c851289d77f"><td class="memItemLeft" align="right" valign="top">Single&lt; <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml">RowBuffState</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2eab15eab0bbec0c9cad2c851289d77f">getBuffState</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
+<tr class="memdesc:a2eab15eab0bbec0c9cad2c851289d77f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the persisted buff state for the given attack row.  <br /></td></tr>
+<tr class="memitem:a94558b08039ef33f509f6380b51bc8f1" id="r_a94558b08039ef33f509f6380b51bc8f1"><td class="memItemLeft" align="right" valign="top">Flowable&lt; <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml">RowBuffState</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94558b08039ef33f509f6380b51bc8f1">getBuffStateFlowable</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
+<tr class="memdesc:a94558b08039ef33f509f6380b51bc8f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a Flowable emitting the persisted buff state for the given attack row.  <br /></td></tr>
 <tr class="memitem:aa82e4a03b41afd9b3270b81034dfebe7" id="r_aa82e4a03b41afd9b3270b81034dfebe7"><td class="memItemLeft" align="right" valign="top">Single&lt; Boolean &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa82e4a03b41afd9b3270b81034dfebe7">isHorn</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
-<tr class="memdesc:aa82e4a03b41afd9b3270b81034dfebe7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the value of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> for the given attack row.  <br /></td></tr>
-<tr class="memitem:a80f1c0d7662fce9d5299f81cf3642fd7" id="r_a80f1c0d7662fce9d5299f81cf3642fd7"><td class="memItemLeft" align="right" valign="top">Flowable&lt; Boolean &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80f1c0d7662fce9d5299f81cf3642fd7">isHornFlowable</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
-<tr class="memdesc:a80f1c0d7662fce9d5299f81cf3642fd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a Flowable emitting the values of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> for the given attack row.  <br /></td></tr>
+<tr class="memdesc:aa82e4a03b41afd9b3270b81034dfebe7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> is <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a2a563a2d065bd74186b075e192470035" title="Represents a row with the commander&#39;s horn buff active.">RowBuffState.HORN</a> for the given attack row.  <br /></td></tr>
 <tr class="memitem:ab2917aa73d99e88499e7342be05ad208" id="r_ab2917aa73d99e88499e7342be05ad208"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2917aa73d99e88499e7342be05ad208">delete</a> (@NonNull Collection&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; units)</td></tr>
 <tr class="memdesc:ab2917aa73d99e88499e7342be05ad208"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the given units from the game.  <br /></td></tr>
-<tr class="memitem:aa51f1ea1aff51e3927bd507340941155" id="r_aa51f1ea1aff51e3927bd507340941155"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa51f1ea1aff51e3927bd507340941155">delete</a> (int id)</td></tr>
-<tr class="memdesc:aa51f1ea1aff51e3927bd507340941155"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the unit with the given id from the game.  <br /></td></tr>
 <tr class="memitem:a1ba3c879d6fa7b831127689075dbc9ab" id="r_a1ba3c879d6fa7b831127689075dbc9ab"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ba3c879d6fa7b831127689075dbc9ab">copy</a> (int id)</td></tr>
 <tr class="memdesc:a1ba3c879d6fa7b831127689075dbc9ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the unit with the given id.  <br /></td></tr>
 <tr class="memitem:a8c314cba7fa0e4442cd3a418d678f6dc" id="r_a8c314cba7fa0e4442cd3a418d678f6dc"><td class="memItemLeft" align="right" valign="top">Single&lt; Integer &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c314cba7fa0e4442cd3a418d678f6dc">countUnits</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
 <tr class="memdesc:a8c314cba7fa0e4442cd3a418d678f6dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Counts the units in the given attack row.  <br /></td></tr>
-<tr class="memitem:ab4329742faeeebad135cf8136d0163be" id="r_ab4329742faeeebad135cf8136d0163be"><td class="memItemLeft" align="right" valign="top">Single&lt; Integer &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4329742faeeebad135cf8136d0163be">countUnits</a> ()</td></tr>
-<tr class="memdesc:ab4329742faeeebad135cf8136d0163be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Counts the units in all attack rows.  <br /></td></tr>
 <tr class="memitem:a2f141dd5fbead7806231b62cbd834533" id="r_a2f141dd5fbead7806231b62cbd834533"><td class="memItemLeft" align="right" valign="top">Single&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f141dd5fbead7806231b62cbd834533">getUnit</a> (int id)</td></tr>
 <tr class="memdesc:a2f141dd5fbead7806231b62cbd834533"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the unit with the given id.  <br /></td></tr>
+<tr class="memitem:a4f402bb6f59ba193c45c9c5712e270ab" id="r_a4f402bb6f59ba193c45c9c5712e270ab"><td class="memItemLeft" align="right" valign="top">Single&lt; List&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f402bb6f59ba193c45c9c5712e270ab">getUnitsByIds</a> (@NonNull List&lt; Long &gt; ids)</td></tr>
+<tr class="memdesc:a4f402bb6f59ba193c45c9c5712e270ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns persisted units matching the supplied IDs.  <br /></td></tr>
 <tr class="memitem:a6b953c7b68d21acf072bec3ae379689c" id="r_a6b953c7b68d21acf072bec3ae379689c"><td class="memItemLeft" align="right" valign="top">Single&lt; List&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b953c7b68d21acf072bec3ae379689c">getUnits</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
 <tr class="memdesc:a6b953c7b68d21acf072bec3ae379689c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the units in the given attack row.  <br /></td></tr>
 <tr class="memitem:afadd6685869d8e92af3d4fa8d74d4907" id="r_afadd6685869d8e92af3d4fa8d74d4907"><td class="memItemLeft" align="right" valign="top">Flowable&lt; List&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afadd6685869d8e92af3d4fa8d74d4907">getUnitsFlowable</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
@@ -147,31 +159,38 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a16e76d99b0875401a985d335143cd9fe" id="r_a16e76d99b0875401a985d335143cd9fe"><td class="memItemLeft" align="right" valign="top">static Single&lt; <a class="el" href="#adb52eae5866dac96b541aa662366a64e">UnitRepository</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a16e76d99b0875401a985d335143cd9fe">getRepository</a> (@NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml">AppDatabase</a> <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>)</td></tr>
-<tr class="memdesc:a16e76d99b0875401a985d335143cd9fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Factory method for the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a> class.  <br /></td></tr>
+<tr class="memitem:a5a2b5a27a659780ac7930cef66cf12f1" id="r_a5a2b5a27a659780ac7930cef66cf12f1"><td class="memItemLeft" align="right" valign="top">static Single&lt; <a class="el" href="#ac2903218ed8b93e697930e014cb68173">UnitRepository</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a2b5a27a659780ac7930cef66cf12f1">getRepository</a> (@NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml">AppDatabase</a> <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, @NonNull Context <a class="el" href="#afcd9aae5f59d31021028e8b23b1ed1dd">context</a>)</td></tr>
+<tr class="memdesc:a5a2b5a27a659780ac7930cef66cf12f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Factory method for the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a> class.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
-<tr class="memitem:adb52eae5866dac96b541aa662366a64e" id="r_adb52eae5866dac96b541aa662366a64e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb52eae5866dac96b541aa662366a64e">UnitRepository</a> (@NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml">AppDatabase</a> <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>)</td></tr>
-<tr class="memdesc:adb52eae5866dac96b541aa662366a64e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor of a <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a>.  <br /></td></tr>
+<tr class="memitem:ac2903218ed8b93e697930e014cb68173" id="r_ac2903218ed8b93e697930e014cb68173"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac2903218ed8b93e697930e014cb68173">UnitRepository</a> (@NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml">AppDatabase</a> <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, @NonNull Context <a class="el" href="#afcd9aae5f59d31021028e8b23b1ed1dd">context</a>)</td></tr>
+<tr class="memdesc:ac2903218ed8b93e697930e014cb68173"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor of a <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a>.  <br /></td></tr>
 <tr class="memitem:aa9326bce745b97c00541be9650ab6626" id="r_aa9326bce745b97c00541be9650ab6626"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa9326bce745b97c00541be9650ab6626">initializeRows</a> ()</td></tr>
 <tr class="memdesc:aa9326bce745b97c00541be9650ab6626"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds one attack row for each <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a>.  <br /></td></tr>
-<tr class="memitem:ac4cd6452364605f29eeb3025e3833b54" id="r_ac4cd6452364605f29eeb3025e3833b54"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4cd6452364605f29eeb3025e3833b54">insertUnit</a> (boolean epic, @IntRange(from=0, to=<a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a78cdfb96cd5805e91f3eaa5b5028a872">UnitEntity.NON_EPIC_DAMAGE_VALUES_UPPER_BOUND</a>) int damage, @NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml">Ability</a> ability, @IntRange(from=1) @Nullable Integer squad, @NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
-<tr class="memdesc:ac4cd6452364605f29eeb3025e3833b54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a unit with the given stats to the given row.  <br /></td></tr>
+<tr class="memitem:a9780202b45538f9af65797e7e2215a2e" id="r_a9780202b45538f9af65797e7e2215a2e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9780202b45538f9af65797e7e2215a2e">createUnit</a> (boolean epic, int damage, @NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml">Ability</a> ability, @Nullable Integer squad, @NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
+<tr class="memdesc:a9780202b45538f9af65797e7e2215a2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a unit after validating the repository's insertion constraints.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a6c3a95daae5cb2c05a5b32fe39f9c772" id="r_a6c3a95daae5cb2c05a5b32fe39f9c772"><td class="memItemLeft" align="right" valign="top">final <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml">AppDatabase</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a></td></tr>
 <tr class="memdesc:a6c3a95daae5cb2c05a5b32fe39f9c772"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml" title="An abstract class extending RoomDatabase and representing the SQLite database of the application.">AppDatabase</a> that is used as a data source by this repository.  <br /></td></tr>
+<tr class="memitem:afcd9aae5f59d31021028e8b23b1ed1dd" id="r_afcd9aae5f59d31021028e8b23b1ed1dd"><td class="memItemLeft" align="right" valign="top">final Context&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afcd9aae5f59d31021028e8b23b1ed1dd">context</a></td></tr>
+<tr class="memdesc:afcd9aae5f59d31021028e8b23b1ed1dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Application context, never an Activity context, used for notifications and preferences.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Static Private Attributes</h2></td></tr>
+<tr class="memitem:aefaab907e23039585957e588fd6dd31b" id="r_aefaab907e23039585957e588fd6dd31b"><td class="memItemLeft" align="right" valign="top">static final String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aefaab907e23039585957e588fd6dd31b">KING_BRAN_PREFERENCE_KEY</a> = &quot;kingBran&quot;</td></tr>
+<tr class="memdesc:aefaab907e23039585957e588fd6dd31b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Preference storing the selected leader's weather effect between application launches.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A facade class managing public access to the data layer. </p>
-<p>The contained functions mostly redirect requests to package-private DAO methods in <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1data_1_1RowDao.xhtml" title="An interface defining data access operations related to rows table.">RowDao</a> and <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitDao.xhtml" title="An interface defining data access operations related to units table.">UnitDao</a>. Some functions implement slightly more complex behavior by chaining multiple DAO calls, e.g., .<a class="el" href="#aa5eab2f38d6d4069812ecf15e5465a7e" title="Resets the board by removing all units and resetting row status.">reset()</a>. </p>
+<p>The contained functions mostly redirect requests to package-private DAO methods in <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1data_1_1RowDao.xhtml" title="An interface defining data access operations related to rows table.">RowDao</a> and <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitDao.xhtml" title="An interface defining data access operations related to units table.">UnitDao</a>. Some functions implement slightly more complex behavior by chaining multiple DAO calls, e.g., .reset(UnitEntity). </p>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00025">25</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00034">34</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="adb52eae5866dac96b541aa662366a64e" name="adb52eae5866dac96b541aa662366a64e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adb52eae5866dac96b541aa662366a64e">&#9670;&#160;</a></span>UnitRepository()</h2>
+<a id="ac2903218ed8b93e697930e014cb68173" name="ac2903218ed8b93e697930e014cb68173"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac2903218ed8b93e697930e014cb68173">&#9670;&#160;</a></span>UnitRepository()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -182,8 +201,12 @@ Private Attributes</h2></td></tr>
         <tr>
           <td class="memname">UnitRepository </td>
           <td>(</td>
-          <td class="paramtype">@NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml">AppDatabase</a></td>          <td class="paramname"><span class="paramname"><em>database</em></span></td><td>)</td>
+          <td class="paramtype">@NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml">AppDatabase</a></td>          <td class="paramname"><span class="paramname"><em>database</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">@NonNull Context</td>          <td class="paramname"><span class="paramname"><em>context</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -194,24 +217,51 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Constructor of a <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a>. </p>
-<p>Depends on the given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml" title="An abstract class extending RoomDatabase and representing the SQLite database of the application.">AppDatabase</a> as a data source. Should only be called by .<a class="el" href="#a16e76d99b0875401a985d335143cd9fe" title="Factory method for the UnitRepository class.">getRepository()</a>.</p>
+<p>Depends on the given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml" title="An abstract class extending RoomDatabase and representing the SQLite database of the application.">AppDatabase</a> as a data source. Should only be called by .<a class="el" href="#a5a2b5a27a659780ac7930cef66cf12f1" title="Factory method for the UnitRepository class.">getRepository()</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">database</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml" title="An abstract class extending RoomDatabase and representing the SQLite database of the application.">AppDatabase</a> that is injected for the repository. </td></tr>
+    <tr><td class="paramname">context</td><td>Context whose application context is retained for transformation notifications. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section see"><dt>See also</dt><dd>.getRepository(AppDatabase) </dd></dl>
+<dl class="section see"><dt>See also</dt><dd>.getRepository(AppDatabase, Context) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00041">41</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00062">62</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
+<p class="reference">References <a class="el" href="#afcd9aae5f59d31021028e8b23b1ed1dd">context</a>, and <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a16e76d99b0875401a985d335143cd9fe">getRepository()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a5a2b5a27a659780ac7930cef66cf12f1">getRepository()</a>.</p>
 
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a47871413989d27d5441fd3bca92c9e65" name="a47871413989d27d5441fd3bca92c9e65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47871413989d27d5441fd3bca92c9e65">&#9670;&#160;</a></span>clearMardroeme()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Completable clearMardroeme </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Clears Mardroeme from all attack rows without changing horn buffs or weather. </p>
+<dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00300">300</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml#a28a5762d8d31015b80ee6a5dd2be28b8">GameBoardViewModel.onFactionSwitchReset()</a>.</p>
+
+</div>
+</div>
 <a id="ad3b0979a49e1b461760312b35f741ea3" name="ad3b0979a49e1b461760312b35f741ea3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad3b0979a49e1b461760312b35f741ea3">&#9670;&#160;</a></span>clearWeather()</h2>
 
@@ -230,7 +280,7 @@ Private Attributes</h2></td></tr>
 <p>Sets <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> to <span class="tt">false</span> for all attack rows. </p>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00208">208</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00291">291</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
@@ -262,39 +312,14 @@ Private Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00277">277</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00400">400</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#a2f141dd5fbead7806231b62cbd834533">getUnit()</a>, and <a class="el" href="#ac4cd6452364605f29eeb3025e3833b54">insertUnit()</a>.</p>
-
-</div>
-</div>
-<a id="ab4329742faeeebad135cf8136d0163be" name="ab4329742faeeebad135cf8136d0163be"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab4329742faeeebad135cf8136d0163be">&#9670;&#160;</a></span>countUnits() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Single&lt; Integer &gt; countUnits </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Counts the units in all attack rows. </p>
-<dl class="section return"><dt>Returns</dt><dd>A Single tracking operation status and returning the value. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd>.countUnits(RowType) </dd></dl>
-
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00302">302</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
-
-<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
+<p class="reference">References <a class="el" href="#a2f141dd5fbead7806231b62cbd834533">getUnit()</a>, and <a class="el" href="#ab86ebeab77a9b27ac1409759ad9a0603">insertUnits()</a>.</p>
 
 </div>
 </div>
 <a id="a8c314cba7fa0e4442cd3a418d678f6dc" name="a8c314cba7fa0e4442cd3a418d678f6dc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8c314cba7fa0e4442cd3a418d678f6dc">&#9670;&#160;</a></span>countUnits() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c314cba7fa0e4442cd3a418d678f6dc">&#9670;&#160;</a></span>countUnits()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -316,16 +341,84 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Single tracking operation status and returning the value. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd>.<a class="el" href="#ab4329742faeeebad135cf8136d0163be" title="Counts the units in all attack rows.">countUnits()</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00291">291</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00412">412</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
 </div>
 </div>
+<a id="a9780202b45538f9af65797e7e2215a2e" name="a9780202b45538f9af65797e7e2215a2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9780202b45538f9af65797e7e2215a2e">&#9670;&#160;</a></span>createUnit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> createUnit </td>
+          <td>(</td>
+          <td class="paramtype">boolean</td>          <td class="paramname"><span class="paramname"><em>epic</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>damage</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml">Ability</a></td>          <td class="paramname"><span class="paramname"><em>ability</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">@Nullable Integer</td>          <td class="paramname"><span class="paramname"><em>squad</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates a unit after validating the repository's insertion constraints. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">epic</td><td>Boolean representing whether the card is epic. </td></tr>
+    <tr><td class="paramname">damage</td><td>Non-negative base damage within the permitted damage values. </td></tr>
+    <tr><td class="paramname">ability</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml" title="An enum listing the different card abilities possible.">Ability</a> of the card. </td></tr>
+    <tr><td class="paramname">squad</td><td>Positive Tight Bond squad number, or null for other abilities. </td></tr>
+    <tr><td class="paramname">row</td><td>Combat row of the card. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml" title="A class representing a card on the game board.">UnitEntity</a> with an automatically generated ID on insertion. </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">IllegalArgumentException</td><td>When damage or the ability/squad combination is invalid. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00171">171</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+
+<p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#ae809a8d44906fb0fb44898b02a85ff21">UnitEntity.BERSERKER_SQUAD</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d">Ability.BINDING</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a43f4d7c9c4fc65f2f012489675fa1650">UnitEntity.EPIC_DAMAGE_VALUES</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a78cdfb96cd5805e91f3eaa5b5028a872">UnitEntity.NON_EPIC_DAMAGE_VALUES_UPPER_BOUND</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a8d5365171551f6be75ee856956600b77">insertUnit()</a>.</p>
+
+</div>
+</div>
 <a id="ab2917aa73d99e88499e7342be05ad208" name="ab2917aa73d99e88499e7342be05ad208"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab2917aa73d99e88499e7342be05ad208">&#9670;&#160;</a></span>delete() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2917aa73d99e88499e7342be05ad208">&#9670;&#160;</a></span>delete()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -348,44 +441,76 @@ Private Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00256">256</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00390">390</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
 </div>
 </div>
-<a id="aa51f1ea1aff51e3927bd507340941155" name="aa51f1ea1aff51e3927bd507340941155"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa51f1ea1aff51e3927bd507340941155">&#9670;&#160;</a></span>delete() <span class="overload">[2/2]</span></h2>
+<a id="a2eab15eab0bbec0c9cad2c851289d77f" name="a2eab15eab0bbec0c9cad2c851289d77f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2eab15eab0bbec0c9cad2c851289d77f">&#9670;&#160;</a></span>getBuffState()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">Completable delete </td>
+          <td class="memname">Single&lt; <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml">RowBuffState</a> &gt; getBuffState </td>
           <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Removes the unit with the given id from the game. </p>
+<p>Returns the persisted buff state for the given attack row. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">id</td><td>Integer representing the unit that should be deleted. </td></tr>
+    <tr><td class="paramname">row</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a8409bb34e751a5d3cf7393a5700babe5" title="Defines the type of the row as one of the values in RowType, thereby limiting the number of different...">RowEntity.id</a> where the buff state is queried. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A Single emitting NONE, HORN, or MARDROEME. </dd></dl>
+<dl class="section see"><dt>See also</dt><dd>.getBuffStateFlowable(RowType) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00267">267</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00347">347</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
 </div>
 </div>
-<a id="a16e76d99b0875401a985d335143cd9fe" name="a16e76d99b0875401a985d335143cd9fe"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a16e76d99b0875401a985d335143cd9fe">&#9670;&#160;</a></span>getRepository()</h2>
+<a id="a94558b08039ef33f509f6380b51bc8f1" name="a94558b08039ef33f509f6380b51bc8f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94558b08039ef33f509f6380b51bc8f1">&#9670;&#160;</a></span>getBuffStateFlowable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Flowable&lt; <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml">RowBuffState</a> &gt; getBuffStateFlowable </td>
+          <td>(</td>
+          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a Flowable emitting the persisted buff state for the given attack row. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">row</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a8409bb34e751a5d3cf7393a5700babe5" title="Defines the type of the row as one of the values in RowType, thereby limiting the number of different...">RowEntity.id</a> where the buff state is queried. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A Flowable emitting distinct NONE, HORN, or MARDROEME values. </dd></dl>
+<dl class="section see"><dt>See also</dt><dd>.getBuffState(RowType) </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00361">361</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
+
+</div>
+</div>
+<a id="a5a2b5a27a659780ac7930cef66cf12f1" name="a5a2b5a27a659780ac7930cef66cf12f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a2b5a27a659780ac7930cef66cf12f1">&#9670;&#160;</a></span>getRepository()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -394,10 +519,14 @@ Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">Single&lt; <a class="el" href="#adb52eae5866dac96b541aa662366a64e">UnitRepository</a> &gt; getRepository </td>
+          <td class="memname">Single&lt; <a class="el" href="#ac2903218ed8b93e697930e014cb68173">UnitRepository</a> &gt; getRepository </td>
           <td>(</td>
-          <td class="paramtype">@NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml">AppDatabase</a></td>          <td class="paramname"><span class="paramname"><em>database</em></span></td><td>)</td>
+          <td class="paramtype">@NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml">AppDatabase</a></td>          <td class="paramname"><span class="paramname"><em>database</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">@NonNull Context</td>          <td class="paramname"><span class="paramname"><em>context</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -408,18 +537,19 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Factory method for the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a> class. </p>
-<p>Creates a new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a> managing the given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml" title="An abstract class extending RoomDatabase and representing the SQLite database of the application.">AppDatabase</a>. Also initializes one <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a> per <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> using .<a class="el" href="#aa9326bce745b97c00541be9650ab6626" title="Adds one attack row for each RowType.">initializeRows()</a>. </p><dl class="section see"><dt>See also</dt><dd>.<a class="el" href="#aa9326bce745b97c00541be9650ab6626" title="Adds one attack row for each RowType.">initializeRows()</a> </dd></dl>
+<p>Creates a new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a> managing the given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml" title="An abstract class extending RoomDatabase and representing the SQLite database of the application.">AppDatabase</a>. Also initializes one <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a> per <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> using .<a class="el" href="#aa9326bce745b97c00541be9650ab6626" title="Adds one attack row for each RowType.">initializeRows()</a>. </p><dl class="section see"><dt>See also</dt><dd>.<a class="el" href="#aa9326bce745b97c00541be9650ab6626" title="Adds one attack row for each RowType.">initializeRows()</a> </dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">database</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml" title="An abstract class extending RoomDatabase and representing the SQLite database of the application.">AppDatabase</a> managed and initialized by the returned <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a>. </td></tr>
+    <tr><td class="paramname">context</td><td>Context whose application context is retained for domain notifications. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Single emitting the created <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a> when initialization is finished. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00054">54</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00077">77</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#adb52eae5866dac96b541aa662366a64e">UnitRepository()</a>, <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, and <a class="el" href="#aa9326bce745b97c00541be9650ab6626">initializeRows()</a>.</p>
+<p class="reference">References <a class="el" href="#ac2903218ed8b93e697930e014cb68173">UnitRepository()</a>, <a class="el" href="#afcd9aae5f59d31021028e8b23b1ed1dd">context</a>, <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, and <a class="el" href="#aa9326bce745b97c00541be9650ab6626">initializeRows()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1GwentApplication.xhtml#aa45890bab7a85b3ac2c086a1f65b31f1">GwentApplication.getRepository()</a>.</p>
 
@@ -449,7 +579,7 @@ Private Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Single tracking operation status and returning the value. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00313">313</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00423">423</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
@@ -476,7 +606,7 @@ Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>A Single tracking operation status and returning the value. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>.getUnits(RowType) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00361">361</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00480">480</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
@@ -508,11 +638,39 @@ Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>A Single tracking operation status and returning the value. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>.<a class="el" href="#a6dfd012eaee6099f60020e63d1f50aca" title="Returns the units in the given attack row.">getUnits()</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00325">325</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00450">450</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1AddCardDialog.xhtml#a85e87cb5ced88dff7c8173ecc4f636d1">AddCardDialog.onCreate()</a>.</p>
+</div>
+</div>
+<a id="a4f402bb6f59ba193c45c9c5712e270ab" name="a4f402bb6f59ba193c45c9c5712e270ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f402bb6f59ba193c45c9c5712e270ab">&#9670;&#160;</a></span>getUnitsByIds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Single&lt; List&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; &gt; getUnitsByIds </td>
+          <td>(</td>
+          <td class="paramtype">@NonNull List&lt; Long &gt;</td>          <td class="paramname"><span class="paramname"><em>ids</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns persisted units matching the supplied IDs. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ids</td><td>IDs to retrieve; missing IDs are omitted. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A Single emitting matching units, or an empty list for an empty ID list. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00434">434</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
 </div>
 </div>
@@ -543,9 +701,9 @@ Private Attributes</h2></td></tr>
 <dd>
 .<a class="el" href="#a6dfd012eaee6099f60020e63d1f50aca" title="Returns the units in the given attack row.">getUnits()</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00338">338</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00463">463</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a67283be3f45257d1e0c474c563ebb6b6">UnitEntity.getId()</a>.</p>
+<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
 </div>
 </div>
@@ -567,7 +725,7 @@ Private Attributes</h2></td></tr>
 <p>Returns a Flowable emitting Boolean values defining whether there are units in the game that are not epic. </p>
 <dl class="section return"><dt>Returns</dt><dd>A Flowable emitting the values. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00370">370</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00489">489</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
@@ -600,85 +758,16 @@ Private Attributes</h2></td></tr>
 <p>If an attack row already exists, it is not inserted again.</p>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00069">69</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00092">92</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a16e76d99b0875401a985d335143cd9fe">getRepository()</a>, and <a class="el" href="#a2c151a54800d430153c57bd1e4102df9">reset()</a>.</p>
-
-</div>
-</div>
-<a id="ac4cd6452364605f29eeb3025e3833b54" name="ac4cd6452364605f29eeb3025e3833b54"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac4cd6452364605f29eeb3025e3833b54">&#9670;&#160;</a></span>insertUnit() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">Completable insertUnit </td>
-          <td>(</td>
-          <td class="paramtype">boolean</td>          <td class="paramname"><span class="paramname"><em>epic</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">@IntRange(from=0, to=<a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a78cdfb96cd5805e91f3eaa5b5028a872">UnitEntity.NON_EPIC_DAMAGE_VALUES_UPPER_BOUND</a>) int</td>          <td class="paramname"><span class="paramname"><em>damage</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml">Ability</a></td>          <td class="paramname"><span class="paramname"><em>ability</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">@IntRange(from=1) @Nullable Integer</td>          <td class="paramname"><span class="paramname"><em>squad</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Adds a unit with the given stats to the given row. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">epic</td><td>Boolean representing whether card is .epic. </td></tr>
-    <tr><td class="paramname">damage</td><td>Non-negative value representing the .damage of the card. </td></tr>
-    <tr><td class="paramname">ability</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml" title="An enum listing the different card abilities possible.">Ability</a> representing the .ability of the card. </td></tr>
-    <tr><td class="paramname">squad</td><td>Integer representing the .squad of a card that has the <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d" title="Represents a card that has the Tight Bond ability.">Ability.BINDING</a> .ability. </td></tr>
-    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> representing the combat type of the card. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
-<dl class="exception"><dt>Exceptions</dt><dd>
-  <table class="exception">
-    <tr><td class="paramname">IllegalArgumentException</td><td>When damage is less than zero or if ability is <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d" title="Represents a card that has the Tight Bond ability.">Ability.BINDING</a> and squad is null or less than zero or if ability is not <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d" title="Represents a card that has the Tight Bond ability.">Ability.BINDING</a> and squad is not null. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00119">119</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
-
-<p class="reference">References <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d">Ability.BINDING</a>, <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a9ead4146c22a6722c35ee954bfc2c0ba">UnitEntity.EPIC_DAMAGE_VALUES</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a78cdfb96cd5805e91f3eaa5b5028a872">UnitEntity.NON_EPIC_DAMAGE_VALUES_UPPER_BOUND</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a1ba3c879d6fa7b831127689075dbc9ab">copy()</a>, and <a class="el" href="#a8d5365171551f6be75ee856956600b77">insertUnit()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a5a2b5a27a659780ac7930cef66cf12f1">getRepository()</a>, and <a class="el" href="#a2c151a54800d430153c57bd1e4102df9">reset()</a>.</p>
 
 </div>
 </div>
 <a id="a8d5365171551f6be75ee856956600b77" name="a8d5365171551f6be75ee856956600b77"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8d5365171551f6be75ee856956600b77">&#9670;&#160;</a></span>insertUnit() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d5365171551f6be75ee856956600b77">&#9670;&#160;</a></span>insertUnit()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -717,7 +806,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Adds a number of units with the given stats to the given row. </p>
-<p>Essentially calls .insertUnit(boolean, int, Ability, Integer, RowType) multiple times. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Creates the units in memory and inserts them with a single batched DAO call. The central insertion method invokes the UseCase after the units have been persisted. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">epic</td><td>Boolean representing whether card is .epic. </td></tr>
     <tr><td class="paramname">damage</td><td>Non-negative value representing the .damage of the card. </td></tr>
@@ -729,7 +818,7 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd>.insertUnit(boolean, int, Ability, Integer, RowType) </dd></dl>
+<dl class="section see"><dt>See also</dt><dd>.insertUnits(List) </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname">IllegalArgumentException</td><td>When damage is less than zero or if ability is <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d" title="Represents a card that has the Tight Bond ability.">Ability.BINDING</a> and squad is null or less than zero or if ability is not <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d" title="Represents a card that has the Tight Bond ability.">Ability.BINDING</a> and squad is not null. </td></tr>
@@ -737,9 +826,42 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00153">153</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00209">209</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#ac4cd6452364605f29eeb3025e3833b54">insertUnit()</a>.</p>
+<p class="reference">References <a class="el" href="#a9780202b45538f9af65797e7e2215a2e">createUnit()</a>, and <a class="el" href="#ab86ebeab77a9b27ac1409759ad9a0603">insertUnits()</a>.</p>
+
+</div>
+</div>
+<a id="ab86ebeab77a9b27ac1409759ad9a0603" name="ab86ebeab77a9b27ac1409759ad9a0603"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab86ebeab77a9b27ac1409759ad9a0603">&#9670;&#160;</a></span>insertUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Completable insertUnits </td>
+          <td>(</td>
+          <td class="paramtype">@NonNull List&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>units</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Central insertion path for additions, copies, and retained units during reset. </p>
+<p>Inserts one batch, then passes only successfully inserted IDs to the transformation UseCase.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">units</td><td>Units to insert. Normal card additions use insertUnit to validate their stats first. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A Completable tracking insertion, any required transformations, and notification. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00227">227</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#afcd9aae5f59d31021028e8b23b1ed1dd">context</a>, <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase.xhtml#a9bf0bd88cbe2addded9fdae08620aaa1">TransformBerserkersUseCase.transformAddedUnits()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a1ba3c879d6fa7b831127689075dbc9ab">copy()</a>, <a class="el" href="#a8d5365171551f6be75ee856956600b77">insertUnit()</a>, and <a class="el" href="#a2c151a54800d430153c57bd1e4102df9">reset()</a>.</p>
 
 </div>
 </div>
@@ -758,50 +880,66 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Returns the value of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> for the given attack row. </p>
-<dl class="section see"><dt>See also</dt><dd>.isHornFlowable(RowType) </dd></dl>
+<p>Returns whether <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> is <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a2a563a2d065bd74186b075e192470035" title="Represents a row with the commander&#39;s horn buff active.">RowBuffState.HORN</a> for the given attack row. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">row</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a8409bb34e751a5d3cf7393a5700babe5" title="Defines the type of the row as one of the values in RowType, thereby limiting the number of different...">RowEntity.id</a> where the horn status is queried. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A Single tracking operation status and returning the value. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A Single emitting true for HORN and false for NONE or MARDROEME. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00229">229</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00375">375</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
+<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, and <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a2a563a2d065bd74186b075e192470035">RowBuffState.HORN</a>.</p>
 
 </div>
 </div>
-<a id="a80f1c0d7662fce9d5299f81cf3642fd7" name="a80f1c0d7662fce9d5299f81cf3642fd7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a80f1c0d7662fce9d5299f81cf3642fd7">&#9670;&#160;</a></span>isHornFlowable()</h2>
+<a id="a9ef96233892d9b96b0c5f0801eca623f" name="a9ef96233892d9b96b0c5f0801eca623f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ef96233892d9b96b0c5f0801eca623f">&#9670;&#160;</a></span>isKingBran()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">Flowable&lt; Boolean &gt; isHornFlowable </td>
+          <td class="memname">boolean isKingBran </td>
           <td>(</td>
-          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Returns a Flowable emitting the values of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> for the given attack row. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">row</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a8409bb34e751a5d3cf7393a5700babe5" title="Defines the type of the row as one of the values in RowType, thereby limiting the number of different...">RowEntity.id</a> where the horn status is queried. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>A Flowable emitting the values. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd>.isHorn(RowType) </dd></dl>
+<p>Reads the saved King Bran weather effect without involving UI context. </p>
+<dl class="section return"><dt>Returns</dt><dd>Whether King Bran's weather effect is enabled. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00241">241</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00105">105</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
+<p class="reference">References <a class="el" href="#afcd9aae5f59d31021028e8b23b1ed1dd">context</a>, and <a class="el" href="#aefaab907e23039585957e588fd6dd31b">KING_BRAN_PREFERENCE_KEY</a>.</p>
+
+</div>
+</div>
+<a id="a678f34fe5248d18ec81e0c1668c443dd" name="a678f34fe5248d18ec81e0c1668c443dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a678f34fe5248d18ec81e0c1668c443dd">&#9670;&#160;</a></span>isKingBranFlowable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Flowable&lt; Boolean &gt; isKingBranFlowable </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Observes the persisted leader effect, including its initial value. </p>
+<dl class="section return"><dt>Returns</dt><dd>A stream releasing its preference listener when disposed. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00127">127</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#afcd9aae5f59d31021028e8b23b1ed1dd">context</a>, and <a class="el" href="#aefaab907e23039585957e588fd6dd31b">KING_BRAN_PREFERENCE_KEY</a>.</p>
 
 </div>
 </div>
@@ -830,7 +968,7 @@ Private Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Single tracking operation status and returning the value. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00181">181</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00264">264</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
@@ -861,42 +999,14 @@ Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>A Flowable emitting the values. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>.isWeather(RowType) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00193">193</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00276">276</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
 </div>
 </div>
-<a id="aa5eab2f38d6d4069812ecf15e5465a7e" name="aa5eab2f38d6d4069812ecf15e5465a7e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa5eab2f38d6d4069812ecf15e5465a7e">&#9670;&#160;</a></span>reset() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Completable reset </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Resets the board by removing all units and resetting row status. </p>
-<p>Resetting row status is equivalent to removing the old rows and calling .<a class="el" href="#aa9326bce745b97c00541be9650ab6626" title="Adds one attack row for each RowType.">initializeRows()</a>. Method is a wrapper for .reset(UnitEntity).</p>
-<dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd>.reset(UnitEntity) </dd></dl>
-
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00086">86</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
-
-<p class="reference">References <a class="el" href="#aa5eab2f38d6d4069812ecf15e5465a7e">reset()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#aa5eab2f38d6d4069812ecf15e5465a7e">reset()</a>.</p>
-
-</div>
-</div>
 <a id="a2c151a54800d430153c57bd1e4102df9" name="a2c151a54800d430153c57bd1e4102df9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2c151a54800d430153c57bd1e4102df9">&#9670;&#160;</a></span>reset() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c151a54800d430153c57bd1e4102df9">&#9670;&#160;</a></span>reset()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -914,16 +1024,47 @@ Private Attributes</h2></td></tr>
 <p>Resetting row status is equivalent to removing the old rows and calling .<a class="el" href="#aa9326bce745b97c00541be9650ab6626" title="Adds one attack row for each RowType.">initializeRows()</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">keptUnit</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml" title="A class representing a card on the game board.">UnitEntity</a> that should be kept. </td></tr>
+    <tr><td class="paramname">keptUnit</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml" title="A class representing a card on the game board.">UnitEntity</a> that should be kept, or null to remove all units. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>.<a class="el" href="#aa9326bce745b97c00541be9650ab6626" title="Adds one attack row for each RowType.">initializeRows()</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00099">99</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00151">151</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, and <a class="el" href="#aa9326bce745b97c00541be9650ab6626">initializeRows()</a>.</p>
+<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, <a class="el" href="#aa9326bce745b97c00541be9650ab6626">initializeRows()</a>, and <a class="el" href="#ab86ebeab77a9b27ac1409759ad9a0603">insertUnits()</a>.</p>
+
+</div>
+</div>
+<a id="ac3ef8ce23a4d51acea43f1fdf2f518d7" name="ac3ef8ce23a4d51acea43f1fdf2f518d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3ef8ce23a4d51acea43f1fdf2f518d7">&#9670;&#160;</a></span>setKingBran()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Completable setKingBran </td>
+          <td>(</td>
+          <td class="paramtype">boolean</td>          <td class="paramname"><span class="paramname"><em>enabled</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Saves the leader effect independently of board resets. </p>
+<p>Faction switching clears or replaces it.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">enabled</td><td>Whether King Bran's weather effect should be enabled. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A Completable saving the preference on subscription. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00116">116</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#afcd9aae5f59d31021028e8b23b1ed1dd">context</a>, and <a class="el" href="#aefaab907e23039585957e588fd6dd31b">KING_BRAN_PREFERENCE_KEY</a>.</p>
 
 </div>
 </div>
@@ -942,8 +1083,8 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Flips <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> of the given attack row. </p>
-<dl class="params"><dt>Parameters</dt><dd>
+<p>Toggles <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> between <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a899caa602e4fff675b17cdbab33607ec" title="Represents a row with no active buff.">RowBuffState.NONE</a> and <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a2a563a2d065bd74186b075e192470035" title="Represents a row with the commander&#39;s horn buff active.">RowBuffState.HORN</a> for the given attack row. </p>
+<p>If Mardroeme is active, only clears it to NONE; a second call activates HORN. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">row</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a8409bb34e751a5d3cf7393a5700babe5" title="Defines the type of the row as one of the values in RowType, thereby limiting the number of different...">RowEntity.id</a> where the horn status should be updated. </td></tr>
   </table>
@@ -951,9 +1092,39 @@ Private Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00218">218</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00313">313</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
+<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a2a563a2d065bd74186b075e192470035">RowBuffState.HORN</a>, and <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a899caa602e4fff675b17cdbab33607ec">RowBuffState.NONE</a>.</p>
+
+</div>
+</div>
+<a id="a23cb0b1e27871b79025fb0aae51cfe18" name="a23cb0b1e27871b79025fb0aae51cfe18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23cb0b1e27871b79025fb0aae51cfe18">&#9670;&#160;</a></span>switchMardroeme()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Completable switchMardroeme </td>
+          <td>(</td>
+          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Toggles <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> between <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a899caa602e4fff675b17cdbab33607ec" title="Represents a row with no active buff.">RowBuffState.NONE</a> and <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a567c81425082ce2a0368fdd186edf74f" title="Represents a row with the Mardroeme effect active.">RowBuffState.MARDROEME</a>. </p>
+<p>If the horn is active, only clears it to NONE; a second call activates MARDROEME. Activating Mardroeme implicitly transforms this row's Berserkers and notifies the user. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">row</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a8409bb34e751a5d3cf7393a5700babe5" title="Defines the type of the row as one of the values in RowType, thereby limiting the number of different...">RowEntity.id</a> where the Mardroeme status should be updated. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00329">329</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#afcd9aae5f59d31021028e8b23b1ed1dd">context</a>, <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a567c81425082ce2a0368fdd186edf74f">RowBuffState.MARDROEME</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml#a899caa602e4fff675b17cdbab33607ec">RowBuffState.NONE</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase.xhtml#aeccb6656dd3299a42645de023c6de6f4">TransformBerserkersUseCase.transformRow()</a>.</p>
 
 </div>
 </div>
@@ -981,13 +1152,71 @@ Private Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00170">170</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00253">253</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
+
+</div>
+</div>
+<a id="a8e447add661b169518136c6b53bc3d1a" name="a8e447add661b169518136c6b53bc3d1a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e447add661b169518136c6b53bc3d1a">&#9670;&#160;</a></span>updateUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Completable updateUnits </td>
+          <td>(</td>
+          <td class="paramtype">@NonNull List&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>units</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Updates a list of units in one batch by their existing IDs; does not insert missing IDs. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">units</td><td>Units containing their persisted IDs and new values. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A Completable tracking the batch update. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00241">241</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a6c3a95daae5cb2c05a5b32fe39f9c772">database</a>.</p>
 
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="afcd9aae5f59d31021028e8b23b1ed1dd" name="afcd9aae5f59d31021028e8b23b1ed1dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcd9aae5f59d31021028e8b23b1ed1dd">&#9670;&#160;</a></span>context</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">final Context context</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Application context, never an Activity context, used for notifications and preferences. </p>
+
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00051">51</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#ac2903218ed8b93e697930e014cb68173">UnitRepository()</a>, <a class="el" href="#a5a2b5a27a659780ac7930cef66cf12f1">getRepository()</a>, <a class="el" href="#ab86ebeab77a9b27ac1409759ad9a0603">insertUnits()</a>, <a class="el" href="#a9ef96233892d9b96b0c5f0801eca623f">isKingBran()</a>, <a class="el" href="#a678f34fe5248d18ec81e0c1668c443dd">isKingBranFlowable()</a>, <a class="el" href="#ac3ef8ce23a4d51acea43f1fdf2f518d7">setKingBran()</a>, and <a class="el" href="#a23cb0b1e27871b79025fb0aae51cfe18">switchMardroeme()</a>.</p>
+
+</div>
+</div>
 <a id="a6c3a95daae5cb2c05a5b32fe39f9c772" name="a6c3a95daae5cb2c05a5b32fe39f9c772"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6c3a95daae5cb2c05a5b32fe39f9c772">&#9670;&#160;</a></span>database</h2>
 
@@ -1009,11 +1238,39 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Defines the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1AppDatabase.xhtml" title="An abstract class extending RoomDatabase and representing the SQLite database of the application.">AppDatabase</a> that is used as a data source by this repository. </p>
-<p>Is provided by dependency injection in .<a class="el" href="#adb52eae5866dac96b541aa662366a64e" title="Constructor of a UnitRepository.">UnitRepository()</a>. </p>
+<p>Is provided by dependency injection in .<a class="el" href="#ac2903218ed8b93e697930e014cb68173" title="Constructor of a UnitRepository.">UnitRepository()</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00031">31</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00045">45</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#adb52eae5866dac96b541aa662366a64e">UnitRepository()</a>, <a class="el" href="#ad3b0979a49e1b461760312b35f741ea3">clearWeather()</a>, <a class="el" href="#ab4329742faeeebad135cf8136d0163be">countUnits()</a>, <a class="el" href="#a8c314cba7fa0e4442cd3a418d678f6dc">countUnits()</a>, <a class="el" href="#ab2917aa73d99e88499e7342be05ad208">delete()</a>, <a class="el" href="#aa51f1ea1aff51e3927bd507340941155">delete()</a>, <a class="el" href="#a16e76d99b0875401a985d335143cd9fe">getRepository()</a>, <a class="el" href="#a2f141dd5fbead7806231b62cbd834533">getUnit()</a>, <a class="el" href="#a6dfd012eaee6099f60020e63d1f50aca">getUnits()</a>, <a class="el" href="#a6b953c7b68d21acf072bec3ae379689c">getUnits()</a>, <a class="el" href="#afadd6685869d8e92af3d4fa8d74d4907">getUnitsFlowable()</a>, <a class="el" href="#ad2f16e78cebab4c6e8c10e70acf3c50d">hasNonEpicUnitsFlowable()</a>, <a class="el" href="#aa9326bce745b97c00541be9650ab6626">initializeRows()</a>, <a class="el" href="#ac4cd6452364605f29eeb3025e3833b54">insertUnit()</a>, <a class="el" href="#aa82e4a03b41afd9b3270b81034dfebe7">isHorn()</a>, <a class="el" href="#a80f1c0d7662fce9d5299f81cf3642fd7">isHornFlowable()</a>, <a class="el" href="#abf9e88f68fdc551b475d21ab0b663dbb">isWeather()</a>, <a class="el" href="#a4eaa5e3be67ac705b72418ffea572f8a">isWeatherFlowable()</a>, <a class="el" href="#a2c151a54800d430153c57bd1e4102df9">reset()</a>, <a class="el" href="#a82f154460366e5b8604c09a855522698">switchHorn()</a>, and <a class="el" href="#a1dd315aea8a726f3ac9ce399afec2850">switchWeather()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ac2903218ed8b93e697930e014cb68173">UnitRepository()</a>, <a class="el" href="#a47871413989d27d5441fd3bca92c9e65">clearMardroeme()</a>, <a class="el" href="#ad3b0979a49e1b461760312b35f741ea3">clearWeather()</a>, <a class="el" href="#a8c314cba7fa0e4442cd3a418d678f6dc">countUnits()</a>, <a class="el" href="#ab2917aa73d99e88499e7342be05ad208">delete()</a>, <a class="el" href="#a2eab15eab0bbec0c9cad2c851289d77f">getBuffState()</a>, <a class="el" href="#a94558b08039ef33f509f6380b51bc8f1">getBuffStateFlowable()</a>, <a class="el" href="#a5a2b5a27a659780ac7930cef66cf12f1">getRepository()</a>, <a class="el" href="#a2f141dd5fbead7806231b62cbd834533">getUnit()</a>, <a class="el" href="#a6dfd012eaee6099f60020e63d1f50aca">getUnits()</a>, <a class="el" href="#a6b953c7b68d21acf072bec3ae379689c">getUnits()</a>, <a class="el" href="#a4f402bb6f59ba193c45c9c5712e270ab">getUnitsByIds()</a>, <a class="el" href="#afadd6685869d8e92af3d4fa8d74d4907">getUnitsFlowable()</a>, <a class="el" href="#ad2f16e78cebab4c6e8c10e70acf3c50d">hasNonEpicUnitsFlowable()</a>, <a class="el" href="#aa9326bce745b97c00541be9650ab6626">initializeRows()</a>, <a class="el" href="#ab86ebeab77a9b27ac1409759ad9a0603">insertUnits()</a>, <a class="el" href="#aa82e4a03b41afd9b3270b81034dfebe7">isHorn()</a>, <a class="el" href="#abf9e88f68fdc551b475d21ab0b663dbb">isWeather()</a>, <a class="el" href="#a4eaa5e3be67ac705b72418ffea572f8a">isWeatherFlowable()</a>, <a class="el" href="#a2c151a54800d430153c57bd1e4102df9">reset()</a>, <a class="el" href="#a82f154460366e5b8604c09a855522698">switchHorn()</a>, <a class="el" href="#a23cb0b1e27871b79025fb0aae51cfe18">switchMardroeme()</a>, <a class="el" href="#a1dd315aea8a726f3ac9ce399afec2850">switchWeather()</a>, and <a class="el" href="#a8e447add661b169518136c6b53bc3d1a">updateUnits()</a>.</p>
+
+</div>
+</div>
+<a id="aefaab907e23039585957e588fd6dd31b" name="aefaab907e23039585957e588fd6dd31b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefaab907e23039585957e588fd6dd31b">&#9670;&#160;</a></span>KING_BRAN_PREFERENCE_KEY</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">final String KING_BRAN_PREFERENCE_KEY = &quot;kingBran&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Preference storing the selected leader's weather effect between application launches. </p>
+
+<p class="definition">Definition at line <a class="el" href="UnitRepository_8java_source.xhtml#l00038">38</a> of file <a class="el" href="UnitRepository_8java_source.xhtml">UnitRepository.java</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a9ef96233892d9b96b0c5f0801eca623f">isKingBran()</a>, <a class="el" href="#a678f34fe5248d18ec81e0c1668c443dd">isKingBranFlowable()</a>, and <a class="el" href="#ac3ef8ce23a4d51acea43f1fdf2f518d7">setKingBran()</a>.</p>
 
 </div>
 </div>

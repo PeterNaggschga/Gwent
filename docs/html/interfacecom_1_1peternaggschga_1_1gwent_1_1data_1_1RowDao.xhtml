@@ -27,7 +27,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="icon.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Gwent<span id="projectnumber">&#160;2.1.3</span>
+   <div id="projectname">Gwent<span id="projectnumber">&#160;2.2.0</span>
    </div>
    <div id="projectbrief">An app enabling you to play the Gwent card game from The Witcher 3 with analog cards.</div>
   </td>
@@ -105,23 +105,25 @@ Collaboration diagram for RowDao:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aa8b0aac08dd46ee320cbd69b2968a367" id="r_aa8b0aac08dd46ee320cbd69b2968a367"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa8b0aac08dd46ee320cbd69b2968a367">insertRow</a> (@NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml">RowEntity</a> row)</td></tr>
-<tr class="memdesc:aa8b0aac08dd46ee320cbd69b2968a367"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts the given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a> into <span class="tt">rows</span>.  <br /></td></tr>
+<tr class="memdesc:aa8b0aac08dd46ee320cbd69b2968a367"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts the given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a> into <span class="tt">rows</span>.  <br /></td></tr>
 <tr class="memitem:ae0eac5a1f0d9d4ccd3392d644aa7959d" id="r_ae0eac5a1f0d9d4ccd3392d644aa7959d"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0eac5a1f0d9d4ccd3392d644aa7959d">clearRows</a> ()</td></tr>
-<tr class="memdesc:ae0eac5a1f0d9d4ccd3392d644aa7959d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes all <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a> objects from <span class="tt">rows</span>.  <br /></td></tr>
+<tr class="memdesc:ae0eac5a1f0d9d4ccd3392d644aa7959d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes all <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a> objects from <span class="tt">rows</span>.  <br /></td></tr>
 <tr class="memitem:a2254d896dcb2af86a174303d5d7cf7cb" id="r_a2254d896dcb2af86a174303d5d7cf7cb"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2254d896dcb2af86a174303d5d7cf7cb">updateWeather</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
 <tr class="memdesc:a2254d896dcb2af86a174303d5d7cf7cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flips <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>.  <br /></td></tr>
 <tr class="memitem:ad3b0979a49e1b461760312b35f741ea3" id="r_ad3b0979a49e1b461760312b35f741ea3"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3b0979a49e1b461760312b35f741ea3">clearWeather</a> ()</td></tr>
-<tr class="memdesc:ad3b0979a49e1b461760312b35f741ea3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> to <span class="tt">false</span> for all <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a> elements in <span class="tt">rows</span>.  <br /></td></tr>
-<tr class="memitem:a8275d12540d80e92ee0d416fe97427e3" id="r_a8275d12540d80e92ee0d416fe97427e3"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8275d12540d80e92ee0d416fe97427e3">updateHorn</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
-<tr class="memdesc:a8275d12540d80e92ee0d416fe97427e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flips <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>.  <br /></td></tr>
+<tr class="memdesc:ad3b0979a49e1b461760312b35f741ea3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> to <span class="tt">false</span> for all <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a> elements in <span class="tt">rows</span>.  <br /></td></tr>
+<tr class="memitem:a47871413989d27d5441fd3bca92c9e65" id="r_a47871413989d27d5441fd3bca92c9e65"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47871413989d27d5441fd3bca92c9e65">clearMardroeme</a> ()</td></tr>
+<tr class="memdesc:a47871413989d27d5441fd3bca92c9e65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears Mardroeme from all rows, preserving horn buffs and weather.  <br /></td></tr>
+<tr class="memitem:a060b2674ed028c851bda5ee560861a28" id="r_a060b2674ed028c851bda5ee560861a28"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a060b2674ed028c851bda5ee560861a28">updateBuffState</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row, @NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml">RowBuffState</a> buffState)</td></tr>
+<tr class="memdesc:a060b2674ed028c851bda5ee560861a28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>.  <br /></td></tr>
 <tr class="memitem:abf9e88f68fdc551b475d21ab0b663dbb" id="r_abf9e88f68fdc551b475d21ab0b663dbb"><td class="memItemLeft" align="right" valign="top">Single&lt; Boolean &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf9e88f68fdc551b475d21ab0b663dbb">isWeather</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
 <tr class="memdesc:abf9e88f68fdc551b475d21ab0b663dbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fetches <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>.  <br /></td></tr>
 <tr class="memitem:a4eaa5e3be67ac705b72418ffea572f8a" id="r_a4eaa5e3be67ac705b72418ffea572f8a"><td class="memItemLeft" align="right" valign="top">Flowable&lt; Boolean &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4eaa5e3be67ac705b72418ffea572f8a">isWeatherFlowable</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
 <tr class="memdesc:a4eaa5e3be67ac705b72418ffea572f8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fetches a Flowable of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>.  <br /></td></tr>
-<tr class="memitem:aa82e4a03b41afd9b3270b81034dfebe7" id="r_aa82e4a03b41afd9b3270b81034dfebe7"><td class="memItemLeft" align="right" valign="top">Single&lt; Boolean &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa82e4a03b41afd9b3270b81034dfebe7">isHorn</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
-<tr class="memdesc:aa82e4a03b41afd9b3270b81034dfebe7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fetches <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>.  <br /></td></tr>
-<tr class="memitem:a80f1c0d7662fce9d5299f81cf3642fd7" id="r_a80f1c0d7662fce9d5299f81cf3642fd7"><td class="memItemLeft" align="right" valign="top">Flowable&lt; Boolean &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80f1c0d7662fce9d5299f81cf3642fd7">isHornFlowable</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
-<tr class="memdesc:a80f1c0d7662fce9d5299f81cf3642fd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fetches a Flowable of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>.  <br /></td></tr>
+<tr class="memitem:a2eab15eab0bbec0c9cad2c851289d77f" id="r_a2eab15eab0bbec0c9cad2c851289d77f"><td class="memItemLeft" align="right" valign="top">Single&lt; <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml">RowBuffState</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2eab15eab0bbec0c9cad2c851289d77f">getBuffState</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
+<tr class="memdesc:a2eab15eab0bbec0c9cad2c851289d77f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fetches <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>.  <br /></td></tr>
+<tr class="memitem:a94558b08039ef33f509f6380b51bc8f1" id="r_a94558b08039ef33f509f6380b51bc8f1"><td class="memItemLeft" align="right" valign="top">Flowable&lt; <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml">RowBuffState</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94558b08039ef33f509f6380b51bc8f1">getBuffStateFlowable</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
+<tr class="memdesc:a94558b08039ef33f509f6380b51bc8f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fetches a Flowable of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>An interface defining data access operations related to <span class="tt">rows</span> table. </p>
@@ -129,6 +131,30 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="RowDao_8java_source.xhtml#l00021">21</a> of file <a class="el" href="RowDao_8java_source.xhtml">RowDao.java</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a47871413989d27d5441fd3bca92c9e65" name="a47871413989d27d5441fd3bca92c9e65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47871413989d27d5441fd3bca92c9e65">&#9670;&#160;</a></span>clearMardroeme()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Completable clearMardroeme </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Clears Mardroeme from all rows, preserving horn buffs and weather. </p>
+<dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
+
+<p class="reference">References <a class="el" href="#a47871413989d27d5441fd3bca92c9e65">clearMardroeme()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a47871413989d27d5441fd3bca92c9e65">clearMardroeme()</a>.</p>
+
+</div>
+</div>
 <a id="ae0eac5a1f0d9d4ccd3392d644aa7959d" name="ae0eac5a1f0d9d4ccd3392d644aa7959d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae0eac5a1f0d9d4ccd3392d644aa7959d">&#9670;&#160;</a></span>clearRows()</h2>
 
@@ -144,7 +170,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Deletes all <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a> objects from <span class="tt">rows</span>. </p>
+<p>Deletes all <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a> objects from <span class="tt">rows</span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 
 <p class="reference">References <a class="el" href="#ae0eac5a1f0d9d4ccd3392d644aa7959d">clearRows()</a>.</p>
@@ -168,12 +194,74 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Sets <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> to <span class="tt">false</span> for all <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a> elements in <span class="tt">rows</span>. </p>
+<p>Sets <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> to <span class="tt">false</span> for all <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a> elements in <span class="tt">rows</span>. </p>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 
 <p class="reference">References <a class="el" href="#ad3b0979a49e1b461760312b35f741ea3">clearWeather()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ad3b0979a49e1b461760312b35f741ea3">clearWeather()</a>.</p>
+
+</div>
+</div>
+<a id="a2eab15eab0bbec0c9cad2c851289d77f" name="a2eab15eab0bbec0c9cad2c851289d77f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2eab15eab0bbec0c9cad2c851289d77f">&#9670;&#160;</a></span>getBuffState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Single&lt; <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml">RowBuffState</a> &gt; getBuffState </td>
+          <td>(</td>
+          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fetches <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>. </p>
+<dl class="section see"><dt>See also</dt><dd>.getBuffStateFlowable(RowType) </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the queried <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A Single emitting the currently active buff, or NONE if no buff is active. </dd></dl>
+
+<p class="reference">References <a class="el" href="#a2eab15eab0bbec0c9cad2c851289d77f">getBuffState()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a2eab15eab0bbec0c9cad2c851289d77f">getBuffState()</a>.</p>
+
+</div>
+</div>
+<a id="a94558b08039ef33f509f6380b51bc8f1" name="a94558b08039ef33f509f6380b51bc8f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94558b08039ef33f509f6380b51bc8f1">&#9670;&#160;</a></span>getBuffStateFlowable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Flowable&lt; <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml">RowBuffState</a> &gt; getBuffStateFlowable </td>
+          <td>(</td>
+          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fetches a Flowable of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the queried <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A Flowable emitting the active buff states, including NONE when no buff is active. </dd></dl>
+<dl class="section see"><dt>See also</dt><dd>.getBuffState(RowType) </dd></dl>
+
+<p class="reference">References <a class="el" href="#a94558b08039ef33f509f6380b51bc8f1">getBuffStateFlowable()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a94558b08039ef33f509f6380b51bc8f1">getBuffStateFlowable()</a>.</p>
 
 </div>
 </div>
@@ -192,11 +280,11 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Inserts the given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a> into <span class="tt">rows</span>. </p>
+<p>Inserts the given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a> into <span class="tt">rows</span>. </p>
 <p>If the same <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> is already in the table, the new insert is ignored.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">row</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a> that is being inserted. </td></tr>
+    <tr><td class="paramname">row</td><td><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a> that is being inserted. </td></tr>
   </table>
   </dd>
 </dl>
@@ -205,68 +293,6 @@ Public Member Functions</h2></td></tr>
 <p class="reference">References <a class="el" href="#aa8b0aac08dd46ee320cbd69b2968a367">insertRow()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#aa8b0aac08dd46ee320cbd69b2968a367">insertRow()</a>.</p>
-
-</div>
-</div>
-<a id="aa82e4a03b41afd9b3270b81034dfebe7" name="aa82e4a03b41afd9b3270b81034dfebe7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa82e4a03b41afd9b3270b81034dfebe7">&#9670;&#160;</a></span>isHorn()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Single&lt; Boolean &gt; isHorn </td>
-          <td>(</td>
-          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Fetches <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>. </p>
-<dl class="section see"><dt>See also</dt><dd>.isHornFlowable(RowType) </dd></dl>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the queried <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a>. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>A Single tracking operation status and returning the value. </dd></dl>
-
-<p class="reference">References <a class="el" href="#aa82e4a03b41afd9b3270b81034dfebe7">isHorn()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#aa82e4a03b41afd9b3270b81034dfebe7">isHorn()</a>.</p>
-
-</div>
-</div>
-<a id="a80f1c0d7662fce9d5299f81cf3642fd7" name="a80f1c0d7662fce9d5299f81cf3642fd7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a80f1c0d7662fce9d5299f81cf3642fd7">&#9670;&#160;</a></span>isHornFlowable()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">Flowable&lt; Boolean &gt; isHornFlowable </td>
-          <td>(</td>
-          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Fetches a Flowable of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the queried <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a>. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>A Flowable emitting the values. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd>.isHorn(RowType) </dd></dl>
-
-<p class="reference">References <a class="el" href="#a80f1c0d7662fce9d5299f81cf3642fd7">isHornFlowable()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="#a80f1c0d7662fce9d5299f81cf3642fd7">isHornFlowable()</a>.</p>
 
 </div>
 </div>
@@ -289,7 +315,7 @@ Public Member Functions</h2></td></tr>
 <dl class="section see"><dt>See also</dt><dd>.isWeatherFlowable(RowType) </dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the queried <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a>. </td></tr>
+    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the queried <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a>. </td></tr>
   </table>
   </dd>
 </dl>
@@ -319,7 +345,7 @@ Public Member Functions</h2></td></tr>
 <p>Fetches a Flowable of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the queried <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a>. </td></tr>
+    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the queried <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a>. </td></tr>
   </table>
   </dd>
 </dl>
@@ -332,33 +358,38 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a8275d12540d80e92ee0d416fe97427e3" name="a8275d12540d80e92ee0d416fe97427e3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8275d12540d80e92ee0d416fe97427e3">&#9670;&#160;</a></span>updateHorn()</h2>
+<a id="a060b2674ed028c851bda5ee560861a28" name="a060b2674ed028c851bda5ee560861a28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a060b2674ed028c851bda5ee560861a28">&#9670;&#160;</a></span>updateBuffState()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">Completable updateHorn </td>
+          <td class="memname">Completable updateBuffState </td>
           <td>(</td>
-          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span></td><td>)</td>
+          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml">RowBuffState</a></td>          <td class="paramname"><span class="paramname"><em>buffState</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Flips <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a5a64111cf1ae0d7d26c8807eb3442051" title="Defines whether the commanders horn buff is present in the represented row, i.e., if set to true,...">RowEntity.horn</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>. </p>
+<p>Sets <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#afd24f30e9192094d4aaca7a7d3c17159" title="Defines the active buff of the represented row as one of the values in RowBuffState.">RowEntity.buffState</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the updated <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a>. </td></tr>
+    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the updated <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a>. </td></tr>
+    <tr><td class="paramname">buffState</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml" title="An enum listing the mutually exclusive buff states of a combat row.">RowBuffState</a> representing the new active buff, or NONE to clear it. </td></tr>
   </table>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 
-<p class="reference">References <a class="el" href="#a8275d12540d80e92ee0d416fe97427e3">updateHorn()</a>.</p>
+<p class="reference">References <a class="el" href="#a060b2674ed028c851bda5ee560861a28">updateBuffState()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a8275d12540d80e92ee0d416fe97427e3">updateHorn()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a060b2674ed028c851bda5ee560861a28">updateBuffState()</a>.</p>
 
 </div>
 </div>
@@ -380,7 +411,7 @@ Public Member Functions</h2></td></tr>
 <p>Flips <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml#a01c2894c326b0e6e6dc44945b9dab5c3" title="Defines whether the weather debuff is present in the represented row, i.e., if set to true,...">RowEntity.weather</a> for the given <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> in <span class="tt">rows</span>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the updated <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and commanders horn.">RowEntity</a>. </td></tr>
+    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> of the updated <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowEntity.xhtml" title="A class representing the state of an attack row, i.e., weather and its active buff.">RowEntity</a>. </td></tr>
   </table>
   </dd>
 </dl>

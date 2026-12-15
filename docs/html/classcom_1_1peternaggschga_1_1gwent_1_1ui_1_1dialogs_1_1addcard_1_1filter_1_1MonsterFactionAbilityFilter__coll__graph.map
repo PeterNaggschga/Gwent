@@ -1,0 +1,10 @@
+<map id="MonsterFactionAbilityFilter" name="MonsterFactionAbilityFilter">
+<area shape="rect" id="Node000001" title="Adds Monster card options to the neutral baseline." alt="" coords="5,183,190,211"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1FactionAbilityFilter.xhtml" title="Base decorator forwarding requests to the wrapped filter." alt="" coords="32,106,164,134"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,147,100,184,95,182,96,150"/>
+<area shape="rect" id="Node000003" href="$interfacecom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1AbilityFilter.xhtml" title="Provides selectable abilities, hero damage values, and the number of distinct Tight Bond squads for a..." alt="" coords="23,5,108,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="66,45,75,81,90,106,84,107,70,83,65,51"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="71,30,91,90,86,91,69,35"/>
+<area shape="rect" id="Node000004" href="$enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows." alt="" coords="145,5,213,33"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="175,30,161,58,142,84,130,97,126,93,138,80,157,55,171,35"/>
+</map>

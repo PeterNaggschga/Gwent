@@ -1,5 +1,5 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,5,89,33"/>
-<area shape="rect" id="Node000001" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1introduction_1_1IntroductionFragment.xhtml" title="A Fragment containing an ImageView and a TextView conveying introductory information." alt="" coords="137,5,298,33"/>
-<area shape="poly" id="edge21_Node000000_Node000001" title=" " alt="" coords="104,17,139,19,133,19,104,22"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,5,99,33"/>
+<area shape="rect" id="Node000001" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml" title="A helper class responsible for initializing the NumberPicker views of an AddCardDialog using reactive..." alt="" coords="147,5,340,33"/>
+<area shape="poly" id="edge29_Node000000_Node000001" title=" " alt="" coords="114,17,149,19,143,19,114,22"/>
 </map>

@@ -1,0 +1,6 @@
+var classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1MonsterFactionAbilityFilter =
+[
+    [ "MonsterFactionAbilityFilter", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1MonsterFactionAbilityFilter.xhtml#a052b047dd3f8d594617df838c7f17b60", null ],
+    [ "getAbilities", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1MonsterFactionAbilityFilter.xhtml#a8e7862af825ca7856b435131d178e70b", null ],
+    [ "getHeroDamageValues", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1MonsterFactionAbilityFilter.xhtml#af7abd27d6c9032c1f3f78b72cfd73948", null ]
+];

@@ -1,0 +1,5 @@
+<map id="KingBranDamageCalculator" name="KingBranDamageCalculator">
+<area shape="rect" id="Node000001" title="Applies King Bran&#39;s weather penalty before the row&#39;s other strength modifiers." alt="" coords="5,81,196,109"/>
+<area shape="rect" id="Node000002" href="$interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml" title="An interface for a class capable of calculating the (de&#45;)buffed damage of a unit for a given UnitEnti..." alt="" coords="35,5,166,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,46,103,82,98,80,99,50"/>
+</map>

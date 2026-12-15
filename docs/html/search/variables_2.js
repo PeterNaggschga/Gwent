@@ -7,9 +7,12 @@ var searchData=
   ['cards_4',['CARDS',['../enumcom_1_1peternaggschga_1_1gwent_1_1ui_1_1settings_1_1RuleSection.xhtml#aa6f19266e13a0008448ddaa726bc821e',1,'com::peternaggschga::gwent::ui::settings::RuleSection']]],
   ['cardviews_5',['cardViews',['../classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1FactionSwitchListener.xhtml#a4899f079875de36abd54ccfb6d9ccd42',1,'com::peternaggschga::gwent::ui::main::FactionSwitchListener']]],
   ['changelistener_6',['changeListener',['../classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1sounds_1_1SoundManager.xhtml#a21c205de8db6830c3fb0c89369f94a59',1,'com::peternaggschga::gwent::ui::sounds::SoundManager']]],
-  ['commander_7',['COMMANDER',['../enumcom_1_1peternaggschga_1_1gwent_1_1ui_1_1settings_1_1RuleSection.xhtml#af6a9b1828089e28bf26f3e9f054d4362',1,'com::peternaggschga::gwent::ui::settings::RuleSection']]],
-  ['component_8',['component',['../classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorDecorator.xhtml#a3ed74cad763914fb83046cb6bab60079',1,'com::peternaggschga::gwent::domain::damage::DamageCalculatorDecorator']]],
-  ['course_9',['COURSE',['../enumcom_1_1peternaggschga_1_1gwent_1_1ui_1_1settings_1_1RuleSection.xhtml#a892df8b79040615ea1ada5db2772a644',1,'com::peternaggschga::gwent::ui::settings::RuleSection']]],
-  ['current_5ffragment_5fkey_10',['CURRENT_FRAGMENT_KEY',['../classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1settings_1_1SettingsActivity.xhtml#a163665fed94d3d9532b9ed910edce408',1,'com::peternaggschga::gwent::ui::settings::SettingsActivity']]],
-  ['currentview_11',['currentView',['../classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1introduction_1_1IndicatorManager.xhtml#a98c0409611768f9847e3c392a8d0c43b',1,'com::peternaggschga::gwent::ui::introduction::IndicatorManager']]]
+  ['changes_7',['changes',['../classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml#a7eec5e11be94d245073beeafd7efc42f',1,'com::peternaggschga::gwent::ui::dialogs::addcard::ValuePicker']]],
+  ['commander_8',['COMMANDER',['../enumcom_1_1peternaggschga_1_1gwent_1_1ui_1_1settings_1_1RuleSection.xhtml#af6a9b1828089e28bf26f3e9f054d4362',1,'com::peternaggschga::gwent::ui::settings::RuleSection']]],
+  ['component_9',['component',['../classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorDecorator.xhtml#a3ed74cad763914fb83046cb6bab60079',1,'com::peternaggschga::gwent::domain::damage::DamageCalculatorDecorator']]],
+  ['context_10',['context',['../classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml#afcd9aae5f59d31021028e8b23b1ed1dd',1,'com::peternaggschga::gwent::data::UnitRepository']]],
+  ['course_11',['COURSE',['../enumcom_1_1peternaggschga_1_1gwent_1_1ui_1_1settings_1_1RuleSection.xhtml#a892df8b79040615ea1ada5db2772a644',1,'com::peternaggschga::gwent::ui::settings::RuleSection']]],
+  ['current_5ffragment_5fkey_12',['CURRENT_FRAGMENT_KEY',['../classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1settings_1_1SettingsActivity.xhtml#a163665fed94d3d9532b9ed910edce408',1,'com::peternaggschga::gwent::ui::settings::SettingsActivity']]],
+  ['currenttheme_13',['currentTheme',['../classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1FactionSwitchListener.xhtml#ad680f3b0c1b4381a996a021aea1da296',1,'com::peternaggschga::gwent::ui::main::FactionSwitchListener']]],
+  ['currentview_14',['currentView',['../classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1introduction_1_1IndicatorManager.xhtml#a98c0409611768f9847e3c392a8d0c43b',1,'com::peternaggschga::gwent::ui::introduction::IndicatorManager']]]
 ];

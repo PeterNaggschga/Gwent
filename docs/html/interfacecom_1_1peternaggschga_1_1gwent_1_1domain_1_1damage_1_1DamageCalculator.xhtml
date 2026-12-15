@@ -27,7 +27,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="icon.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Gwent<span id="projectnumber">&#160;2.1.3</span>
+   <div id="projectname">Gwent<span id="projectnumber">&#160;2.2.0</span>
    </div>
    <div id="projectbrief">An app enabling you to play the Gwent card game from The Witcher 3 with analog cards.</div>
   </td>
@@ -121,9 +121,9 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>An interface for a class capable of calculating the (de-)buffed damage of a unit for a given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a7441ef0865bcb3db9b8064dd7375c1ea" title="Defines the primary key of the represented unit.">UnitEntity.id</a> and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a9b39867abc3f09243fcdc739bd9e6c90" title="Defines the base-damage of the represented card.">UnitEntity.damage</a>. </p>
-<p>Is used to implement the visitor design pattern, see <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#ab7358cd524711854289beeacb701c4c0" title="Calculates the damage of this unit when (de-)buffed.">com.peternaggschga.gwent.data.UnitEntity.calculateDamage()</a> The respective visitors are created as a decorator hierarchy, see <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuildDirector.xhtml#a96d56b6792cd17d6d6a320f44ae40bef" title="Creates a DamageCalculator for a row with the given weather status, horn status and units.">DamageCalculatorBuildDirector.getCalculator()</a>. </p><dl class="section see"><dt>See also</dt><dd>com.peternaggschga.gwent.data.UnitEntity.calculateDamage(DamageCalculator) </dd>
+<p>Is used to implement the visitor design pattern, see <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#ab7358cd524711854289beeacb701c4c0" title="Calculates the damage of this unit when (de-)buffed.">com.peternaggschga.gwent.data.UnitEntity.calculateDamage()</a> The respective visitors are created as a decorator hierarchy, see <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuildDirector.xhtml#a6193bbe318cc4494a8f2f07ef745b7ad" title="Builds a row calculator with the selected leader&#39;s weather effect applied before buffs.">DamageCalculatorBuildDirector.getCalculator()</a>. </p><dl class="section see"><dt>See also</dt><dd>com.peternaggschga.gwent.data.UnitEntity.calculateDamage(DamageCalculator) </dd>
 <dd>
-DamageCalculatorBuildDirector.getCalculator(boolean, boolean, Collection) </dd></dl>
+DamageCalculatorBuildDirector.getCalculator(boolean, boolean, boolean, Collection) </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="DamageCalculator_8java_source.xhtml#l00017">17</a> of file <a class="el" href="DamageCalculator_8java_source.xhtml">DamageCalculator.java</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
@@ -160,7 +160,7 @@ DamageCalculatorBuildDirector.getCalculator(boolean, boolean, Collection) </dd><
 <dd>
 <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1WeatherDamageCalculator.xhtml" title="A DamageCalculator class responsible for calculating the weather debuff if necessary,...">WeatherDamageCalculator</a> </dd></dl>
 
-<p>Implemented in <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1BondDamageCalculatorDecorator.xhtml#a552fd4619dcdebcbb6f832ce8746bac9">BondDamageCalculatorDecorator</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1HornDamageCalculatorDecorator.xhtml#a552fd4619dcdebcbb6f832ce8746bac9">HornDamageCalculatorDecorator</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1MoralDamageCalculatorDecorator.xhtml#a552fd4619dcdebcbb6f832ce8746bac9">MoralDamageCalculatorDecorator</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1WeatherDamageCalculator.xhtml#a552fd4619dcdebcbb6f832ce8746bac9">WeatherDamageCalculator</a>.</p>
+<p>Implemented in <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1BondDamageCalculatorDecorator.xhtml#a552fd4619dcdebcbb6f832ce8746bac9">BondDamageCalculatorDecorator</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1HornDamageCalculatorDecorator.xhtml#a552fd4619dcdebcbb6f832ce8746bac9">HornDamageCalculatorDecorator</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1KingBranDamageCalculator.xhtml#a552fd4619dcdebcbb6f832ce8746bac9">KingBranDamageCalculator</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1MoralDamageCalculatorDecorator.xhtml#a552fd4619dcdebcbb6f832ce8746bac9">MoralDamageCalculatorDecorator</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1WeatherDamageCalculator.xhtml#a552fd4619dcdebcbb6f832ce8746bac9">WeatherDamageCalculator</a>.</p>
 
 </div>
 </div>
@@ -190,7 +190,7 @@ DamageCalculatorBuildDirector.getCalculator(boolean, boolean, Collection) </dd><
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml" title="An enum containing values representing whether a unit is buffed, de-buffed or not affected by status ...">Color</a> representing whether the unit is buffed, de-buffed or not affected. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml" title="An enum containing values representing whether a unit is buffed, de-buffed or not affected by status ...">Color</a> </dd></dl>
 
-<p>Implemented in <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1BondDamageCalculatorDecorator.xhtml#a38b3d761e115a80136b702223b7f91fa">BondDamageCalculatorDecorator</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1HornDamageCalculatorDecorator.xhtml#a38b3d761e115a80136b702223b7f91fa">HornDamageCalculatorDecorator</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1MoralDamageCalculatorDecorator.xhtml#a38b3d761e115a80136b702223b7f91fa">MoralDamageCalculatorDecorator</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1WeatherDamageCalculator.xhtml#a38b3d761e115a80136b702223b7f91fa">WeatherDamageCalculator</a>.</p>
+<p>Implemented in <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1BondDamageCalculatorDecorator.xhtml#a38b3d761e115a80136b702223b7f91fa">BondDamageCalculatorDecorator</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1HornDamageCalculatorDecorator.xhtml#a38b3d761e115a80136b702223b7f91fa">HornDamageCalculatorDecorator</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1KingBranDamageCalculator.xhtml#a38b3d761e115a80136b702223b7f91fa">KingBranDamageCalculator</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1MoralDamageCalculatorDecorator.xhtml#a38b3d761e115a80136b702223b7f91fa">MoralDamageCalculatorDecorator</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1WeatherDamageCalculator.xhtml#a38b3d761e115a80136b702223b7f91fa">WeatherDamageCalculator</a>.</p>
 
 </div>
 </div>

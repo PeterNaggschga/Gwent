@@ -27,7 +27,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="icon.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Gwent<span id="projectnumber">&#160;2.1.3</span>
+   <div id="projectname">Gwent<span id="projectnumber">&#160;2.2.0</span>
    </div>
    <div id="projectbrief">An app enabling you to play the Gwent card game from The Witcher 3 with analog cards.</div>
   </td>
@@ -104,8 +104,8 @@ Collaboration diagram for DamageCalculatorBuildDirector:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a96d56b6792cd17d6d6a320f44ae40bef" id="r_a96d56b6792cd17d6d6a320f44ae40bef"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml">DamageCalculator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a96d56b6792cd17d6d6a320f44ae40bef">getCalculator</a> (boolean weather, boolean horn, @NonNull Collection&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; units)</td></tr>
-<tr class="memdesc:a96d56b6792cd17d6d6a320f44ae40bef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml" title="An interface for a class capable of calculating the (de-)buffed damage of a unit for a given UnitEnti...">DamageCalculator</a> for a row with the given weather status, horn status and units.  <br /></td></tr>
+<tr class="memitem:a6193bbe318cc4494a8f2f07ef745b7ad" id="r_a6193bbe318cc4494a8f2f07ef745b7ad"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml">DamageCalculator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6193bbe318cc4494a8f2f07ef745b7ad">getCalculator</a> (boolean weather, boolean horn, boolean kingBran, @NonNull Collection&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; units)</td></tr>
+<tr class="memdesc:a6193bbe318cc4494a8f2f07ef745b7ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds a row calculator with the selected leader's weather effect applied before buffs.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
@@ -123,8 +123,8 @@ Static Private Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml#l00021">21</a> of file <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml">DamageCalculatorBuildDirector.java</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a96d56b6792cd17d6d6a320f44ae40bef" name="a96d56b6792cd17d6d6a320f44ae40bef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a96d56b6792cd17d6d6a320f44ae40bef">&#9670;&#160;</a></span>getCalculator()</h2>
+<a id="a6193bbe318cc4494a8f2f07ef745b7ad" name="a6193bbe318cc4494a8f2f07ef745b7ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6193bbe318cc4494a8f2f07ef745b7ad">&#9670;&#160;</a></span>getCalculator()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -145,6 +145,11 @@ Static Private Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">boolean</td>          <td class="paramname"><span class="paramname"><em>kingBran</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">@NonNull Collection&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>units</em></span>&#160;)</td>
         </tr>
       </table>
@@ -155,22 +160,23 @@ Static Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Creates a <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml" title="An interface for a class capable of calculating the (de-)buffed damage of a unit for a given UnitEnti...">DamageCalculator</a> for a row with the given weather status, horn status and units. </p>
+<p>Builds a row calculator with the selected leader's weather effect applied before buffs. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">weather</td><td>Boolean defining whether the calculation encompasses the weather debuff. </td></tr>
-    <tr><td class="paramname">horn</td><td>Boolean defining whether a commander's horn is in the row. </td></tr>
-    <tr><td class="paramname">units</td><td>Collection of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml" title="A class representing a card on the game board.">UnitEntity</a> objects that are in the row. </td></tr>
+    <tr><td class="paramname">weather</td><td>Whether weather is active. </td></tr>
+    <tr><td class="paramname">horn</td><td>Whether the row has a commander's horn. </td></tr>
+    <tr><td class="paramname">kingBran</td><td>Whether King Bran's weather effect is active. </td></tr>
+    <tr><td class="paramname">units</td><td>Units in the row. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml" title="An interface for a class capable of calculating the (de-)buffed damage of a unit for a given UnitEnti...">DamageCalculator</a> object capable of calculating damage for the given units. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A calculator including weather, bond, morale, and horn in that order. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml#l00031">31</a> of file <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml">DamageCalculatorBuildDirector.java</a>.</p>
 
-<p class="reference">References <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d">Ability.BINDING</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuilder.xhtml#ab3d7d518c4cb3f978f433abe8d6c5f14">DamageCalculatorBuilder.getResult()</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a2a563a2d065bd74186b075e192470035">Ability.HORN</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a3cef9e5a0e100df2948d59158cf90a65">Ability.MORAL_BOOST</a>, <a class="el" href="#af21aedfca0ce4c9d72ec0b40b6752e3d">setHorns()</a>, <a class="el" href="#a0d48271edd2c5002718a00c3428a81b6">setMoralBoosts()</a>, <a class="el" href="#a46fc59fc670e87037594447a0eb720b0">setSquads()</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuilder.xhtml#a9215f1695fbe5db5aca533f25c0e70d8">DamageCalculatorBuilder.setWeather()</a>.</p>
+<p class="reference">References <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d">Ability.BINDING</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuilder.xhtml#ab3d7d518c4cb3f978f433abe8d6c5f14">DamageCalculatorBuilder.getResult()</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a2a563a2d065bd74186b075e192470035">Ability.HORN</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a3cef9e5a0e100df2948d59158cf90a65">Ability.MORAL_BOOST</a>, <a class="el" href="#af21aedfca0ce4c9d72ec0b40b6752e3d">setHorns()</a>, <a class="el" href="#a0d48271edd2c5002718a00c3428a81b6">setMoralBoosts()</a>, <a class="el" href="#a46fc59fc670e87037594447a0eb720b0">setSquads()</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuilder.xhtml#ac0b4d5c774f5a29676ebaf5d662acc9e">DamageCalculatorBuilder.setWeather()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1DamageCalculatorUseCase.xhtml#a0059d9dd08d03b8c62114896f71594b3">DamageCalculatorUseCase.getDamageCalculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1DamageCalculatorUseCase.xhtml#a3f3e5b41ee408d2bf2e6d8b76a313341">DamageCalculatorUseCase.getDamageCalculator()</a>.</p>
 
 </div>
 </div>
@@ -218,11 +224,11 @@ Static Private Member Functions</h2></td></tr>
 </dl>
 <dl class="section see"><dt>See also</dt><dd>DamageCalculatorBuilder.setHorn(List) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml#l00106">106</a> of file <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml">DamageCalculatorBuildDirector.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml#l00107">107</a> of file <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml">DamageCalculatorBuildDirector.java</a>.</p>
 
 <p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a67283be3f45257d1e0c474c563ebb6b6">UnitEntity.getId()</a>, and <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a2a563a2d065bd74186b075e192470035">Ability.HORN</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a96d56b6792cd17d6d6a320f44ae40bef">getCalculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a6193bbe318cc4494a8f2f07ef745b7ad">getCalculator()</a>.</p>
 
 </div>
 </div>
@@ -264,11 +270,11 @@ Static Private Member Functions</h2></td></tr>
 </dl>
 <dl class="section see"><dt>See also</dt><dd>DamageCalculatorBuilder.setMoral(List) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml#l00085">85</a> of file <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml">DamageCalculatorBuildDirector.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml#l00086">86</a> of file <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml">DamageCalculatorBuildDirector.java</a>.</p>
 
 <p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml#a67283be3f45257d1e0c474c563ebb6b6">UnitEntity.getId()</a>, and <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a3cef9e5a0e100df2948d59158cf90a65">Ability.MORAL_BOOST</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a96d56b6792cd17d6d6a320f44ae40bef">getCalculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a6193bbe318cc4494a8f2f07ef745b7ad">getCalculator()</a>.</p>
 
 </div>
 </div>
@@ -310,11 +316,11 @@ Static Private Member Functions</h2></td></tr>
 </dl>
 <dl class="section see"><dt>See also</dt><dd>DamageCalculatorBuilder.setBond(Map) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml#l00061">61</a> of file <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml">DamageCalculatorBuildDirector.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml#l00062">62</a> of file <a class="el" href="DamageCalculatorBuildDirector_8java_source.xhtml">DamageCalculatorBuildDirector.java</a>.</p>
 
 <p class="reference">References <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d">Ability.BINDING</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a96d56b6792cd17d6d6a320f44ae40bef">getCalculator()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a6193bbe318cc4494a8f2f07ef745b7ad">getCalculator()</a>.</p>
 
 </div>
 </div>

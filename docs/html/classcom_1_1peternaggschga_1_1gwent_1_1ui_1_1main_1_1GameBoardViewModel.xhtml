@@ -27,7 +27,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="icon.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Gwent<span id="projectnumber">&#160;2.1.3</span>
+   <div id="projectname">Gwent<span id="projectnumber">&#160;2.2.0</span>
    </div>
    <div id="projectbrief">An app enabling you to play the Gwent card game from The Witcher 3 with analog cards.</div>
   </td>
@@ -119,10 +119,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a92684e638142bff7af7ad875ce23a5c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the weather debuff of the given row.  <br /></td></tr>
 <tr class="memitem:a810102318e0bca26cf7d33c8e012fae5" id="r_a810102318e0bca26cf7d33c8e012fae5"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a810102318e0bca26cf7d33c8e012fae5">onHornViewPressed</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
 <tr class="memdesc:a810102318e0bca26cf7d33c8e012fae5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the horn buff of the given row.  <br /></td></tr>
+<tr class="memitem:a397c4b65377bcad90891373a298512ef" id="r_a397c4b65377bcad90891373a298512ef"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a397c4b65377bcad90891373a298512ef">onMardroemeViewPressed</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> row)</td></tr>
+<tr class="memdesc:a397c4b65377bcad90891373a298512ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the persisted Mardroeme buff through the repository.  <br /></td></tr>
 <tr class="memitem:a22941cb6b0262be8c7ebc4618badc040" id="r_a22941cb6b0262be8c7ebc4618badc040"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22941cb6b0262be8c7ebc4618badc040">onResetButtonPressed</a> (@NonNull Context context)</td></tr>
 <tr class="memdesc:a22941cb6b0262be8c7ebc4618badc040"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triggers a reset and possibly an alert dialog, depending on preferences.  <br /></td></tr>
 <tr class="memitem:a28a5762d8d31015b80ee6a5dd2be28b8" id="r_a28a5762d8d31015b80ee6a5dd2be28b8"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28a5762d8d31015b80ee6a5dd2be28b8">onFactionSwitchReset</a> (@NonNull Context context)</td></tr>
-<tr class="memdesc:a28a5762d8d31015b80ee6a5dd2be28b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triggers a reset and possibly an alert dialog, depending on preferences.  <br /></td></tr>
+<tr class="memdesc:a28a5762d8d31015b80ee6a5dd2be28b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears Mardroeme on faction changes, preserving horn buffs unless a full reset is requested.  <br /></td></tr>
 <tr class="memitem:ae4a6ad310b70ee115d1aa1a2fb782238" id="r_ae4a6ad310b70ee115d1aa1a2fb782238"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4a6ad310b70ee115d1aa1a2fb782238">onWeatherButtonPressed</a> ()</td></tr>
 <tr class="memdesc:ae4a6ad310b70ee115d1aa1a2fb782238"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears all weather effects.  <br /></td></tr>
 <tr class="memitem:a5ef2d63af57234284d33d7b57be4254a" id="r_a5ef2d63af57234284d33d7b57be4254a"><td class="memItemLeft" align="right" valign="top">Completable&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ef2d63af57234284d33d7b57be4254a">onBurnButtonPressed</a> (@NonNull Context context)</td></tr>
@@ -160,7 +162,7 @@ Static Private Attributes</h2></td></tr>
 <div class="textblock"><p>An AndroidViewModel class responsible for encapsulating and offering state of views in activity_main.xml, i.e., that show the overall game board. </p>
 <p>Click events on the rows and the menu are handled also. </p>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00038">38</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00041">41</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="acb460c2984ba718eb70bc33eebd73181" name="acb460c2984ba718eb70bc33eebd73181"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acb460c2984ba718eb70bc33eebd73181">&#9670;&#160;</a></span>GameBoardViewModel()</h2>
@@ -195,7 +197,7 @@ Static Private Attributes</h2></td></tr>
 </dl>
 <dl class="section see"><dt>See also</dt><dd>.<a class="el" href="#aecf20a7ed0910650085b3c9e586c225f" title="ViewModelInitializer used by androidx.lifecycle.ViewModelProvider.Factory to instantiate the class.">INITIALIZER</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00060">60</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00063">63</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ae5a0add4473098e782b911d32936209b">getModel()</a>.</p>
 
@@ -223,7 +225,7 @@ Static Private Attributes</h2></td></tr>
 <dd>
 .<a class="el" href="#af7f5c0646ed01223a64dc73efcdced39" title="Flowable emitting the MenuUiState for the right-hand side menu.">menuUiState</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00185">185</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00190">190</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#af7f5c0646ed01223a64dc73efcdced39">menuUiState</a>.</p>
 
@@ -274,7 +276,7 @@ Static Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>A new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml" title="An AndroidViewModel class responsible for encapsulating and offering state of views in activity_main....">GameBoardViewModel</a> instance. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>ViewModelProvider.ViewModelProvider(ViewModelStoreOwner, ViewModelProvider.Factory) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00098">98</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00101">101</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#acb460c2984ba718eb70bc33eebd73181">GameBoardViewModel()</a>, <a class="el" href="#aecf20a7ed0910650085b3c9e586c225f">INITIALIZER</a>, <a class="el" href="#a03874ac0ca4a457846b63d9d45a8d926">reset()</a>, <a class="el" href="#a92b1e26d58d40ea2955faceac040f9ae">rowUiStates</a>, and <a class="el" href="#a4094d8d10ab33341b914ff18e7e474de">soundManager</a>.</p>
 
@@ -310,11 +312,11 @@ Static Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>A Single emitting the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml" title="A facade class managing public access to the data layer.">UnitRepository</a> instance. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>GwentApplication.getRepository(Context) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00161">161</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00166">166</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1GwentApplication.xhtml#a35cad5577f40311544e8b631b515f3d4">GwentApplication.getRepository()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a810102318e0bca26cf7d33c8e012fae5">onHornViewPressed()</a>, <a class="el" href="#ae4a6ad310b70ee115d1aa1a2fb782238">onWeatherButtonPressed()</a>, and <a class="el" href="#a92684e638142bff7af7ad875ce23a5c3">onWeatherViewPressed()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a28a5762d8d31015b80ee6a5dd2be28b8">onFactionSwitchReset()</a>, <a class="el" href="#a810102318e0bca26cf7d33c8e012fae5">onHornViewPressed()</a>, <a class="el" href="#a397c4b65377bcad90891373a298512ef">onMardroemeViewPressed()</a>, <a class="el" href="#ae4a6ad310b70ee115d1aa1a2fb782238">onWeatherButtonPressed()</a>, and <a class="el" href="#a92684e638142bff7af7ad875ce23a5c3">onWeatherViewPressed()</a>.</p>
 
 </div>
 </div>
@@ -345,7 +347,7 @@ Static Private Attributes</h2></td></tr>
 <dd>
 .<a class="el" href="#a92b1e26d58d40ea2955faceac040f9ae" title="A map structure containing the Flowable objects emitting the RowUiState for each row.">rowUiStates</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00173">173</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00178">178</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a92b1e26d58d40ea2955faceac040f9ae">rowUiStates</a>.</p>
 
@@ -369,7 +371,7 @@ Static Private Attributes</h2></td></tr>
 <p>Returns the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1sounds_1_1SoundManager.xhtml" title="A class responsible for initializing and playing sounds when they are enabled.">SoundManager</a> managed by this <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml" title="An AndroidViewModel class responsible for encapsulating and offering state of views in activity_main....">GameBoardViewModel</a>. </p>
 <dl class="section return"><dt>Returns</dt><dd>A <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1sounds_1_1SoundManager.xhtml" title="A class responsible for initializing and playing sounds when they are enabled.">SoundManager</a> used by this <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml" title="An AndroidViewModel class responsible for encapsulating and offering state of views in activity_main....">GameBoardViewModel</a>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00195">195</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00200">200</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a4094d8d10ab33341b914ff18e7e474de">soundManager</a>.</p>
 
@@ -400,7 +402,7 @@ Static Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>BurnDialogUseCase.burn(Context, SoundManager) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00310">310</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00338">338</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1BurnDialogUseCase.xhtml#ae02413c0b326c6dffcb3c3515ca02920">BurnDialogUseCase.burn()</a>, and <a class="el" href="#a4094d8d10ab33341b914ff18e7e474de">soundManager</a>.</p>
 
@@ -421,8 +423,8 @@ Static Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Triggers a reset and possibly an alert dialog, depending on preferences. </p>
-<p>Should only be called when the faction has been switched. Wrapper for .reset(Context, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetDialogUseCase_1_1Trigger.xhtml" title="An Enum listing the possible triggers of a reset.">ResetDialogUseCase.Trigger</a>). </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Clears Mardroeme on faction changes, preserving horn buffs unless a full reset is requested. </p>
+<p>Optionally resets the board and shows a confirmation dialog according to preferences. Should only be called when the selected faction differs from the current faction. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">context</td><td>Context object used to acquire SharedPreferences and inflate Dialog views. </td></tr>
   </table>
@@ -431,9 +433,9 @@ Static Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>.<a class="el" href="#a03874ac0ca4a457846b63d9d45a8d926" title="Triggers a reset and possibly an alert dialog, depending on preferences.">reset</a>(Context, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetDialogUseCase_1_1Trigger.xhtml" title="An Enum listing the possible triggers of a reset.">ResetDialogUseCase.Trigger</a>) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00263">263</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00283">283</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
-<p class="reference">References <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetDialogUseCase_1_1Trigger.xhtml#a19240701f428f92e619603d33db855b5">ResetDialogUseCase.Trigger.FACTION_SWITCH</a>, and <a class="el" href="#a03874ac0ca4a457846b63d9d45a8d926">reset()</a>.</p>
+<p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml#a47871413989d27d5441fd3bca92c9e65">UnitRepository.clearMardroeme()</a>, and <a class="el" href="#aa45890bab7a85b3ac2c086a1f65b31f1">getRepository()</a>.</p>
 
 </div>
 </div>
@@ -453,7 +455,7 @@ Static Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Updates the horn buff of the given row. </p>
-<p>Flips between on and off. Plays a matching sound, if the horn is switched on. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>If Mardroeme is active, only turns it off. Otherwise toggles the horn. Plays a matching sound, if the horn is switched on. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> defining the affected row. </td></tr>
   </table>
@@ -462,9 +464,41 @@ Static Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>UnitRepository.switchHorn(RowType) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00227">227</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00233">233</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#aa45890bab7a85b3ac2c086a1f65b31f1">getRepository()</a>, and <a class="el" href="#a4094d8d10ab33341b914ff18e7e474de">soundManager</a>.</p>
+
+</div>
+</div>
+<a id="a397c4b65377bcad90891373a298512ef" name="a397c4b65377bcad90891373a298512ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a397c4b65377bcad90891373a298512ef">&#9670;&#160;</a></span>onMardroemeViewPressed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Completable onMardroemeViewPressed </td>
+          <td>(</td>
+          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a></td>          <td class="paramname"><span class="paramname"><em>row</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Updates the persisted Mardroeme buff through the repository. </p>
+<p>If the horn is active, only turns it off. Otherwise toggles Mardroeme.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">row</td><td><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> defining the affected row. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
+<dl class="section see"><dt>See also</dt><dd>UnitRepository.switchMardroeme(RowType) </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00255">255</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#aa45890bab7a85b3ac2c086a1f65b31f1">getRepository()</a>.</p>
 
 </div>
 </div>
@@ -495,7 +529,7 @@ Static Private Attributes</h2></td></tr>
 <dd>
 <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetDialogUseCase_1_1Trigger.xhtml#aa0f4de543846bd86ddd1748beaf8b5a8" title="Represents, that a reset was triggered by a click on the reset button.">ResetDialogUseCase.Trigger.BUTTON_CLICK</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00250">250</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00270">270</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">References <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetDialogUseCase_1_1Trigger.xhtml#aa0f4de543846bd86ddd1748beaf8b5a8">ResetDialogUseCase.Trigger.BUTTON_CLICK</a>, and <a class="el" href="#a03874ac0ca4a457846b63d9d45a8d926">reset()</a>.</p>
 
@@ -520,7 +554,7 @@ Static Private Attributes</h2></td></tr>
 <p>Should only be called by the View.OnClickListener of the weather button. Plays a matching sound on completion. </p><dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml#ad3b0979a49e1b461760312b35f741ea3" title="Sets RowEntity.weather to false for all attack rows.">UnitRepository.clearWeather()</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00295">295</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00323">323</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml#ad3b0979a49e1b461760312b35f741ea3">UnitRepository.clearWeather()</a>, and <a class="el" href="#aa45890bab7a85b3ac2c086a1f65b31f1">getRepository()</a>.</p>
 
@@ -551,7 +585,7 @@ Static Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>UnitRepository.switchWeather(RowType) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00207">207</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00212">212</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#aa45890bab7a85b3ac2c086a1f65b31f1">getRepository()</a>, and <a class="el" href="#a4094d8d10ab33341b914ff18e7e474de">soundManager</a>.</p>
 
@@ -595,11 +629,11 @@ Static Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>A Completable tracking operation status. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>.<a class="el" href="#a03874ac0ca4a457846b63d9d45a8d926" title="Triggers a reset and possibly an alert dialog, depending on preferences.">reset</a>(Context, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetDialogUseCase_1_1Trigger.xhtml" title="An Enum listing the possible triggers of a reset.">ResetDialogUseCase.Trigger</a>) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00276">276</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00304">304</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">References <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1ResetDialogUseCase.xhtml#a0d6417499122089b8988c7ee62fead31">ResetDialogUseCase.reset()</a>, and <a class="el" href="#a4094d8d10ab33341b914ff18e7e474de">soundManager</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#ae5a0add4473098e782b911d32936209b">getModel()</a>, <a class="el" href="#a28a5762d8d31015b80ee6a5dd2be28b8">onFactionSwitchReset()</a>, and <a class="el" href="#a22941cb6b0262be8c7ebc4618badc040">onResetButtonPressed()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ae5a0add4473098e782b911d32936209b">getModel()</a>, and <a class="el" href="#a22941cb6b0262be8c7ebc4618badc040">onResetButtonPressed()</a>.</p>
 
 </div>
 </div>
@@ -630,12 +664,12 @@ Static Private Attributes</h2></td></tr>
 <div class="line">                assert app != null;</div>
 <div class="line">                return new GameBoardViewModel(app);</div>
 <div class="line">            })</div>
-<div class="ttc" id="aclasscom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel_xhtml_acb460c2984ba718eb70bc33eebd73181"><div class="ttname"><a href="#acb460c2984ba718eb70bc33eebd73181">com.peternaggschga.gwent.ui.main.GameBoardViewModel.GameBoardViewModel</a></div><div class="ttdeci">GameBoardViewModel(@NonNull GwentApplication application)</div><div class="ttdoc">Constructor of a GameBoardViewModel object.</div><div class="ttdef"><b>Definition</b> <a href="GameBoardViewModel_8java_source.xhtml#l00060">GameBoardViewModel.java:60</a></div></div>
+<div class="ttc" id="aclasscom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel_xhtml_acb460c2984ba718eb70bc33eebd73181"><div class="ttname"><a href="#acb460c2984ba718eb70bc33eebd73181">com.peternaggschga.gwent.ui.main.GameBoardViewModel.GameBoardViewModel</a></div><div class="ttdeci">GameBoardViewModel(@NonNull GwentApplication application)</div><div class="ttdoc">Constructor of a GameBoardViewModel object.</div><div class="ttdef"><b>Definition</b> <a href="GameBoardViewModel_8java_source.xhtml#l00063">GameBoardViewModel.java:63</a></div></div>
 </div><!-- fragment -->
 <p>ViewModelInitializer used by androidx.lifecycle.ViewModelProvider.Factory to instantiate the class. </p>
 <dl class="section see"><dt>See also</dt><dd>androidx.lifecycle.ViewModelProvider.Factory.from(ViewModelInitializer[]) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00045">45</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00048">48</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ae5a0add4473098e782b911d32936209b">getModel()</a>.</p>
 
@@ -666,7 +700,7 @@ Static Private Attributes</h2></td></tr>
 <dd>
 <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1MenuUiState.xhtml" title="A data class encapsulating the visible state of the menu in the main view of the application.">MenuUiState</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00080">80</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00083">83</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a741c34d352ad72953b5d431147d92a68">getMenuUiState()</a>.</p>
 
@@ -697,7 +731,7 @@ Static Private Attributes</h2></td></tr>
 <dd>
 <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1RowUiState.xhtml" title="A data class encapsulating the visible state of a row in the main view of the application.">RowUiState</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00071">71</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00074">74</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ae5a0add4473098e782b911d32936209b">getModel()</a>, and <a class="el" href="#acf8fcf6c0b750dc417f5ff54420e3628">getRowUiState()</a>.</p>
 
@@ -725,7 +759,7 @@ Static Private Attributes</h2></td></tr>
 
 <p><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1sounds_1_1SoundManager.xhtml" title="A class responsible for initializing and playing sounds when they are enabled.">SoundManager</a> used to play Sound effects on click events. </p>
 
-<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00085">85</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="GameBoardViewModel_8java_source.xhtml#l00088">88</a> of file <a class="el" href="GameBoardViewModel_8java_source.xhtml">GameBoardViewModel.java</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#ae5a0add4473098e782b911d32936209b">getModel()</a>, <a class="el" href="#a47c07bb50839c5077726098a28cfa1b7">getSoundManager()</a>, <a class="el" href="#a5ef2d63af57234284d33d7b57be4254a">onBurnButtonPressed()</a>, <a class="el" href="#a810102318e0bca26cf7d33c8e012fae5">onHornViewPressed()</a>, <a class="el" href="#a92684e638142bff7af7ad875ce23a5c3">onWeatherViewPressed()</a>, and <a class="el" href="#a03874ac0ca4a457846b63d9d45a8d926">reset()</a>.</p>
 

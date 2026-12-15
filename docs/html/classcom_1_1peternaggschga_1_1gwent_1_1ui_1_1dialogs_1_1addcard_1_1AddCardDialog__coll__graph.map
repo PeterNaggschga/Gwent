@@ -8,24 +8,25 @@
 <area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="173,392,193,442,198,454,193,451,188,444,170,396"/>
 <area shape="rect" id="Node000005" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1sounds_1_1SoundManager.xhtml" title="A class responsible for initializing and playing sounds when they are enabled." alt="" coords="226,366,334,394"/>
 <area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="274,393,232,456,228,452,269,395"/>
-<area shape="rect" id="Node000006" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1sounds_1_1Sound.xhtml" title="A data class encapsulating information on a certain sound effect, e.g., its id in a SoundPool and whe..." alt="" coords="214,266,265,293"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="239,291,238,317,243,341,251,355,246,354,238,343,233,317,236,296"/>
-<area shape="rect" id="Node000007" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml" title="A helper class responsible for initializing the NumberPicker views of an AddCardDialog (in ...." alt="" coords="398,366,580,394"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="471,393,424,421,369,446,283,469,282,464,367,440,422,416,466,395"/>
-<area shape="rect" id="Node000008" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" title=" " alt="" coords="234,206,403,233"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="319,230,321,262,325,277,332,292,352,314,376,332,430,361,424,361,373,337,349,318,328,295,320,279,316,262,316,235"/>
-<area shape="rect" id="Node000009" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" title="A generic abstract wrapper class around NumberPicker used to select values of arbitrary types extendi..." alt="" coords="358,5,522,50"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="359,60,346,76,329,109,321,145,319,179,320,207,315,205,313,179,315,144,324,107,341,72,362,56"/>
-<area shape="rect" id="Node000011" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" title=" " alt="" coords="359,145,521,173"/>
-<area shape="poly" id="edge11_Node000011_Node000009" title=" " alt="" coords="441,62,442,146,437,144,439,67"/>
-<area shape="rect" id="Node000012" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" title=" " alt="" coords="456,197,773,242"/>
-<area shape="poly" id="edge13_Node000012_Node000009" title=" " alt="" coords="507,54,531,72,558,103,580,136,609,198,604,197,575,139,554,106,527,76,506,60"/>
-<area shape="rect" id="Node000010" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1DamageValuePicker.xhtml" title="A ValuePicker used for selection of damage values for UnitEntity.damage." alt="" coords="422,266,562,293"/>
-<area shape="poly" id="edge9_Node000007_Node000010" title=" " alt="" coords="493,291,493,317,492,351,488,348,488,317,490,295"/>
-<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="442,186,447,214,457,240,478,266,472,265,452,243,442,215,439,190"/>
-<area shape="poly" id="edge12_Node000007_Node000012" title=" " alt="" coords="619,239,619,291,612,319,598,344,577,361,575,357,594,341,607,317,614,291,616,243"/>
-<area shape="rect" id="Node000013" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadManager.xhtml" title="A class used by the CardNumberPickerAdapter to determine the first squad with members or set the defa..." alt="" coords="741,266,848,293"/>
-<area shape="poly" id="edge14_Node000007_Node000013" title=" " alt="" coords="768,292,634,345,562,365,561,360,632,340,763,294"/>
-<area shape="rect" id="Node000014" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml" title="A data class encapsulating information about the squad defined by .squadNumber, i...." alt="" coords="762,145,846,173"/>
-<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="805,171,799,250,795,247,801,175"/>
+<area shape="rect" id="Node000006" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1sounds_1_1Sound.xhtml" title="A data class encapsulating information on a certain sound effect, e.g., its id in a SoundPool and whe..." alt="" coords="190,266,241,293"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="217,291,221,316,231,341,244,357,239,356,227,344,216,318,215,296"/>
+<area shape="rect" id="Node000007" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml" title="A helper class responsible for initializing the NumberPicker views of an AddCardDialog using reactive..." alt="" coords="422,366,604,394"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="490,393,434,421,369,446,283,468,282,463,367,440,432,416,485,395"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="265,266,348,293"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="334,300,365,321,398,340,466,366,460,367,396,345,362,325,333,305"/>
+<area shape="rect" id="Node000009" href="$interfacecom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1AbilityFilter.xhtml" title="Provides selectable abilities, hero damage values, and the number of distinct Tight Bond squads for a..." alt="" coords="372,266,457,293"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="410,291,405,317,405,330,410,341,427,359,422,358,405,344,400,331,399,317,407,295"/>
+<area shape="rect" id="Node000010" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" title=" " alt="" coords="441,206,610,233"/>
+<area shape="poly" id="edge9_Node000007_Node000010" title=" " alt="" coords="526,231,518,351,513,348,522,235"/>
+<area shape="rect" id="Node000011" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" title="A generic abstract wrapper class around NumberPicker used to select values of arbitrary types extendi..." alt="" coords="604,5,769,50"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="614,56,592,76,567,109,549,145,530,207,526,204,544,143,563,106,588,72,609,59"/>
+<area shape="rect" id="Node000013" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" title=" " alt="" coords="606,145,767,173"/>
+<area shape="poly" id="edge13_Node000013_Node000011" title=" " alt="" coords="688,63,689,147,684,144,685,67"/>
+<area shape="rect" id="Node000014" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" title=" " alt="" coords="761,197,1079,242"/>
+<area shape="poly" id="edge15_Node000014_Node000011" title=" " alt="" coords="748,54,777,72,816,103,851,137,906,198,900,197,847,140,812,107,774,76,748,59"/>
+<area shape="rect" id="Node000012" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1DamageValuePicker.xhtml" title="A ValuePicker used for selection of damage values for UnitEntity.damage." alt="" coords="755,266,896,293"/>
+<area shape="poly" id="edge11_Node000007_Node000012" title=" " alt="" coords="797,292,659,345,586,365,585,360,658,340,792,294"/>
+<area shape="poly" id="edge16_Node000007_Node000013" title=" " alt="" coords="683,171,654,229,609,295,576,329,544,358,541,354,573,325,604,292,649,226,678,175"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="702,183,724,213,751,240,794,266,788,266,748,244,720,216,701,188"/>
+<area shape="poly" id="edge14_Node000007_Node000014" title=" " alt="" coords="922,239,920,268,910,295,895,314,880,327,839,345,800,355,745,363,622,375,621,370,745,358,799,350,838,340,877,323,892,311,905,292,915,267,919,243"/>
 </map>

@@ -27,7 +27,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="icon.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Gwent<span id="projectnumber">&#160;2.1.3</span>
+   <div id="projectname">Gwent<span id="projectnumber">&#160;2.2.0</span>
    </div>
    <div id="projectbrief">An app enabling you to play the Gwent card game from The Witcher 3 with analog cards.</div>
   </td>
@@ -126,7 +126,9 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:a64cd93a57bbc3596151220099485d5da" id="r_a64cd93a57bbc3596151220099485d5da"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a64cd93a57bbc3596151220099485d5da">initializeViewModel</a> ()</td></tr>
 <tr class="memdesc:a64cd93a57bbc3596151220099485d5da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initializes the Views in this activity to communicate with the gameBoardViewModel.  <br /></td></tr>
 <tr class="memitem:aec1874bc5278fb43418e7addd7f131bc" id="r_aec1874bc5278fb43418e7addd7f131bc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec1874bc5278fb43418e7addd7f131bc">inflateFactionPopup</a> ()</td></tr>
-<tr class="memdesc:aec1874bc5278fb43418e7addd7f131bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows a new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1ChangeFactionDialog.xhtml" title="An OverlayDialog class used to change the faction design.">ChangeFactionDialog</a> enabling the user to choose the preferred theme.  <br /></td></tr>
+<tr class="memdesc:aec1874bc5278fb43418e7addd7f131bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows the faction picker, then applies the theme and any reset before updating the leader.  <br /></td></tr>
+<tr class="memitem:a63462be22aa7b737d1cedb8e6f1ff2a6" id="r_a63462be22aa7b737d1cedb8e6f1ff2a6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63462be22aa7b737d1cedb8e6f1ff2a6">requestSkelligeLeader</a> ()</td></tr>
+<tr class="memdesc:a63462be22aa7b737d1cedb8e6f1ff2a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asks for and saves the Skellige leader.  <br /></td></tr>
 <tr class="memitem:a361713fb0bb5a9a8d4c120938410d2dd" id="r_a361713fb0bb5a9a8d4c120938410d2dd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a361713fb0bb5a9a8d4c120938410d2dd">inflateCoinFlipPopup</a> ()</td></tr>
 <tr class="memdesc:a361713fb0bb5a9a8d4c120938410d2dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows a new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1CoinFlipDialog.xhtml" title="An OverlayDialog class showing the result of a coin-flip.">CoinFlipDialog</a> and plays a coin-flip sound using SoundManagerplayCoinSound().  <br /></td></tr>
 </table><table class="memberdecls">
@@ -142,7 +144,7 @@ Private Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>An AppCompatActivity that is called on startup and that encapsulates the main view onto the game board. </p>
 
-<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00046">46</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00050">50</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a361713fb0bb5a9a8d4c120938410d2dd" name="a361713fb0bb5a9a8d4c120938410d2dd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a361713fb0bb5a9a8d4c120938410d2dd">&#9670;&#160;</a></span>inflateCoinFlipPopup()</h2>
@@ -169,7 +171,7 @@ Private Attributes</h2></td></tr>
 
 <p>Shows a new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1CoinFlipDialog.xhtml" title="An OverlayDialog class showing the result of a coin-flip.">CoinFlipDialog</a> and plays a coin-flip sound using SoundManagerplayCoinSound(). </p>
 
-<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00274">274</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00297">297</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a4d398d2d6a520ecd25683cca0bb16209">gameBoardViewModel</a>.</p>
 
@@ -200,12 +202,11 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Shows a new <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1ChangeFactionDialog.xhtml" title="An OverlayDialog class used to change the faction design.">ChangeFactionDialog</a> enabling the user to choose the preferred theme. </p>
-<p>The decision is saved in the preference at the key FactionSwitchListenerTHEME_PREFERENCE_KEY and if the user opted to reset on faction switch (i.e., the preference at R.stringpreference_key_faction_reset is true), GameBoardViewModelonFactionSwitchReset(Context) is called. </p>
+<p>Shows the faction picker, then applies the theme and any reset before updating the leader. </p>
 
-<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00250">250</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00257">257</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#ad173c3212e2cf6f3968c2420f9f70dde">disposables</a>, and <a class="el" href="#a4d398d2d6a520ecd25683cca0bb16209">gameBoardViewModel</a>.</p>
+<p class="reference">References <a class="el" href="#ad173c3212e2cf6f3968c2420f9f70dde">disposables</a>, <a class="el" href="#a4d398d2d6a520ecd25683cca0bb16209">gameBoardViewModel</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1GwentApplication.xhtml#a35cad5577f40311544e8b631b515f3d4">GwentApplication.getRepository()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a2dd6e28ae541fdc679eb17d74847b23e">onCreate()</a>.</p>
 
@@ -237,9 +238,9 @@ Private Attributes</h2></td></tr>
 <p>Initializes the Views in this activity to communicate with the gameBoardViewModel. </p>
 <p>Sets android.widget.Button.OnClickListener for the weather-, horn-, and card-views of each row as well as listeners for the reset-, weather- and burn-buttons. </p>
 
-<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00191">191</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00195">195</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#ad173c3212e2cf6f3968c2420f9f70dde">disposables</a>, <a class="el" href="#a4d398d2d6a520ecd25683cca0bb16209">gameBoardViewModel</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1ShowUnitsDialog.xhtml#af09ed2d6cbf65b0ff42b287e24d78479">ShowUnitsDialog.getDialog()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1RowUiStateObserver.xhtml#adfaf1bbbef08c96067b2a6494d6d0552">RowUiStateObserver.getObserver()</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1GwentApplication.xhtml#a35cad5577f40311544e8b631b515f3d4">GwentApplication.getRepository()</a>.</p>
+<p class="reference">References <a class="el" href="#ad173c3212e2cf6f3968c2420f9f70dde">disposables</a>, <a class="el" href="#a4d398d2d6a520ecd25683cca0bb16209">gameBoardViewModel</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1ShowUnitsDialog.xhtml#af09ed2d6cbf65b0ff42b287e24d78479">ShowUnitsDialog.getDialog()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1RowUiStateObserver.xhtml#a96a9b1c83f977870e6751546a71d1397">RowUiStateObserver.getObserver()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1GwentApplication.xhtml#a35cad5577f40311544e8b631b515f3d4">GwentApplication.getRepository()</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1FactionSwitchListener.xhtml#a179bf9fa061a07dbce6b7f60869cfb4e">FactionSwitchListener.THEME_SKELLIGE</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a2dd6e28ae541fdc679eb17d74847b23e">onCreate()</a>.</p>
 
@@ -269,7 +270,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Sets the theme and layout, initializes gameBoardViewModel and factionSwitchListener and sets listeners for some menu buttons. </p>
-<p>If the application is started for the first time (as tracked by the preference at key R.stringpreference_first_use_key) the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1introduction_1_1IntroductionActivity.xhtml" title="An AppCompatActivity that gives the user an introduction into the usage of the application.">IntroductionActivity</a> is called first. The theme is set according to the preference at the key specified by FactionSwitchListenerTHEME_PREFERENCE_KEY. The layout is set to R.layoutactivity_main. android.widget.Button.OnClickListeners are set for the buttons referenced by R.idfactionButton, R.idcoinButton, and R.idsettingsButton.</p>
+<p>If the application is started for the first time (as tracked by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1introduction_1_1IntroductionActivity.xhtml#a51cd80670da0bacce7ae990fff44615b" title="SharedPreferences key tracking whether the introduction has been completed.">IntroductionActivity.FIRST_USE_PREFERENCE_KEY</a>) the <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1introduction_1_1IntroductionActivity.xhtml" title="An AppCompatActivity that gives the user an introduction into the usage of the application.">IntroductionActivity</a> is called first. The theme is set according to the preference at the key specified by FactionSwitchListenerTHEME_PREFERENCE_KEY. The layout is set to R.layoutactivity_main. android.widget.Button.OnClickListeners are set for the buttons referenced by R.idfactionButton, R.idcoinButton, and R.idsettingsButton.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">savedInstanceState</td><td>If the activity is being re-initialized after previously being shut down then this Bundle contains the data it most recently supplied in onSaveInstanceState. <b><em>Note: Otherwise it is null.</em></b> </td></tr>
@@ -277,7 +278,7 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00083">83</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00087">87</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#ad173c3212e2cf6f3968c2420f9f70dde">disposables</a>, <a class="el" href="#ac45b5ec2a6e1d4878010107289a34c51">factionSwitchListener</a>, <a class="el" href="#a4d398d2d6a520ecd25683cca0bb16209">gameBoardViewModel</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1FactionSwitchListener.xhtml#a1fcbf494f0c8f7cdb408760cd1dbd84f">FactionSwitchListener.getListener()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml#ae5a0add4473098e782b911d32936209b">GameBoardViewModel.getModel()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1GwentApplication.xhtml#a35cad5577f40311544e8b631b515f3d4">GwentApplication.getRepository()</a>, <a class="el" href="#a361713fb0bb5a9a8d4c120938410d2dd">inflateCoinFlipPopup()</a>, <a class="el" href="#aec1874bc5278fb43418e7addd7f131bc">inflateFactionPopup()</a>, <a class="el" href="#a64cd93a57bbc3596151220099485d5da">initializeViewModel()</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1FactionSwitchListener.xhtml#a89af7f9312297baed792e4419111424b">FactionSwitchListener.setTheme()</a>.</p>
 
@@ -309,7 +310,7 @@ Private Attributes</h2></td></tr>
 <p>Called when the activity is destroyed. </p>
 <p>Disposes and clears all io.reactivex.rxjava3.disposables.Disposables in disposables. </p>
 
-<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00180">180</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00184">184</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#ad173c3212e2cf6f3968c2420f9f70dde">disposables</a>.</p>
 
@@ -341,7 +342,7 @@ Private Attributes</h2></td></tr>
 <p>Called when the application is resumed after a pause or on startup. </p>
 <p>Sets the background image according to the preference at the key referenced by R.stringpreference_key_design. </p>
 
-<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00124">124</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00128">128</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
 
 </div>
 </div>
@@ -368,7 +369,38 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00154">154</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00158">158</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+
+</div>
+</div>
+<a id="a63462be22aa7b737d1cedb8e6f1ff2a6" name="a63462be22aa7b737d1cedb8e6f1ff2a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63462be22aa7b737d1cedb8e6f1ff2a6">&#9670;&#160;</a></span>requestSkelligeLeader()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void requestSkelligeLeader </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Asks for and saves the Skellige leader. </p>
+
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00278">278</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#ad173c3212e2cf6f3968c2420f9f70dde">disposables</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1GwentApplication.xhtml#a35cad5577f40311544e8b631b515f3d4">GwentApplication.getRepository()</a>.</p>
 
 </div>
 </div>
@@ -395,9 +427,9 @@ Private Attributes</h2></td></tr>
 
 <p>CompositeDisposable used to store all io.reactivex.rxjava3.disposables.Disposables, this activity might create to allow for their disposal in <a class="el" href="#a8a744b43949a3939f448facad211e3d2" title="Called when the activity is destroyed.">onDestroy()</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00052">52</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00056">56</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#aec1874bc5278fb43418e7addd7f131bc">inflateFactionPopup()</a>, <a class="el" href="#a64cd93a57bbc3596151220099485d5da">initializeViewModel()</a>, <a class="el" href="#a2dd6e28ae541fdc679eb17d74847b23e">onCreate()</a>, and <a class="el" href="#a8a744b43949a3939f448facad211e3d2">onDestroy()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#aec1874bc5278fb43418e7addd7f131bc">inflateFactionPopup()</a>, <a class="el" href="#a64cd93a57bbc3596151220099485d5da">initializeViewModel()</a>, <a class="el" href="#a2dd6e28ae541fdc679eb17d74847b23e">onCreate()</a>, <a class="el" href="#a8a744b43949a3939f448facad211e3d2">onDestroy()</a>, and <a class="el" href="#a63462be22aa7b737d1cedb8e6f1ff2a6">requestSkelligeLeader()</a>.</p>
 
 </div>
 </div>
@@ -424,7 +456,7 @@ Private Attributes</h2></td></tr>
 <p>SharedPreferences.OnSharedPreferenceChangeListener that is called when faction-layout, i.e., the androidx.preference.Preference at the key defined by com.peternaggschga.gwent.ui.main.FactionSwitchListenerTHEME_PREFERENCE_KEY, is changed. </p>
 <p>Reference must be kept (even if not used) to avoid garbage collection of the registered listener (see <a href="https://developer.android.com/reference/android/content/SharedPreferences.html.registerOnSharedPreferenceChangeListener(android.content.SharedPreferences.OnSharedPreferenceChangeListener)">here</a> for more information). </p>
 
-<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00061">61</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00065">65</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a2dd6e28ae541fdc679eb17d74847b23e">onCreate()</a>.</p>
 
@@ -452,7 +484,7 @@ Private Attributes</h2></td></tr>
 
 <p><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml" title="An AndroidViewModel class responsible for encapsulating and offering state of views in activity_main....">GameBoardViewModel</a> holding the ui state of this activity. </p>
 
-<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00066">66</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="MainActivity_8java_source.xhtml#l00070">70</a> of file <a class="el" href="MainActivity_8java_source.xhtml">MainActivity.java</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a361713fb0bb5a9a8d4c120938410d2dd">inflateCoinFlipPopup()</a>, <a class="el" href="#aec1874bc5278fb43418e7addd7f131bc">inflateFactionPopup()</a>, <a class="el" href="#a64cd93a57bbc3596151220099485d5da">initializeViewModel()</a>, and <a class="el" href="#a2dd6e28ae541fdc679eb17d74847b23e">onCreate()</a>.</p>
 

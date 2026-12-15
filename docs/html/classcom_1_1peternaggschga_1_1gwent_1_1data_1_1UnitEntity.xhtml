@@ -27,7 +27,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="icon.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Gwent<span id="projectnumber">&#160;2.1.3</span>
+   <div id="projectname">Gwent<span id="projectnumber">&#160;2.2.0</span>
    </div>
    <div id="projectbrief">An app enabling you to play the Gwent card game from The Witcher 3 with analog cards.</div>
   </td>
@@ -104,6 +104,10 @@ Collaboration diagram for UnitEntity:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:ab25f808c68a066fc0cdc7c9b021d7b4b" id="r_ab25f808c68a066fc0cdc7c9b021d7b4b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab25f808c68a066fc0cdc7c9b021d7b4b">copy</a> ()</td></tr>
+<tr class="memdesc:ab25f808c68a066fc0cdc7c9b021d7b4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an independent copy with the same stats but an unset ID.  <br /></td></tr>
+<tr class="memitem:a36cea24be142407a330ee8df1399a35f" id="r_a36cea24be142407a330ee8df1399a35f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36cea24be142407a330ee8df1399a35f">withStats</a> (@IntRange(from=0) int <a class="el" href="#a9b39867abc3f09243fcdc739bd9e6c90">damage</a>, @NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml">Ability</a> <a class="el" href="#a5166d6b9d9497ed5d402127ab50d3fb8">ability</a>, @Nullable Integer <a class="el" href="#a637c5da5eaf4033fca4c69bc47131db9">squad</a>)</td></tr>
+<tr class="memdesc:a36cea24be142407a330ee8df1399a35f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a copy with new stats, retaining this unit's ID, row, and epic status.  <br /></td></tr>
 <tr class="memitem:ab7358cd524711854289beeacb701c4c0" id="r_ab7358cd524711854289beeacb701c4c0"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab7358cd524711854289beeacb701c4c0">calculateDamage</a> (@NonNull <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml">DamageCalculator</a> calculator)</td></tr>
 <tr class="memdesc:ab7358cd524711854289beeacb701c4c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the damage of this unit when (de-)buffed.  <br /></td></tr>
 <tr class="memitem:ad7956b45ce2f5624ace02d85ae02e822" id="r_ad7956b45ce2f5624ace02d85ae02e822"><td class="memItemLeft" align="right" valign="top"><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml">Color</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad7956b45ce2f5624ace02d85ae02e822">isBuffed</a> (@NonNull <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml">DamageCalculator</a> calculator)</td></tr>
@@ -122,6 +126,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a828d8843cccd0da546ac7dc56b73a554"><td class="mdescLeft">&#160;</td><td class="mdescRight">Getter for .squad.  <br /></td></tr>
 <tr class="memitem:a7b4c7609164291af622cb5d223f05fc2" id="r_a7b4c7609164291af622cb5d223f05fc2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b4c7609164291af622cb5d223f05fc2">getRow</a> ()</td></tr>
 <tr class="memdesc:a7b4c7609164291af622cb5d223f05fc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Getter for .row.  <br /></td></tr>
+<tr class="memitem:a39e5bc339e3b5924ec96de42fbb8f33f" id="r_a39e5bc339e3b5924ec96de42fbb8f33f"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a39e5bc339e3b5924ec96de42fbb8f33f">equals</a> (Object o)</td></tr>
+<tr class="memdesc:a39e5bc339e3b5924ec96de42fbb8f33f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares identity and all persisted stats, allowing streams to detect in-place database updates.  <br /></td></tr>
+<tr class="memitem:a077e18fe97323c7194e2665ffc766399" id="r_a077e18fe97323c7194e2665ffc766399"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a077e18fe97323c7194e2665ffc766399">hashCode</a> ()</td></tr>
+<tr class="memdesc:a077e18fe97323c7194e2665ffc766399"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a hash derived from identity and all persisted stats.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -130,10 +138,12 @@ Static Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
-<tr class="memitem:a9ead4146c22a6722c35ee954bfc2c0ba" id="r_a9ead4146c22a6722c35ee954bfc2c0ba"><td class="memItemLeft" align="right" valign="top">static final Integer[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ead4146c22a6722c35ee954bfc2c0ba">EPIC_DAMAGE_VALUES</a> = new Integer[]{0, 7, 8, 10, 11, 15}</td></tr>
-<tr class="memdesc:a9ead4146c22a6722c35ee954bfc2c0ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Integer array containing every damage value an epic unit may have.  <br /></td></tr>
+<tr class="memitem:a43f4d7c9c4fc65f2f012489675fa1650" id="r_a43f4d7c9c4fc65f2f012489675fa1650"><td class="memItemLeft" align="right" valign="top">static final Set&lt; Integer &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43f4d7c9c4fc65f2f012489675fa1650">EPIC_DAMAGE_VALUES</a> = Set.of(0, 7, 8, 10, 11, 15)</td></tr>
+<tr class="memdesc:a43f4d7c9c4fc65f2f012489675fa1650"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set containing every damage value an epic unit may have.  <br /></td></tr>
 <tr class="memitem:a78cdfb96cd5805e91f3eaa5b5028a872" id="r_a78cdfb96cd5805e91f3eaa5b5028a872"><td class="memItemLeft" align="right" valign="top">static final int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a78cdfb96cd5805e91f3eaa5b5028a872">NON_EPIC_DAMAGE_VALUES_UPPER_BOUND</a> = 20</td></tr>
 <tr class="memdesc:a78cdfb96cd5805e91f3eaa5b5028a872"><td class="mdescLeft">&#160;</td><td class="mdescRight">Integer defining what the maximum damage of a non-epic <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml" title="A class representing a card on the game board.">UnitEntity</a> can be.  <br /></td></tr>
+<tr class="memitem:ae809a8d44906fb0fb44898b02a85ff21" id="r_ae809a8d44906fb0fb44898b02a85ff21"><td class="memItemLeft" align="right" valign="top">static final int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae809a8d44906fb0fb44898b02a85ff21">BERSERKER_SQUAD</a> = 4</td></tr>
+<tr class="memdesc:ae809a8d44906fb0fb44898b02a85ff21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tight Bond squad reserved for transformed ranged Berserkers, outside selectable squads 1–3.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pac-methods" class="groupheader"><a id="pac-methods" name="pac-methods"></a>
 Package Functions</h2></td></tr>
@@ -151,6 +161,11 @@ Package Functions</h2></td></tr>
 <tr class="memdesc:a3a8147552b52ee6088a8469dac5eb8c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Setter for .squad.  <br /></td></tr>
 <tr class="memitem:af8499b484b27c56a0bfdea9dc6741f1f" id="r_af8499b484b27c56a0bfdea9dc6741f1f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8499b484b27c56a0bfdea9dc6741f1f">setRow</a> (@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml">RowType</a> <a class="el" href="#a3c8d8f00a01f8f79a14c7cdf972b518a">row</a>)</td></tr>
 <tr class="memdesc:af8499b484b27c56a0bfdea9dc6741f1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Setter for .row.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:ae26245d96f2a75f996ef93bad77720a7" id="r_ae26245d96f2a75f996ef93bad77720a7"><td class="memItemLeft" align="right" valign="top">String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae26245d96f2a75f996ef93bad77720a7">toString</a> (@NonNull Context context, int count)</td></tr>
+<tr class="memdesc:ae26245d96f2a75f996ef93bad77720a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Formats these stats with a noun appropriate for the number of identical units.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -171,7 +186,7 @@ Private Attributes</h2></td></tr>
 <div class="textblock"><p>A class representing a card on the game board. </p>
 <p>Is a persistent Entity and is therefore saved in a database table named <span class="tt">units</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00036">36</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00038">38</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a27cc4faaa592b3e81af338e4bee3c1e4" name="a27cc4faaa592b3e81af338e4bee3c1e4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a27cc4faaa592b3e81af338e4bee3c1e4">&#9670;&#160;</a></span>UnitEntity()</h2>
@@ -234,11 +249,11 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00105">105</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00112">112</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#a5166d6b9d9497ed5d402127ab50d3fb8">ability</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d">Ability.BINDING</a>, <a class="el" href="#a9b39867abc3f09243fcdc739bd9e6c90">damage</a>, <a class="el" href="#ab9b91da433ef42b138de453dd30cfd65">epic</a>, <a class="el" href="#a3c8d8f00a01f8f79a14c7cdf972b518a">row</a>, and <a class="el" href="#a637c5da5eaf4033fca4c69bc47131db9">squad</a>.</p>
+<p class="reference">References <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#a5166d6b9d9497ed5d402127ab50d3fb8">ability</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d">Ability.BINDING</a>, <a class="el" href="#a9b39867abc3f09243fcdc739bd9e6c90">damage</a>, <a class="el" href="#ab9b91da433ef42b138de453dd30cfd65">epic</a>, <a class="el" href="#a3c8d8f00a01f8f79a14c7cdf972b518a">row</a>, and <a class="el" href="#a637c5da5eaf4033fca4c69bc47131db9">squad</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a27cb3e2f2d60a07f21e7308387d824a5">collectionToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#a27cb3e2f2d60a07f21e7308387d824a5">collectionToString()</a>, <a class="el" href="#ab25f808c68a066fc0cdc7c9b021d7b4b">copy()</a>, <a class="el" href="#a39e5bc339e3b5924ec96de42fbb8f33f">equals()</a>, and <a class="el" href="#a36cea24be142407a330ee8df1399a35f">withStats()</a>.</p>
 
 </div>
 </div>
@@ -269,7 +284,7 @@ Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>An Integer representing the units (de-)buffed damage. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>.<a class="el" href="#ac10b854131d21646691dcdd7da559a22" title="Getter for .damage.">getDamage()</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00132">132</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00170">170</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a9b39867abc3f09243fcdc739bd9e6c90">damage</a>, and <a class="el" href="#ab9b91da433ef42b138de453dd30cfd65">epic</a>.</p>
 
@@ -303,7 +318,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Creates a String containing the descriptions of all units in the given collection, separated by commas. </p>
-<p>If n units have the same description, instead of printing the same description n times, "n×" is printed in front of the description. Unit descriptions are created using .toString(Context). Ordering of units in the given Collection is not guaranteed to be kept.</p>
+<p>If n units have the same description, instead of printing the same description n times, the count is printed in front of a quantity-aware description. Unit descriptions are created using .toString(Context). Ordering of units in the given Collection is not guaranteed to be kept.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">context</td><td>Context used to acquire String resources. </td></tr>
@@ -320,11 +335,67 @@ Private Attributes</h2></td></tr>
 </dl>
 <dl class="section see"><dt>See also</dt><dd>.toString(Context) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00166">166</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00204">204</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1BurnDialogUseCase.xhtml#a20b39f92d2d1dd47ff6e6a00e1f0ef6a">BurnDialogUseCase.burn()</a>.</p>
+
+</div>
+</div>
+<a id="ab25f808c68a066fc0cdc7c9b021d7b4b" name="ab25f808c68a066fc0cdc7c9b021d7b4b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab25f808c68a066fc0cdc7c9b021d7b4b">&#9670;&#160;</a></span>copy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity</a> copy </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates an independent copy with the same stats but an unset ID. </p>
+<dl class="section return"><dt>Returns</dt><dd>A new unit with ID 0, so Room generates a new identity when it is inserted. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00135">135</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#a5166d6b9d9497ed5d402127ab50d3fb8">ability</a>, <a class="el" href="#a9b39867abc3f09243fcdc739bd9e6c90">damage</a>, <a class="el" href="#ab9b91da433ef42b138de453dd30cfd65">epic</a>, <a class="el" href="#a3c8d8f00a01f8f79a14c7cdf972b518a">row</a>, and <a class="el" href="#a637c5da5eaf4033fca4c69bc47131db9">squad</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a36cea24be142407a330ee8df1399a35f">withStats()</a>.</p>
+
+</div>
+</div>
+<a id="a39e5bc339e3b5924ec96de42fbb8f33f" name="a39e5bc339e3b5924ec96de42fbb8f33f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39e5bc339e3b5924ec96de42fbb8f33f">&#9670;&#160;</a></span>equals()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean equals </td>
+          <td>(</td>
+          <td class="paramtype">Object</td>          <td class="paramname"><span class="paramname"><em>o</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Compares identity and all persisted stats, allowing streams to detect in-place database updates. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">o</td><td>Object to compare with this unit. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether ID, epic status, damage, ability, squad, and row are equal. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00435">435</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#a5166d6b9d9497ed5d402127ab50d3fb8">ability</a>, <a class="el" href="#a9b39867abc3f09243fcdc739bd9e6c90">damage</a>, <a class="el" href="#ab9b91da433ef42b138de453dd30cfd65">epic</a>, <a class="el" href="#a3c8d8f00a01f8f79a14c7cdf972b518a">row</a>, and <a class="el" href="#a637c5da5eaf4033fca4c69bc47131db9">squad</a>.</p>
 
 </div>
 </div>
@@ -346,11 +417,11 @@ Private Attributes</h2></td></tr>
 <p>Getter for .ability. </p>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml" title="An enum listing the different card abilities possible.">Ability</a> representing the units' ability. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00315">315</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00367">367</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a5166d6b9d9497ed5d402127ab50d3fb8">ability</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#ac81806a8e6b5fc4c387b0ccf9da10081">toString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ae26245d96f2a75f996ef93bad77720a7">toString()</a>.</p>
 
 </div>
 </div>
@@ -373,11 +444,11 @@ Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>Integer representing the card's base-damage. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>.calculateDamage(DamageCalculator) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00291">291</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00343">343</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a9b39867abc3f09243fcdc739bd9e6c90">damage</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#a153f5d007b319c56b1b562e60cdab81a">SquadState.getState()</a>, and <a class="el" href="#ac81806a8e6b5fc4c387b0ccf9da10081">toString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml#a153f5d007b319c56b1b562e60cdab81a">SquadState.getState()</a>, and <a class="el" href="#ae26245d96f2a75f996ef93bad77720a7">toString()</a>.</p>
 
 </div>
 </div>
@@ -399,11 +470,11 @@ Private Attributes</h2></td></tr>
 <p>Getter for .id. </p>
 <dl class="section return"><dt>Returns</dt><dd>Integer representing the units' id. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00252">252</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00304">304</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a7441ef0865bcb3db9b8064dd7375c1ea">id</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml#afadd6685869d8e92af3d4fa8d74d4907">UnitRepository.getUnitsFlowable()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuildDirector.xhtml#af21aedfca0ce4c9d72ec0b40b6752e3d">DamageCalculatorBuildDirector.setHorns()</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuildDirector.xhtml#a0d48271edd2c5002718a00c3428a81b6">DamageCalculatorBuildDirector.setMoralBoosts()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuildDirector.xhtml#af21aedfca0ce4c9d72ec0b40b6752e3d">DamageCalculatorBuildDirector.setHorns()</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculatorBuildDirector.xhtml#a0d48271edd2c5002718a00c3428a81b6">DamageCalculatorBuildDirector.setMoralBoosts()</a>.</p>
 
 </div>
 </div>
@@ -425,11 +496,11 @@ Private Attributes</h2></td></tr>
 <p>Getter for .row. </p>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowType.xhtml" title="An enum listing the different types of attack rows.">RowType</a> representing the units combat row. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00362">362</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00414">414</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a3c8d8f00a01f8f79a14c7cdf972b518a">row</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#ac81806a8e6b5fc4c387b0ccf9da10081">toString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ae26245d96f2a75f996ef93bad77720a7">toString()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase.xhtml#a6ea154d4a9f1562264f3990f85796376">TransformBerserkersUseCase.transform()</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase.xhtml#a9bf0bd88cbe2addded9fdae08620aaa1">TransformBerserkersUseCase.transformAddedUnits()</a>.</p>
 
 </div>
 </div>
@@ -451,11 +522,36 @@ Private Attributes</h2></td></tr>
 <p>Getter for .squad. </p>
 <dl class="section return"><dt>Returns</dt><dd>Integer representing the units' squad if .ability is <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d" title="Represents a card that has the Tight Bond ability.">Ability.BINDING</a> or <span class="tt">null</span>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00335">335</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00387">387</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a637c5da5eaf4033fca4c69bc47131db9">squad</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#ac81806a8e6b5fc4c387b0ccf9da10081">toString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ae26245d96f2a75f996ef93bad77720a7">toString()</a>.</p>
+
+</div>
+</div>
+<a id="a077e18fe97323c7194e2665ffc766399" name="a077e18fe97323c7194e2665ffc766399"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a077e18fe97323c7194e2665ffc766399">&#9670;&#160;</a></span>hashCode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int hashCode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns a hash derived from identity and all persisted stats. </p>
+<p>Units must not be modified while used as hash-based collection keys.</p>
+<dl class="section return"><dt>Returns</dt><dd>A hash consistent with <a class="el" href="#a39e5bc339e3b5924ec96de42fbb8f33f" title="Compares identity and all persisted stats, allowing streams to detect in-place database updates.">equals(Object)</a>. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00450">450</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#a5166d6b9d9497ed5d402127ab50d3fb8">ability</a>, <a class="el" href="#a9b39867abc3f09243fcdc739bd9e6c90">damage</a>, <a class="el" href="#ab9b91da433ef42b138de453dd30cfd65">epic</a>, <a class="el" href="#a3c8d8f00a01f8f79a14c7cdf972b518a">row</a>, and <a class="el" href="#a637c5da5eaf4033fca4c69bc47131db9">squad</a>.</p>
 
 </div>
 </div>
@@ -485,7 +581,7 @@ Private Attributes</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>A <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml" title="An enum containing values representing whether a unit is buffed, de-buffed or not affected by status ...">Color</a> representing the units (de-)buffed damage. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd>.<a class="el" href="#ac10b854131d21646691dcdd7da559a22" title="Getter for .damage.">getDamage()</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00147">147</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00185">185</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#ab9b91da433ef42b138de453dd30cfd65">epic</a>.</p>
 
@@ -509,11 +605,11 @@ Private Attributes</h2></td></tr>
 <p>Getter for .epic. </p>
 <dl class="section return"><dt>Returns</dt><dd>Boolean representing whether the card is epic. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00271">271</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00323">323</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#ab9b91da433ef42b138de453dd30cfd65">epic</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1ShowUnitsDialog.xhtml#af09ed2d6cbf65b0ff42b287e24d78479">ShowUnitsDialog.getDialog()</a>, and <a class="el" href="#ac81806a8e6b5fc4c387b0ccf9da10081">toString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#ae26245d96f2a75f996ef93bad77720a7">toString()</a>.</p>
 
 </div>
 </div>
@@ -549,9 +645,11 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00325">325</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00377">377</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a5166d6b9d9497ed5d402127ab50d3fb8">ability</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a36cea24be142407a330ee8df1399a35f">withStats()</a>.</p>
 
 </div>
 </div>
@@ -593,9 +691,11 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00302">302</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00354">354</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a9b39867abc3f09243fcdc739bd9e6c90">damage</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a36cea24be142407a330ee8df1399a35f">withStats()</a>.</p>
 
 </div>
 </div>
@@ -631,7 +731,7 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00281">281</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00333">333</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#ab9b91da433ef42b138de453dd30cfd65">epic</a>.</p>
 
@@ -669,7 +769,7 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00262">262</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00314">314</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a7441ef0865bcb3db9b8064dd7375c1ea">id</a>.</p>
 
@@ -707,7 +807,7 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00372">372</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00424">424</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a3c8d8f00a01f8f79a14c7cdf972b518a">row</a>.</p>
 
@@ -751,14 +851,16 @@ Private Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00346">346</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00398">398</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a5166d6b9d9497ed5d402127ab50d3fb8">ability</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d">Ability.BINDING</a>, and <a class="el" href="#a637c5da5eaf4033fca4c69bc47131db9">squad</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a36cea24be142407a330ee8df1399a35f">withStats()</a>.</p>
 
 </div>
 </div>
 <a id="ac81806a8e6b5fc4c387b0ccf9da10081" name="ac81806a8e6b5fc4c387b0ccf9da10081"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac81806a8e6b5fc4c387b0ccf9da10081">&#9670;&#160;</a></span>toString()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac81806a8e6b5fc4c387b0ccf9da10081">&#9670;&#160;</a></span>toString() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -782,9 +884,102 @@ Private Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A string representing the unit. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00210">210</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00249">249</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#ac81806a8e6b5fc4c387b0ccf9da10081">toString()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#ac81806a8e6b5fc4c387b0ccf9da10081">toString()</a>.</p>
+
+</div>
+</div>
+<a id="ae26245d96f2a75f996ef93bad77720a7" name="ae26245d96f2a75f996ef93bad77720a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae26245d96f2a75f996ef93bad77720a7">&#9670;&#160;</a></span>toString() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">String toString </td>
+          <td>(</td>
+          <td class="paramtype">@NonNull Context</td>          <td class="paramname"><span class="paramname"><em>context</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>count</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Formats these stats with a noun appropriate for the number of identical units. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">context</td><td>Context used to acquire String resources. </td></tr>
+    <tr><td class="paramname">count</td><td>Number of identical units used to select the grammatical number. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A quantity-aware string representation of this unit's stats. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00261">261</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#a5166d6b9d9497ed5d402127ab50d3fb8">ability</a>, <a class="el" href="#ab9b91da433ef42b138de453dd30cfd65">epic</a>, <a class="el" href="#ae094c2923561135a1e3519607e85af29">getAbility()</a>, <a class="el" href="#ac10b854131d21646691dcdd7da559a22">getDamage()</a>, <a class="el" href="#a7b4c7609164291af622cb5d223f05fc2">getRow()</a>, <a class="el" href="#a828d8843cccd0da546ac7dc56b73a554">getSquad()</a>, <a class="el" href="#a980415328b23e2d013670698b93c274e">isEpic()</a>, <a class="el" href="#a3c8d8f00a01f8f79a14c7cdf972b518a">row</a>, and <a class="el" href="#a637c5da5eaf4033fca4c69bc47131db9">squad</a>.</p>
+
+</div>
+</div>
+<a id="a36cea24be142407a330ee8df1399a35f" name="a36cea24be142407a330ee8df1399a35f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36cea24be142407a330ee8df1399a35f">&#9670;&#160;</a></span>withStats()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity</a> withStats </td>
+          <td>(</td>
+          <td class="paramtype">@IntRange(from=0) int</td>          <td class="paramname"><span class="paramname"><em>damage</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">@NonNull <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml">Ability</a></td>          <td class="paramname"><span class="paramname"><em>ability</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">@Nullable Integer</td>          <td class="paramname"><span class="paramname"><em>squad</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates a copy with new stats, retaining this unit's ID, row, and epic status. </p>
+<p>Does not modify the original unit.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">damage</td><td>New base damage. </td></tr>
+    <tr><td class="paramname">ability</td><td>New ability. </td></tr>
+    <tr><td class="paramname">squad</td><td>Positive Tight Bond squad, or null for other abilities. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A unit suitable for updating the existing database entry by ID. </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">IllegalArgumentException</td><td>When damage or the ability/squad combination is invalid. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00150">150</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+
+<p class="reference">References <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#a5166d6b9d9497ed5d402127ab50d3fb8">ability</a>, <a class="el" href="#ab25f808c68a066fc0cdc7c9b021d7b4b">copy()</a>, <a class="el" href="#a9b39867abc3f09243fcdc739bd9e6c90">damage</a>, <a class="el" href="#a7441ef0865bcb3db9b8064dd7375c1ea">id</a>, <a class="el" href="#ad776fe4fc575627d76950bc95255f532">setAbility()</a>, <a class="el" href="#a8650909d8bbffc2ec64cf8311d025a55">setDamage()</a>, <a class="el" href="#a3a8147552b52ee6088a8469dac5eb8c3">setSquad()</a>, and <a class="el" href="#a637c5da5eaf4033fca4c69bc47131db9">squad</a>.</p>
 
 </div>
 </div>
@@ -812,9 +1007,37 @@ Private Attributes</h2></td></tr>
 <p>Defines the <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml" title="An enum listing the different card abilities possible.">Ability</a> of the represented card. </p>
 <p>Is set to <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a899caa602e4fff675b17cdbab33607ec" title="Represents a card that has no ability.">Ability.NONE</a> by default. Must not be <span class="tt">null</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00075">75</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00082">82</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#ae094c2923561135a1e3519607e85af29">getAbility()</a>, <a class="el" href="#ad776fe4fc575627d76950bc95255f532">setAbility()</a>, <a class="el" href="#a3a8147552b52ee6088a8469dac5eb8c3">setSquad()</a>, and <a class="el" href="#ac81806a8e6b5fc4c387b0ccf9da10081">toString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#ab25f808c68a066fc0cdc7c9b021d7b4b">copy()</a>, <a class="el" href="#a39e5bc339e3b5924ec96de42fbb8f33f">equals()</a>, <a class="el" href="#ae094c2923561135a1e3519607e85af29">getAbility()</a>, <a class="el" href="#a077e18fe97323c7194e2665ffc766399">hashCode()</a>, <a class="el" href="#ad776fe4fc575627d76950bc95255f532">setAbility()</a>, <a class="el" href="#a3a8147552b52ee6088a8469dac5eb8c3">setSquad()</a>, <a class="el" href="#ae26245d96f2a75f996ef93bad77720a7">toString()</a>, and <a class="el" href="#a36cea24be142407a330ee8df1399a35f">withStats()</a>.</p>
+
+</div>
+</div>
+<a id="ae809a8d44906fb0fb44898b02a85ff21" name="ae809a8d44906fb0fb44898b02a85ff21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae809a8d44906fb0fb44898b02a85ff21">&#9670;&#160;</a></span>BERSERKER_SQUAD</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">final int BERSERKER_SQUAD = 4</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tight Bond squad reserved for transformed ranged Berserkers, outside selectable squads 1–3. </p>
+
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00073">73</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml#a9780202b45538f9af65797e7e2215a2e">UnitRepository.createUnit()</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1TransformBerserkersUseCase.xhtml#a6ea154d4a9f1562264f3990f85796376">TransformBerserkersUseCase.transform()</a>.</p>
 
 </div>
 </div>
@@ -841,9 +1064,9 @@ Private Attributes</h2></td></tr>
 <p>Defines the base-damage of the represented card. </p>
 <p>Must be non-negative. </p>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00055">55</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00057">57</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#ab7358cd524711854289beeacb701c4c0">calculateDamage()</a>, <a class="el" href="#ac10b854131d21646691dcdd7da559a22">getDamage()</a>, and <a class="el" href="#a8650909d8bbffc2ec64cf8311d025a55">setDamage()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#ab7358cd524711854289beeacb701c4c0">calculateDamage()</a>, <a class="el" href="#ab25f808c68a066fc0cdc7c9b021d7b4b">copy()</a>, <a class="el" href="#a39e5bc339e3b5924ec96de42fbb8f33f">equals()</a>, <a class="el" href="#ac10b854131d21646691dcdd7da559a22">getDamage()</a>, <a class="el" href="#a077e18fe97323c7194e2665ffc766399">hashCode()</a>, <a class="el" href="#a8650909d8bbffc2ec64cf8311d025a55">setDamage()</a>, and <a class="el" href="#a36cea24be142407a330ee8df1399a35f">withStats()</a>.</p>
 
 </div>
 </div>
@@ -870,14 +1093,14 @@ Private Attributes</h2></td></tr>
 <p>Defines whether the represented card is epic. </p>
 <p>Is set to <span class="tt">false</span> by default. </p>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00049">49</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00051">51</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#ab7358cd524711854289beeacb701c4c0">calculateDamage()</a>, <a class="el" href="#ad7956b45ce2f5624ace02d85ae02e822">isBuffed()</a>, <a class="el" href="#a980415328b23e2d013670698b93c274e">isEpic()</a>, <a class="el" href="#a2c8e6a1cbd0a96c49599288e226eb096">setEpic()</a>, and <a class="el" href="#ac81806a8e6b5fc4c387b0ccf9da10081">toString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#ab7358cd524711854289beeacb701c4c0">calculateDamage()</a>, <a class="el" href="#ab25f808c68a066fc0cdc7c9b021d7b4b">copy()</a>, <a class="el" href="#a39e5bc339e3b5924ec96de42fbb8f33f">equals()</a>, <a class="el" href="#a077e18fe97323c7194e2665ffc766399">hashCode()</a>, <a class="el" href="#ad7956b45ce2f5624ace02d85ae02e822">isBuffed()</a>, <a class="el" href="#a980415328b23e2d013670698b93c274e">isEpic()</a>, <a class="el" href="#a2c8e6a1cbd0a96c49599288e226eb096">setEpic()</a>, and <a class="el" href="#ae26245d96f2a75f996ef93bad77720a7">toString()</a>.</p>
 
 </div>
 </div>
-<a id="a9ead4146c22a6722c35ee954bfc2c0ba" name="a9ead4146c22a6722c35ee954bfc2c0ba"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9ead4146c22a6722c35ee954bfc2c0ba">&#9670;&#160;</a></span>EPIC_DAMAGE_VALUES</h2>
+<a id="a43f4d7c9c4fc65f2f012489675fa1650" name="a43f4d7c9c4fc65f2f012489675fa1650"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43f4d7c9c4fc65f2f012489675fa1650">&#9670;&#160;</a></span>EPIC_DAMAGE_VALUES</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -886,7 +1109,7 @@ Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">final Integer [] EPIC_DAMAGE_VALUES = new Integer[]{0, 7, 8, 10, 11, 15}</td>
+          <td class="memname">final Set&lt;Integer&gt; EPIC_DAMAGE_VALUES = Set.of(0, 7, 8, 10, 11, 15)</td>
         </tr>
       </table>
   </td>
@@ -896,11 +1119,11 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Integer array containing every damage value an epic unit may have. </p>
+<p>Set containing every damage value an epic unit may have. </p>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00061">61</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00063">63</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml#a096a4cd3bc6cebd810469a2ab0aadbad">CardNumberPickerAdapter.addSelectedUnits()</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml#ac4cd6452364605f29eeb3025e3833b54">UnitRepository.insertUnit()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml#a9780202b45538f9af65797e7e2215a2e">UnitRepository.createUnit()</a>.</p>
 
 </div>
 </div>
@@ -927,9 +1150,9 @@ Private Attributes</h2></td></tr>
 <p>Defines the primary key of the represented unit. </p>
 <p>Is generated automatically on insert. </p>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00042">42</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00044">44</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a67283be3f45257d1e0c474c563ebb6b6">getId()</a>, and <a class="el" href="#a3d929477fef71d52c9c6df2ba2d50841">setId()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a67283be3f45257d1e0c474c563ebb6b6">getId()</a>, <a class="el" href="#a3d929477fef71d52c9c6df2ba2d50841">setId()</a>, and <a class="el" href="#a36cea24be142407a330ee8df1399a35f">withStats()</a>.</p>
 
 </div>
 </div>
@@ -955,9 +1178,9 @@ Private Attributes</h2></td></tr>
 
 <p>Integer defining what the maximum damage of a non-epic <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml" title="A class representing a card on the game board.">UnitEntity</a> can be. </p>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00066">66</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00068">68</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml#ac4cd6452364605f29eeb3025e3833b54">UnitRepository.insertUnit()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitRepository.xhtml#a9780202b45538f9af65797e7e2215a2e">UnitRepository.createUnit()</a>.</p>
 
 </div>
 </div>
@@ -984,9 +1207,9 @@ Private Attributes</h2></td></tr>
 <p>Defines the attack row the card lies in. </p>
 <p>Must not be <span class="tt">null</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00092">92</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00099">99</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#a7b4c7609164291af622cb5d223f05fc2">getRow()</a>, <a class="el" href="#af8499b484b27c56a0bfdea9dc6741f1f">setRow()</a>, and <a class="el" href="#ac81806a8e6b5fc4c387b0ccf9da10081">toString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#ab25f808c68a066fc0cdc7c9b021d7b4b">copy()</a>, <a class="el" href="#a39e5bc339e3b5924ec96de42fbb8f33f">equals()</a>, <a class="el" href="#a7b4c7609164291af622cb5d223f05fc2">getRow()</a>, <a class="el" href="#a077e18fe97323c7194e2665ffc766399">hashCode()</a>, <a class="el" href="#af8499b484b27c56a0bfdea9dc6741f1f">setRow()</a>, and <a class="el" href="#ae26245d96f2a75f996ef93bad77720a7">toString()</a>.</p>
 
 </div>
 </div>
@@ -1013,9 +1236,9 @@ Private Attributes</h2></td></tr>
 <p>Defines the squad the unit belongs to if .ability is <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1Ability.xhtml#a77b03b1381e92c96d2d82170ca29402d" title="Represents a card that has the Tight Bond ability.">Ability.BINDING</a>. </p>
 <p>If .ability is anything else, this value is <span class="tt">null</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00084">84</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="UnitEntity_8java_source.xhtml#l00091">91</a> of file <a class="el" href="UnitEntity_8java_source.xhtml">UnitEntity.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#a828d8843cccd0da546ac7dc56b73a554">getSquad()</a>, <a class="el" href="#a3a8147552b52ee6088a8469dac5eb8c3">setSquad()</a>, and <a class="el" href="#ac81806a8e6b5fc4c387b0ccf9da10081">toString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a27cc4faaa592b3e81af338e4bee3c1e4">UnitEntity()</a>, <a class="el" href="#ab25f808c68a066fc0cdc7c9b021d7b4b">copy()</a>, <a class="el" href="#a39e5bc339e3b5924ec96de42fbb8f33f">equals()</a>, <a class="el" href="#a828d8843cccd0da546ac7dc56b73a554">getSquad()</a>, <a class="el" href="#a077e18fe97323c7194e2665ffc766399">hashCode()</a>, <a class="el" href="#a3a8147552b52ee6088a8469dac5eb8c3">setSquad()</a>, <a class="el" href="#ae26245d96f2a75f996ef93bad77720a7">toString()</a>, and <a class="el" href="#a36cea24be142407a330ee8df1399a35f">withStats()</a>.</p>
 
 </div>
 </div>

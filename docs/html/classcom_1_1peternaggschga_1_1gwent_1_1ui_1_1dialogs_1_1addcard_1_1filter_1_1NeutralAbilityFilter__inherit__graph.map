@@ -1,0 +1,5 @@
+<map id="NeutralAbilityFilter" name="NeutralAbilityFilter">
+<area shape="rect" id="Node000001" title="The neutral&#45;card baseline used by every faction&#39;s filter." alt="" coords="5,81,139,109"/>
+<area shape="rect" id="Node000002" href="$interfacecom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1AbilityFilter.xhtml" title="Provides selectable abilities, hero damage values, and the number of distinct Tight Bond squads for a..." alt="" coords="29,5,115,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,46,75,82,70,80,70,50"/>
+</map>

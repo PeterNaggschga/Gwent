@@ -44,9 +44,9 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"Ability_8java_source.xhtml",
-"classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadManager.xhtml#a6022deae36caaf2a1827b7e78b28d961",
-"classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1sounds_1_1SoundManager.xhtml#ae96ab0a84d0b8949bba084c6cbd243c2"
+"AbilityFilter_8java_source.xhtml",
+"classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1CoinFlipDialog.xhtml#a85e87cb5ced88dff7c8173ecc4f636d1",
+"classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1MainActivity.xhtml#a4d398d2d6a520ecd25683cca0bb16209"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

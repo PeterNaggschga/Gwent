@@ -1,3 +1,5 @@
 <map id="RowUiState" name="RowUiState">
-<area shape="rect" id="Node000001" title="A data class encapsulating the visible state of a row in the main view of the application." alt="" coords="5,5,92,33"/>
+<area shape="rect" id="Node000001" title="A data class encapsulating the visible state of a row in the main view of the application." alt="" coords="11,106,98,134"/>
+<area shape="rect" id="Node000002" href="$enumcom_1_1peternaggschga_1_1gwent_1_1data_1_1RowBuffState.xhtml" title="An enum listing the mutually exclusive buff states of a combat row." alt="" coords="5,5,104,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="57,31,57,90,52,89,53,35"/>
 </map>

@@ -47,7 +47,7 @@
   </g>
 </defs>
 <script type="application/ecmascript">
-var viewWidth = 644;
+var viewWidth = 813;
 var viewHeight = 375;
 var sectionId = 'dynsection-1';
 </script>
@@ -147,9 +147,9 @@ var sectionId = 'dynsection-1';
 <g id="Node000006" class="node">
 <title>Node6</title>
 <g id="a_Node000006"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1sounds_1_1Sound.xhtml" target="_top" xlink:title="A data class encapsulating information on a certain sound effect, e.g., its id in a SoundPool and whe...">
-<polygon fill="white" stroke="none" points="194.88,-171.75 156.88,-171.75 156.88,-151 194.88,-151 194.88,-171.75"/>
-<text xml:space="preserve" text-anchor="start" x="160.88" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00">Sound</text>
-<polygon fill="none" stroke="#666666" points="156.88,-151 156.88,-171.75 194.88,-171.75 194.88,-151 156.88,-151"/>
+<polygon fill="white" stroke="none" points="176.88,-171.75 138.88,-171.75 138.88,-151 176.88,-151 176.88,-171.75"/>
+<text xml:space="preserve" text-anchor="start" x="142.88" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00">Sound</text>
+<polygon fill="none" stroke="#666666" points="138.88,-151 138.88,-171.75 176.88,-171.75 176.88,-151 138.88,-151"/>
 </a>
 </g>
 </g>
@@ -157,19 +157,19 @@ var sectionId = 'dynsection-1';
 <g id="edge5_Node000005_Node000006" class="edge">
 <title>Node6&#45;&gt;Node5</title>
 <g id="a_edge5_Node000005_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M173.98,-151.08C172.46,-141.43 171.37,-126.11 176.62,-114.25 178.08,-110.97 180.14,-107.89 182.5,-105.08"/>
-<polygon fill="none" stroke="#63b8ff" points="182.53,-105.05 184.08,-98.01 191.18,-96.73 189.63,-103.78 182.53,-105.05"/>
+<path fill="none" stroke="#63b8ff" d="M157.9,-151.14C158.34,-141.26 160.28,-125.49 167.62,-114.25 170.16,-110.37 173.45,-106.87 177.03,-103.77"/>
+<polygon fill="none" stroke="#63b8ff" points="177.12,-103.7 179.61,-96.93 186.81,-96.63 184.32,-103.39 177.12,-103.7"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="179.62" y="-120.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;sounds</text>
+<text xml:space="preserve" text-anchor="start" x="170.62" y="-120.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;sounds</text>
 </g>
 <!-- Node7 -->
 <g id="Node000007" class="node">
 <title>Node7</title>
-<g id="a_Node000007"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml" target="_top" xlink:title="A helper class responsible for initializing the NumberPicker views of an AddCardDialog (in ....">
-<polygon fill="white" stroke="none" points="431.38,-96.25 294.38,-96.25 294.38,-75.5 431.38,-75.5 431.38,-96.25"/>
-<text xml:space="preserve" text-anchor="start" x="298.38" y="-82.75" font-family="Helvetica,sans-Serif" font-size="10.00">CardNumberPickerAdapter</text>
-<polygon fill="none" stroke="#666666" points="294.38,-75.5 294.38,-96.25 431.38,-96.25 431.38,-75.5 294.38,-75.5"/>
+<g id="a_Node000007"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1CardNumberPickerAdapter.xhtml" target="_top" xlink:title="A helper class responsible for initializing the NumberPicker views of an AddCardDialog using reactive...">
+<polygon fill="white" stroke="none" points="449.38,-96.25 312.38,-96.25 312.38,-75.5 449.38,-75.5 449.38,-96.25"/>
+<text xml:space="preserve" text-anchor="start" x="316.38" y="-82.75" font-family="Helvetica,sans-Serif" font-size="10.00">CardNumberPickerAdapter</text>
+<polygon fill="none" stroke="#666666" points="312.38,-75.5 312.38,-96.25 449.38,-96.25 449.38,-75.5 312.38,-75.5"/>
 </a>
 </g>
 </g>
@@ -177,19 +177,19 @@ var sectionId = 'dynsection-1';
 <g id="edge6_Node000001_Node000007" class="edge">
 <title>Node7&#45;&gt;Node1</title>
 <g id="a_edge6_Node000001_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M347.28,-75.51C329.56,-65.22 299.5,-48.82 271.88,-38.75 251.36,-31.27 228.06,-25.33 207.68,-20.92"/>
-<polygon fill="none" stroke="#63b8ff" points="207.73,-20.93 201.04,-23.63 195.98,-18.5 202.67,-15.8 207.73,-20.93"/>
+<path fill="none" stroke="#63b8ff" d="M361.57,-75.52C340.07,-65.38 304.11,-49.26 271.88,-38.75 251.2,-32.01 227.95,-26.22 207.67,-21.72"/>
+<polygon fill="none" stroke="#63b8ff" points="207.75,-21.74 201.05,-24.39 196.02,-19.21 202.73,-16.57 207.75,-21.74"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="315.78" y="-45" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;pickerAdapter</text>
+<text xml:space="preserve" text-anchor="start" x="323.42" y="-45" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;pickerAdapter</text>
 </g>
 <!-- Node8 -->
 <g id="Node000008" class="node">
 <title>Node8</title>
-<g id="a_Node000008"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="none" points="298.12,-216.88 171.62,-216.88 171.62,-196.12 298.12,-196.12 298.12,-216.88"/>
-<text xml:space="preserve" text-anchor="start" x="175.62" y="-203.38" font-family="Helvetica,sans-Serif" font-size="10.00">ValuePicker&lt; Boolean &gt;</text>
-<polygon fill="none" stroke="#666666" points="171.62,-196.12 171.62,-216.88 298.12,-216.88 298.12,-196.12 171.62,-196.12"/>
+<g id="a_Node000008"><a xlink:title=" ">
+<polygon fill="white" stroke="none" points="256.88,-171.75 194.88,-171.75 194.88,-151 256.88,-151 256.88,-171.75"/>
+<text xml:space="preserve" text-anchor="start" x="198.88" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00">Disposable</text>
+<polygon fill="none" stroke="#bfbfbf" points="194.88,-151 194.88,-171.75 256.88,-171.75 256.88,-151 194.88,-151"/>
 </a>
 </g>
 </g>
@@ -197,82 +197,38 @@ var sectionId = 'dynsection-1';
 <g id="edge7_Node000007_Node000008" class="edge">
 <title>Node8&#45;&gt;Node7</title>
 <g id="a_edge7_Node000007_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M234.02,-196.49C233.39,-184.88 233.96,-164.59 243.62,-151 261.07,-126.47 290.9,-110.44 316.36,-100.54"/>
-<polygon fill="none" stroke="#63b8ff" points="316.3,-100.56 320.58,-94.75 327.58,-96.47 323.31,-102.27 316.3,-100.56"/>
+<path fill="none" stroke="#63b8ff" d="M246.27,-144.23C259.3,-134.51 276.89,-122.47 293.88,-114.25 309.41,-106.74 327.49,-100.66 343.13,-96.16"/>
+<polygon fill="none" stroke="#63b8ff" points="244.29,-141.33 238.48,-150.18 248.55,-146.89 244.29,-141.33"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="246.62" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;epicPicker</text>
 </g>
 <!-- Node9 -->
 <g id="Node000009" class="node">
 <title>Node9</title>
-<g id="a_Node000009"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" target="_top" xlink:title="A generic abstract wrapper class around NumberPicker used to select values of arbitrary types extendi...">
-<polygon fill="white" stroke="none" points="387.62,-367 264.12,-367 264.12,-333.5 387.62,-333.5 387.62,-367"/>
-<text xml:space="preserve" text-anchor="start" x="268.12" y="-353.5" font-family="Helvetica,sans-Serif" font-size="10.00">ValuePicker&lt; T extends</text>
-<text xml:space="preserve" text-anchor="start" x="289.12" y="-340.75" font-family="Helvetica,sans-Serif" font-size="10.00"> Comparable &gt;</text>
-<polygon fill="none" stroke="#666666" points="264.12,-333.5 264.12,-367 387.62,-367 387.62,-333.5 264.12,-333.5"/>
+<g id="a_Node000009"><a xlink:href="interfacecom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1AbilityFilter.xhtml" target="_top" xlink:title="Provides selectable abilities, hero damage values, and the number of distinct Tight Bond squads for a...">
+<polygon fill="white" stroke="none" points="339,-171.75 274.75,-171.75 274.75,-151 339,-151 339,-171.75"/>
+<text xml:space="preserve" text-anchor="start" x="278.75" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00">AbilityFilter</text>
+<polygon fill="none" stroke="#666666" points="274.75,-151 274.75,-171.75 339,-171.75 339,-151 274.75,-151"/>
 </a>
 </g>
 </g>
-<!-- Node9&#45;&gt;Node8 -->
-<g id="edge8_Node000008_Node000009" class="edge">
-<title>Node9&#45;&gt;Node8</title>
-<g id="a_edge8_Node000008_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="orange" d="M266.24,-327.62C261.48,-324.14 257.16,-320.12 253.62,-315.5 230.62,-285.42 232.05,-236.84 233.83,-216.7"/>
-<polygon fill="orange" stroke="orange" points="264.23,-330.49 274.55,-332.87 267.97,-324.57 264.23,-330.49"/>
+<!-- Node9&#45;&gt;Node7 -->
+<g id="edge8_Node000007_Node000009" class="edge">
+<title>Node9&#45;&gt;Node7</title>
+<g id="a_edge8_Node000007_Node000009"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M302.51,-151.32C298.37,-141.31 293.86,-125.15 301.62,-114.25 305.04,-109.45 309.36,-105.49 314.21,-102.21"/>
+<polygon fill="none" stroke="#63b8ff" points="314.18,-102.23 317.55,-95.85 324.73,-96.52 321.36,-102.89 314.18,-102.23"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="256.62" y="-294.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&lt; Boolean &gt;</text>
-</g>
-<!-- Node11 -->
-<g id="Node000011" class="node">
-<title>Node11</title>
-<g id="a_Node000011"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="none" points="386.5,-262 265.25,-262 265.25,-241.25 386.5,-241.25 386.5,-262"/>
-<text xml:space="preserve" text-anchor="start" x="269.25" y="-248.5" font-family="Helvetica,sans-Serif" font-size="10.00">ValuePicker&lt; Integer &gt;</text>
-<polygon fill="none" stroke="#666666" points="265.25,-241.25 265.25,-262 386.5,-262 386.5,-241.25 265.25,-241.25"/>
-</a>
-</g>
-</g>
-<!-- Node9&#45;&gt;Node11 -->
-<g id="edge11_Node000011_Node000009" class="edge">
-<title>Node9&#45;&gt;Node11</title>
-<g id="a_edge11_Node000011_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="orange" d="M325.88,-322.43C325.88,-302.26 325.88,-275.81 325.88,-261.97"/>
-<polygon fill="orange" stroke="orange" points="322.38,-322.21 325.88,-332.21 329.38,-322.21 322.38,-322.21"/>
-</a>
-</g>
-<text xml:space="preserve" text-anchor="start" x="328.88" y="-294.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&lt; Integer &gt;</text>
-</g>
-<!-- Node12 -->
-<g id="Node000012" class="node">
-<title>Node12</title>
-<g id="a_Node000012"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="none" points="576,-223.25 337.75,-223.25 337.75,-189.75 576,-189.75 576,-223.25"/>
-<text xml:space="preserve" text-anchor="start" x="341.75" y="-209.75" font-family="Helvetica,sans-Serif" font-size="10.00">ValuePicker&lt; com.peternaggschga.gwent.data.</text>
-<text xml:space="preserve" text-anchor="start" x="435.5" y="-197" font-family="Helvetica,sans-Serif" font-size="10.00">Ability &gt;</text>
-<polygon fill="none" stroke="#666666" points="337.75,-189.75 337.75,-223.25 576,-223.25 576,-189.75 337.75,-189.75"/>
-</a>
-</g>
-</g>
-<!-- Node9&#45;&gt;Node12 -->
-<g id="edge13_Node000012_Node000009" class="edge">
-<title>Node9&#45;&gt;Node12</title>
-<g id="a_edge13_Node000012_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="orange" d="M375.88,-328.16C381.97,-324.44 387.82,-320.23 392.88,-315.5 421.71,-288.57 441.76,-245.73 451.04,-222.94"/>
-<polygon fill="orange" stroke="orange" points="374.52,-324.91 367.51,-332.85 377.94,-331.02 374.52,-324.91"/>
-</a>
-</g>
-<text xml:space="preserve" text-anchor="start" x="423.75" y="-303" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&lt; com::peternaggschga</text>
-<text xml:space="preserve" text-anchor="start" x="423.75" y="-286.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">  ::gwent::data::Ability &gt;</text>
+<text xml:space="preserve" text-anchor="start" x="304.62" y="-120.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;abilityFilter</text>
 </g>
 <!-- Node10 -->
 <g id="Node000010" class="node">
 <title>Node10</title>
-<g id="a_Node000010"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1DamageValuePicker.xhtml" target="_top" xlink:title="A ValuePicker used for selection of damage values for UnitEntity.damage.">
-<polygon fill="white" stroke="none" points="417.62,-171.75 312.12,-171.75 312.12,-151 417.62,-151 417.62,-171.75"/>
-<text xml:space="preserve" text-anchor="start" x="316.12" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00">DamageValuePicker</text>
-<polygon fill="none" stroke="#666666" points="312.12,-151 312.12,-171.75 417.62,-171.75 417.62,-151 312.12,-151"/>
+<g id="a_Node000010"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="none" points="453.12,-216.88 326.62,-216.88 326.62,-196.12 453.12,-196.12 453.12,-216.88"/>
+<text xml:space="preserve" text-anchor="start" x="330.62" y="-203.38" font-family="Helvetica,sans-Serif" font-size="10.00">ValuePicker&lt; Boolean &gt;</text>
+<polygon fill="none" stroke="#666666" points="326.62,-196.12 326.62,-216.88 453.12,-216.88 453.12,-196.12 326.62,-196.12"/>
 </a>
 </g>
 </g>
@@ -280,70 +236,123 @@ var sectionId = 'dynsection-1';
 <g id="edge9_Node000007_Node000010" class="edge">
 <title>Node10&#45;&gt;Node7</title>
 <g id="a_edge9_Node000007_Node000010"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M364.62,-151.25C364.48,-145.93 364.29,-139.08 364.12,-133 363.91,-125.19 363.68,-116.64 363.47,-109.05"/>
-<polygon fill="none" stroke="#63b8ff" points="363.47,-108.96 359.31,-103.07 363.15,-96.97 367.31,-102.85 363.47,-108.96"/>
+<path fill="none" stroke="#63b8ff" d="M389.17,-196.19C387.76,-177.57 384.55,-135.27 382.56,-109.08"/>
+<polygon fill="none" stroke="#63b8ff" points="382.55,-109 378.11,-103.32 381.65,-97.04 386.09,-102.72 382.55,-109"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="367.12" y="-120.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;damagePicker</text>
+<text xml:space="preserve" text-anchor="start" x="390.25" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;epicPicker</text>
+</g>
+<!-- Node11 -->
+<g id="Node000011" class="node">
+<title>Node11</title>
+<g id="a_Node000011"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" target="_top" xlink:title="A generic abstract wrapper class around NumberPicker used to select values of arbitrary types extendi...">
+<polygon fill="white" stroke="none" points="572.62,-367 449.12,-367 449.12,-333.5 572.62,-333.5 572.62,-367"/>
+<text xml:space="preserve" text-anchor="start" x="453.12" y="-353.5" font-family="Helvetica,sans-Serif" font-size="10.00">ValuePicker&lt; T extends</text>
+<text xml:space="preserve" text-anchor="start" x="474.12" y="-340.75" font-family="Helvetica,sans-Serif" font-size="10.00"> Comparable &gt;</text>
+<polygon fill="none" stroke="#666666" points="449.12,-333.5 449.12,-367 572.62,-367 572.62,-333.5 449.12,-333.5"/>
+</a>
+</g>
 </g>
 <!-- Node11&#45;&gt;Node10 -->
 <g id="edge10_Node000010_Node000011" class="edge">
 <title>Node11&#45;&gt;Node10</title>
 <g id="a_edge10_Node000010_Node000011"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M326.48,-230.04C327.57,-217.74 330.3,-202.14 336.88,-189.75 340.57,-182.78 346.67,-176.51 352.23,-171.73"/>
-<polygon fill="none" stroke="#63b8ff" points="322.99,-229.7 325.92,-239.89 329.98,-230.1 322.99,-229.7"/>
+<path fill="none" stroke="orange" d="M454.56,-327.99C448.76,-324.38 443.3,-320.23 438.62,-315.5 409.87,-286.37 396.36,-237.27 391.77,-216.85"/>
+<polygon fill="orange" stroke="orange" points="452.78,-331.01 463.21,-332.84 456.2,-324.9 452.78,-331.01"/>
 </a>
 </g>
-</g>
-<!-- Node12&#45;&gt;Node7 -->
-<g id="edge12_Node000007_Node000012" class="edge">
-<title>Node12&#45;&gt;Node7</title>
-<g id="a_edge12_Node000007_Node000012"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M458.99,-189.99C460.81,-170.11 460.77,-135.64 442.88,-114.25 438.68,-109.24 433.54,-105.15 427.89,-101.8"/>
-<polygon fill="none" stroke="#63b8ff" points="428.12,-101.91 420.97,-102.87 417.34,-96.64 424.49,-95.68 428.12,-101.91"/>
-</a>
-</g>
-<text xml:space="preserve" text-anchor="start" x="462.75" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;abilityPicker</text>
+<text xml:space="preserve" text-anchor="start" x="441.62" y="-294.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&lt; Boolean &gt;</text>
 </g>
 <!-- Node13 -->
 <g id="Node000013" class="node">
 <title>Node13</title>
-<g id="a_Node000013"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadManager.xhtml" target="_top" xlink:title="A class used by the CardNumberPickerAdapter to determine the first squad with members or set the defa...">
-<polygon fill="white" stroke="none" points="632.25,-171.75 551.5,-171.75 551.5,-151 632.25,-151 632.25,-171.75"/>
-<text xml:space="preserve" text-anchor="start" x="555.5" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00">SquadManager</text>
-<polygon fill="none" stroke="#666666" points="551.5,-151 551.5,-171.75 632.25,-171.75 632.25,-151 551.5,-151"/>
+<g id="a_Node000013"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="none" points="571.5,-262 450.25,-262 450.25,-241.25 571.5,-241.25 571.5,-262"/>
+<text xml:space="preserve" text-anchor="start" x="454.25" y="-248.5" font-family="Helvetica,sans-Serif" font-size="10.00">ValuePicker&lt; Integer &gt;</text>
+<polygon fill="none" stroke="#666666" points="450.25,-241.25 450.25,-262 571.5,-262 571.5,-241.25 450.25,-241.25"/>
 </a>
 </g>
 </g>
-<!-- Node13&#45;&gt;Node7 -->
-<g id="edge14_Node000007_Node000013" class="edge">
-<title>Node13&#45;&gt;Node7</title>
-<g id="a_edge14_Node000007_Node000013"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M569.85,-151.09C545.8,-141.17 506.03,-125.36 470.88,-114.25 453.52,-108.76 434.33,-103.61 417.01,-99.29"/>
-<polygon fill="none" stroke="#63b8ff" points="417.01,-99.29 410.23,-101.75 405.35,-96.44 412.13,-93.98 417.01,-99.29"/>
+<!-- Node11&#45;&gt;Node13 -->
+<g id="edge13_Node000013_Node000011" class="edge">
+<title>Node11&#45;&gt;Node13</title>
+<g id="a_edge13_Node000013_Node000011"><a xlink:title=" ">
+<path fill="none" stroke="orange" d="M510.88,-322.43C510.88,-302.26 510.88,-275.81 510.88,-261.97"/>
+<polygon fill="orange" stroke="orange" points="507.38,-322.21 510.88,-332.21 514.38,-322.21 507.38,-322.21"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="524.21" y="-120.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;squadManager</text>
+<text xml:space="preserve" text-anchor="start" x="513.88" y="-294.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&lt; Integer &gt;</text>
 </g>
 <!-- Node14 -->
 <g id="Node000014" class="node">
 <title>Node14</title>
-<g id="a_Node000014"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1SquadState.xhtml" target="_top" xlink:title="A data class encapsulating information about the squad defined by .squadNumber, i....">
-<polygon fill="white" stroke="none" points="630.62,-262 567.12,-262 567.12,-241.25 630.62,-241.25 630.62,-262"/>
-<text xml:space="preserve" text-anchor="start" x="571.12" y="-248.5" font-family="Helvetica,sans-Serif" font-size="10.00">SquadState</text>
-<polygon fill="none" stroke="#666666" points="567.12,-241.25 567.12,-262 630.62,-262 630.62,-241.25 567.12,-241.25"/>
+<g id="a_Node000014"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1ValuePicker.xhtml" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="none" points="805,-223.25 566.75,-223.25 566.75,-189.75 805,-189.75 805,-223.25"/>
+<text xml:space="preserve" text-anchor="start" x="570.75" y="-209.75" font-family="Helvetica,sans-Serif" font-size="10.00">ValuePicker&lt; com.peternaggschga.gwent.data.</text>
+<text xml:space="preserve" text-anchor="start" x="664.5" y="-197" font-family="Helvetica,sans-Serif" font-size="10.00">Ability &gt;</text>
+<polygon fill="none" stroke="#666666" points="566.75,-189.75 566.75,-223.25 805,-223.25 805,-189.75 566.75,-189.75"/>
 </a>
 </g>
 </g>
-<!-- Node14&#45;&gt;Node13 -->
-<g id="edge15_Node000013_Node000014" class="edge">
-<title>Node14&#45;&gt;Node13</title>
-<g id="a_edge15_Node000013_Node000014"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M598.15,-241.51C597.09,-228.17 595.09,-202.9 593.63,-184.5"/>
-<polygon fill="none" stroke="#63b8ff" points="593.62,-184.43 589.16,-178.77 592.68,-172.47 597.14,-178.13 593.62,-184.43"/>
+<!-- Node11&#45;&gt;Node14 -->
+<g id="edge15_Node000014_Node000011" class="edge">
+<title>Node11&#45;&gt;Node14</title>
+<g id="a_edge15_Node000014_Node000011"><a xlink:title=" ">
+<path fill="none" stroke="orange" d="M557,-328.47C564.22,-324.53 571.42,-320.17 577.88,-315.5 616.55,-287.53 654.23,-245.5 673.2,-223.01"/>
+<polygon fill="orange" stroke="orange" points="555.81,-325.15 548.56,-332.87 559.05,-331.36 555.81,-325.15"/>
 </a>
 </g>
-<text xml:space="preserve" text-anchor="start" x="599.61" y="-203.38" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;states</text>
+<text xml:space="preserve" text-anchor="start" x="622.04" y="-303" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&lt; com::peternaggschga</text>
+<text xml:space="preserve" text-anchor="start" x="622.04" y="-286.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">  ::gwent::data::Ability &gt;</text>
+</g>
+<!-- Node12 -->
+<g id="Node000012" class="node">
+<title>Node12</title>
+<g id="a_Node000012"><a xlink:href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1DamageValuePicker.xhtml" target="_top" xlink:title="A ValuePicker used for selection of damage values for UnitEntity.damage.">
+<polygon fill="white" stroke="none" points="667.62,-171.75 562.12,-171.75 562.12,-151 667.62,-151 667.62,-171.75"/>
+<text xml:space="preserve" text-anchor="start" x="566.12" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00">DamageValuePicker</text>
+<polygon fill="none" stroke="#666666" points="562.12,-151 562.12,-171.75 667.62,-171.75 667.62,-151 562.12,-151"/>
+</a>
+</g>
+</g>
+<!-- Node12&#45;&gt;Node7 -->
+<g id="edge11_Node000007_Node000012" class="edge">
+<title>Node12&#45;&gt;Node7</title>
+<g id="a_edge11_Node000007_Node000012"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M592.09,-151.13C567.23,-141.23 526.12,-125.45 489.88,-114.25 472.26,-108.81 452.8,-103.65 435.25,-99.31"/>
+<polygon fill="none" stroke="#63b8ff" points="435.11,-99.28 428.34,-101.75 423.45,-96.45 430.22,-93.98 435.11,-99.28"/>
+</a>
+</g>
+<text xml:space="preserve" text-anchor="start" x="544.83" y="-120.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;damagePicker</text>
+</g>
+<!-- Node13&#45;&gt;Node7 -->
+<g id="edge16_Node000007_Node000013" class="edge">
+<title>Node13&#45;&gt;Node7</title>
+<g id="a_edge16_Node000007_Node000013"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M506.39,-241.26C497.34,-222.9 475.68,-181.32 450.88,-151 436.52,-133.45 417.37,-116.24 402.73,-104.07"/>
+<polygon fill="none" stroke="#63b8ff" points="403.02,-104.31 395.84,-103.63 393.7,-96.74 400.88,-97.42 403.02,-104.31"/>
+</a>
+</g>
+<text xml:space="preserve" text-anchor="start" x="468.67" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;squadPicker</text>
+</g>
+<!-- Node13&#45;&gt;Node12 -->
+<g id="edge12_Node000012_Node000013" class="edge">
+<title>Node13&#45;&gt;Node12</title>
+<g id="a_edge12_Node000012_Node000013"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M522.05,-231.83C530.57,-218.73 543.3,-201.55 557.88,-189.75 567.18,-182.22 578.89,-176.14 589.28,-171.64"/>
+<polygon fill="none" stroke="#63b8ff" points="519.28,-229.66 516.96,-239.99 525.22,-233.36 519.28,-229.66"/>
+</a>
+</g>
+</g>
+<!-- Node14&#45;&gt;Node7 -->
+<g id="edge14_Node000007_Node000014" class="edge">
+<title>Node14&#45;&gt;Node7</title>
+<g id="a_edge14_Node000007_Node000014"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M686.42,-190.05C686.14,-178.48 684.21,-162.7 676.88,-151 661.85,-127.02 651.33,-124.31 624.88,-114.25 595.92,-103.24 521.2,-95.91 462.01,-91.63"/>
+<polygon fill="none" stroke="#63b8ff" points="462.13,-91.63 455.86,-95.2 450.16,-90.79 456.42,-87.22 462.13,-91.63"/>
+</a>
+</g>
+<text xml:space="preserve" text-anchor="start" x="687.36" y="-158.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="grey">&#45;abilityPicker</text>
 </g>
 </g>
 </svg>

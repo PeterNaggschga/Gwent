@@ -1,0 +1,17 @@
+<map id="AbilityFilter" name="AbilityFilter">
+<area shape="rect" id="Node000001" title="Provides selectable abilities, hero damage values, and the number of distinct Tight Bond squads for a..." alt="" coords="576,5,662,33"/>
+<area shape="rect" id="Node000002" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1FactionAbilityFilter.xhtml" title="Base decorator forwarding requests to the wrapped filter." alt="" coords="474,81,606,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="597,42,555,84,552,79,592,44"/>
+<area shape="rect" id="Node000008" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NeutralAbilityFilter.xhtml" title="The neutral&#45;card baseline used by every faction&#39;s filter." alt="" coords="631,81,764,109"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="644,41,687,82,682,81,643,46"/>
+<area shape="rect" id="Node000003" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1MonsterFactionAbilityFilter.xhtml" title="Adds Monster card options to the neutral baseline." alt="" coords="5,165,190,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="460,113,202,159,159,168,158,163,201,154,459,107"/>
+<area shape="rect" id="Node000004" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NilfgaardFactionAbilityFilter.xhtml" title="Adds Nilfgaard card options to the neutral baseline." alt="" coords="214,165,406,193"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="494,113,346,168,344,163,489,114"/>
+<area shape="rect" id="Node000005" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1NorthernKingdomsFactionAbilityFilter.xhtml" title="Adds Northern Kingdoms card options to the neutral baseline." alt="" coords="430,157,651,201"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="542,122,542,159,538,155,538,125"/>
+<area shape="rect" id="Node000006" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1ScoiataelFactionAbilityFilter.xhtml" title="Adds Scoia&#39;tael card options to the neutral baseline." alt="" coords="675,165,867,193"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="590,111,738,165,733,165,589,116"/>
+<area shape="rect" id="Node000007" href="$classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1addcard_1_1filter_1_1SkelligeFactionAbilityFilter.xhtml" title="Adds Skellige card options to the neutral baseline." alt="" coords="890,165,1073,193"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="621,107,879,154,925,165,919,165,879,159,621,113"/>
+</map>

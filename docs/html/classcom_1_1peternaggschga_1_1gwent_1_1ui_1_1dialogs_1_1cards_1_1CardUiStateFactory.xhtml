@@ -27,7 +27,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="icon.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Gwent<span id="projectnumber">&#160;2.1.3</span>
+   <div id="projectname">Gwent<span id="projectnumber">&#160;2.2.0</span>
    </div>
    <div id="projectbrief">An app enabling you to play the Gwent card game from The Witcher 3 with analog cards.</div>
   </td>
@@ -104,8 +104,8 @@ Collaboration diagram for CardUiStateFactory:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a0421291ee1387369b6cdcc3608009676" id="r_a0421291ee1387369b6cdcc3608009676"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0421291ee1387369b6cdcc3608009676">CardUiStateFactory</a> (@NonNull Context context, boolean <a class="el" href="#aabb356eb26ef5db0446e8f700deb64a7">weather</a>, boolean <a class="el" href="#a83136309745fb33111a79355a8b82c18">horn</a>)</td></tr>
-<tr class="memdesc:a0421291ee1387369b6cdcc3608009676"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor of a <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiStateFactory.xhtml" title="A factory class responsible for creating CardUiState objects from UnitEntity objects.">CardUiStateFactory</a> for a row with the given weather and horn (de-)buff values.  <br /></td></tr>
+<tr class="memitem:a53dc3a3be02f9a1f87174849c4cc2c70" id="r_a53dc3a3be02f9a1f87174849c4cc2c70"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a53dc3a3be02f9a1f87174849c4cc2c70">CardUiStateFactory</a> (@NonNull Context context, boolean <a class="el" href="#aabb356eb26ef5db0446e8f700deb64a7">weather</a>, boolean <a class="el" href="#a83136309745fb33111a79355a8b82c18">horn</a>, boolean <a class="el" href="#af061b8df4149dd25440321c69178592e">kingBran</a>)</td></tr>
+<tr class="memdesc:a53dc3a3be02f9a1f87174849c4cc2c70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a card factory from row and repository-provided leader state.  <br /></td></tr>
 <tr class="memitem:a1efd6c87faecf1109c2faf48a84c14e2" id="r_a1efd6c87faecf1109c2faf48a84c14e2"><td class="memItemLeft" align="right" valign="top">List&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiState.xhtml">CardUiState</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1efd6c87faecf1109c2faf48a84c14e2">createCardUiState</a> (@NonNull Collection&lt; <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> &gt; units)</td></tr>
 <tr class="memdesc:a1efd6c87faecf1109c2faf48a84c14e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a List of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiState.xhtml" title="A data class encapsulating the visible state of a card in the card list shown by the ShowUnitsDialog.">CardUiState</a> objects from the given List of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml" title="A class representing a card on the game board.">UnitEntity</a> objects.  <br /></td></tr>
 <tr class="memitem:a07a7d78f515f4abeca36ef22d9b735e1" id="r_a07a7d78f515f4abeca36ef22d9b735e1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiState.xhtml">CardUiState</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07a7d78f515f4abeca36ef22d9b735e1">createCardUiState</a> (@NonNull <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml">UnitEntity</a> unit, @NonNull <a class="el" href="interfacecom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator.xhtml">DamageCalculator</a> calculator)</td></tr>
@@ -117,6 +117,8 @@ Private Attributes</h2></td></tr>
 <tr class="memdesc:aabb356eb26ef5db0446e8f700deb64a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Boolean defining the status of the weather debuff in the row for which <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiState.xhtml" title="A data class encapsulating the visible state of a card in the card list shown by the ShowUnitsDialog.">CardUiState</a> objects are created.  <br /></td></tr>
 <tr class="memitem:a83136309745fb33111a79355a8b82c18" id="r_a83136309745fb33111a79355a8b82c18"><td class="memItemLeft" align="right" valign="top">final boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83136309745fb33111a79355a8b82c18">horn</a></td></tr>
 <tr class="memdesc:a83136309745fb33111a79355a8b82c18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Boolean defining the status of the horn buff in the row for which <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiState.xhtml" title="A data class encapsulating the visible state of a card in the card list shown by the ShowUnitsDialog.">CardUiState</a> objects are created.  <br /></td></tr>
+<tr class="memitem:af061b8df4149dd25440321c69178592e" id="r_af061b8df4149dd25440321c69178592e"><td class="memItemLeft" align="right" valign="top">final boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af061b8df4149dd25440321c69178592e">kingBran</a></td></tr>
+<tr class="memdesc:af061b8df4149dd25440321c69178592e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the selected Skellige leader changes the weather penalty.  <br /></td></tr>
 <tr class="memitem:aaae012734c708d29bcde090a835d5669" id="r_aaae012734c708d29bcde090a835d5669"><td class="memItemLeft" align="right" valign="top">final Map&lt; <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml">Color</a>, Integer &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaae012734c708d29bcde090a835d5669">damageTextColors</a> = new HashMap&lt;&gt;(Color.values().length)</td></tr>
 <tr class="memdesc:aaae012734c708d29bcde090a835d5669"><td class="mdescLeft">&#160;</td><td class="mdescRight">Map containing a color integer for each <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml" title="An enum containing values representing whether a unit is buffed, de-buffed or not affected by status ...">Color</a> value possible, i.e., <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml#ad20935afa9af8d1f162c113cfbbf111d" title="The unit is not affected by status effects.">Color.DEFAULT</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml#a81ec77f0434a4ec3cbc97d5365889cea" title="The unit is buffed by status effects.">Color.BUFFED</a>, and <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml#aba46812f58426ea3e9ad0195a31973d4" title="The unit is de-buffed by weather effects.">Color.DEBUFFED</a>.  <br /></td></tr>
 </table>
@@ -126,8 +128,8 @@ Private Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00028">28</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a0421291ee1387369b6cdcc3608009676" name="a0421291ee1387369b6cdcc3608009676"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0421291ee1387369b6cdcc3608009676">&#9670;&#160;</a></span>CardUiStateFactory()</h2>
+<a id="a53dc3a3be02f9a1f87174849c4cc2c70" name="a53dc3a3be02f9a1f87174849c4cc2c70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53dc3a3be02f9a1f87174849c4cc2c70">&#9670;&#160;</a></span>CardUiStateFactory()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -145,26 +147,30 @@ Private Attributes</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">boolean</td>          <td class="paramname"><span class="paramname"><em>horn</em></span>&#160;)</td>
+          <td class="paramtype">boolean</td>          <td class="paramname"><span class="paramname"><em>horn</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">boolean</td>          <td class="paramname"><span class="paramname"><em>kingBran</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Constructor of a <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiStateFactory.xhtml" title="A factory class responsible for creating CardUiState objects from UnitEntity objects.">CardUiStateFactory</a> for a row with the given weather and horn (de-)buff values. </p>
-<p>The Context parameter is used to retrieve the color values saved in .damageTextColors.</p>
+<p>Creates a card factory from row and repository-provided leader state. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">context</td><td>Context object used to get colors. </td></tr>
-    <tr><td class="paramname">weather</td><td>Boolean defining whether the weather debuff is active. </td></tr>
-    <tr><td class="paramname">horn</td><td>Boolean defining whether the horn buff is active. </td></tr>
+    <tr><td class="paramname">context</td><td>Context used to resolve damage text colors. </td></tr>
+    <tr><td class="paramname">weather</td><td>Whether weather is active. </td></tr>
+    <tr><td class="paramname">horn</td><td>Whether a commander's horn is active. </td></tr>
+    <tr><td class="paramname">kingBran</td><td>Whether King Bran's weather effect is enabled. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section see"><dt>See also</dt><dd>Context.getColor(int) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00058">58</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00060">60</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#aaae012734c708d29bcde090a835d5669">damageTextColors</a>, <a class="el" href="#a83136309745fb33111a79355a8b82c18">horn</a>, and <a class="el" href="#aabb356eb26ef5db0446e8f700deb64a7">weather</a>.</p>
+<p class="reference">References <a class="el" href="#aaae012734c708d29bcde090a835d5669">damageTextColors</a>, <a class="el" href="#a83136309745fb33111a79355a8b82c18">horn</a>, <a class="el" href="#af061b8df4149dd25440321c69178592e">kingBran</a>, and <a class="el" href="#aabb356eb26ef5db0446e8f700deb64a7">weather</a>.</p>
 
 </div>
 </div>
@@ -194,9 +200,9 @@ Private Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A List of <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiState.xhtml" title="A data class encapsulating the visible state of a card in the card list shown by the ShowUnitsDialog.">CardUiState</a> objects from the given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml" title="A class representing a card on the game board.">UnitEntity</a> objects. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00074">74</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00077">77</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
 
-<p class="reference">References <a class="el" href="#a1efd6c87faecf1109c2faf48a84c14e2">createCardUiState()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1DamageCalculatorUseCase.xhtml#a184b6121fa7157e258aa9ee339c88d03">DamageCalculatorUseCase.getDamageCalculator()</a>, <a class="el" href="#a83136309745fb33111a79355a8b82c18">horn</a>, and <a class="el" href="#aabb356eb26ef5db0446e8f700deb64a7">weather</a>.</p>
+<p class="reference">References <a class="el" href="#a1efd6c87faecf1109c2faf48a84c14e2">createCardUiState()</a>, <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1domain_1_1cases_1_1DamageCalculatorUseCase.xhtml#a184b6121fa7157e258aa9ee339c88d03">DamageCalculatorUseCase.getDamageCalculator()</a>, <a class="el" href="#a83136309745fb33111a79355a8b82c18">horn</a>, <a class="el" href="#af061b8df4149dd25440321c69178592e">kingBran</a>, and <a class="el" href="#aabb356eb26ef5db0446e8f700deb64a7">weather</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a1efd6c87faecf1109c2faf48a84c14e2">createCardUiState()</a>.</p>
 
@@ -232,7 +238,7 @@ Private Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>A <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiState.xhtml" title="A data class encapsulating the visible state of a card in the card list shown by the ShowUnitsDialog.">CardUiState</a> obtained from the given <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1data_1_1UnitEntity.xhtml" title="A class representing a card on the game board.">UnitEntity</a>. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00089">89</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00092">92</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
 
 <p class="reference">References <a class="el" href="#aaae012734c708d29bcde090a835d5669">damageTextColors</a>, and <a class="el" href="classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1dialogs_1_1cards_1_1CardUiState.xhtml#ab350a814fcbff33d47716cff4dc4daf8">CardUiState.UNUSED</a>.</p>
 
@@ -261,9 +267,9 @@ Private Attributes</h2></td></tr>
 
 <p>Map containing a color integer for each <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml" title="An enum containing values representing whether a unit is buffed, de-buffed or not affected by status ...">Color</a> value possible, i.e., <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml#ad20935afa9af8d1f162c113cfbbf111d" title="The unit is not affected by status effects.">Color.DEFAULT</a>, <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml#a81ec77f0434a4ec3cbc97d5365889cea" title="The unit is buffed by status effects.">Color.BUFFED</a>, and <a class="el" href="enumcom_1_1peternaggschga_1_1gwent_1_1domain_1_1damage_1_1DamageCalculator_1_1Color.xhtml#aba46812f58426ea3e9ad0195a31973d4" title="The unit is de-buffed by weather effects.">Color.DEBUFFED</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00046">46</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
+<p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00051">51</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a0421291ee1387369b6cdcc3608009676">CardUiStateFactory()</a>, and <a class="el" href="#a07a7d78f515f4abeca36ef22d9b735e1">createCardUiState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a53dc3a3be02f9a1f87174849c4cc2c70">CardUiStateFactory()</a>, and <a class="el" href="#a07a7d78f515f4abeca36ef22d9b735e1">createCardUiState()</a>.</p>
 
 </div>
 </div>
@@ -291,7 +297,35 @@ Private Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00039">39</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a0421291ee1387369b6cdcc3608009676">CardUiStateFactory()</a>, and <a class="el" href="#a1efd6c87faecf1109c2faf48a84c14e2">createCardUiState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a53dc3a3be02f9a1f87174849c4cc2c70">CardUiStateFactory()</a>, and <a class="el" href="#a1efd6c87faecf1109c2faf48a84c14e2">createCardUiState()</a>.</p>
+
+</div>
+</div>
+<a id="af061b8df4149dd25440321c69178592e" name="af061b8df4149dd25440321c69178592e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af061b8df4149dd25440321c69178592e">&#9670;&#160;</a></span>kingBran</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">final boolean kingBran</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the selected Skellige leader changes the weather penalty. </p>
+
+<p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00044">44</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a53dc3a3be02f9a1f87174849c4cc2c70">CardUiStateFactory()</a>, and <a class="el" href="#a1efd6c87faecf1109c2faf48a84c14e2">createCardUiState()</a>.</p>
 
 </div>
 </div>
@@ -319,7 +353,7 @@ Private Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="CardUiStateFactory_8java_source.xhtml#l00033">33</a> of file <a class="el" href="CardUiStateFactory_8java_source.xhtml">CardUiStateFactory.java</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="#a0421291ee1387369b6cdcc3608009676">CardUiStateFactory()</a>, and <a class="el" href="#a1efd6c87faecf1109c2faf48a84c14e2">createCardUiState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="#a53dc3a3be02f9a1f87174849c4cc2c70">CardUiStateFactory()</a>, and <a class="el" href="#a1efd6c87faecf1109c2faf48a84c14e2">createCardUiState()</a>.</p>
 
 </div>
 </div>

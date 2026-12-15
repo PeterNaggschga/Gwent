@@ -9,6 +9,7 @@ var classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel =
     [ "onBurnButtonPressed", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml#a5ef2d63af57234284d33d7b57be4254a", null ],
     [ "onFactionSwitchReset", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml#a28a5762d8d31015b80ee6a5dd2be28b8", null ],
     [ "onHornViewPressed", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml#a810102318e0bca26cf7d33c8e012fae5", null ],
+    [ "onMardroemeViewPressed", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml#a397c4b65377bcad90891373a298512ef", null ],
     [ "onResetButtonPressed", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml#a22941cb6b0262be8c7ebc4618badc040", null ],
     [ "onWeatherButtonPressed", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml#ae4a6ad310b70ee115d1aa1a2fb782238", null ],
     [ "onWeatherViewPressed", "classcom_1_1peternaggschga_1_1gwent_1_1ui_1_1main_1_1GameBoardViewModel.xhtml#a92684e638142bff7af7ad875ce23a5c3", null ],
