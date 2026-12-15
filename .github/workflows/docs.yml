@@ -90,11 +90,8 @@ jobs:
           git rebase "$DOCUMENTATION_SHA"
           git push --force-with-lease="refs/heads/dev:$dev_sha" origin HEAD:refs/heads/dev
 
-  deploy:
+  prepare-pages:
     needs: update-documentation
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repo
@@ -106,12 +103,19 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v6
-        
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
           path: './docs/html'
-          
+
+  deploy:
+    needs: prepare-pages
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
